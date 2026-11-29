@@ -284,3 +284,8 @@ a.gl{text-decoration-style:dotted;text-underline-offset:3px}
 .gl-list dd{margin:2px 0 0;color:var(--muted,inherit)}
 .glletras a{text-decoration:none}
 /*seo-cls*/.pic:not(.portrait) img{aspect-ratio:16/9;height:auto}.pic.portrait img{height:400px}@media(max-width:600px){.pic.portrait img{height:320px}}
+
+/* Logotipo destacado en la cabecera */
+.brand{gap:12px;font-size:23px}.brand .sym{width:48px;height:48px;border:0;flex:0 0 48px}.brand .sym img{width:48px!important;height:48px!important}
+@media (max-width:600px){.brand{gap:9px;font-size:20px}.brand .sym{width:38px;height:38px;flex-basis:38px}.brand .sym img{width:38px!important;height:38px!important}}
+.brand .sym{background:url(/assets/favicon.svg) center/contain no-repeat;color:transparent;font-size:0}
