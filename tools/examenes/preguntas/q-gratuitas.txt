@@ -1,0 +1,69 @@
+@historia|est|figuras/wilhelm-wundt/|Leipzig
+Q: ¿En qué ciudad organizó Wilhelm Wundt, desde 1879, uno de los primeros laboratorios de psicología?
+= Leipzig
+- Viena
+- Harvard
+- San Petersburgo
+X: Wundt dedicó desde 1879 un espacio de la Universidad de Leipzig a la investigación psicológica con estudiantes, y formó allí a investigadores de todo el mundo.
+q: In which city did Wilhelm Wundt set up, from 1879, one of the first psychology laboratories?
+= Leipzig
+- Vienna
+- Harvard
+- Saint Petersburg
+x: From 1879 Wundt devoted a space at Leipzig University to psychological research with students, training researchers from all over the world.
+
+@metodos|est|glosario/correlacion/|tercer factor
+Q: Un estudio encuentra que quienes duermen más tienen mejor ánimo. ¿Qué se puede concluir solo con esa correlación?
+= Que las dos variables van juntas, sin demostrar que una cause la otra
+- Que dormir más mejora el ánimo
+- Que el buen ánimo hace dormir más
+- Que la relación es casual y no tiene interés
+X: La correlación indica que dos variables tienden a cambiar juntas, pero no demuestra causalidad: puede intervenir un tercer factor o la dirección puede ser la inversa.
+q: A study finds that people who sleep more are in a better mood. What can be concluded from that correlation alone?
+= The two variables go together, without proving that one causes the other
+- Sleeping more improves mood
+- Good mood makes people sleep more
+- The relationship is random and of no interest
+x: Correlation shows that two variables tend to change together but does not prove causation: a third factor may be involved or the direction may be reversed.
+
+@biologia|est|glosario/neurona/|Cajal
+Q: ¿Quién demostró que las neuronas son unidades independientes conectadas por sinapsis?
+= Santiago Ramón y Cajal
+- Camillo Golgi
+- Paul Broca
+- Iván Pávlov
+X: Cajal estableció la doctrina de la neurona. El cerebro humano tiene unos 86.000 millones de neuronas.
+q: Who showed that neurons are independent units connected by synapses?
+= Santiago Ramón y Cajal
+- Camillo Golgi
+- Paul Broca
+- Ivan Pavlov
+x: Cajal established the neuron doctrine. The human brain has around 86 billion neurons.
+
+@cognicion|est|glosario/percepcion/|construcción
+Q: Según la psicología actual, ¿qué es la percepción?
+= Una construcción que combina la información de los sentidos con conocimientos y expectativas
+- Una copia fiel del mundo exterior
+- Un proceso que solo depende de los ojos y los oídos
+- Una función que no cambia con la experiencia
+X: El cerebro organiza e interpreta la información sensorial para darle sentido; por eso las ilusiones nos engañan de forma sistemática.
+q: According to current psychology, what is perception?
+= A construction that combines sensory information with knowledge and expectations
+- A faithful copy of the outside world
+- A process that depends only on the eyes and ears
+- A function that does not change with experience
+x: The brain organises and interprets sensory input to make sense of it; that is why illusions fool us systematically.
+
+@social|est|glosario/heuristica/|disponibilidad
+Q: ¿Qué es una heurística?
+= Un atajo mental que permite juzgar o decidir con rapidez, aunque a veces produce errores sistemáticos
+- Un razonamiento lógico paso a paso que nunca falla
+- Un trastorno de la toma de decisiones
+- Un tipo de memoria a largo plazo
+X: Kahneman y Tversky describieron heurísticas como la de disponibilidad o la de representatividad. Suelen funcionar bien, pero en ciertas situaciones generan sesgos.
+q: What is a heuristic?
+= A mental shortcut for quick judgements or decisions, which sometimes produces systematic errors
+- Step-by-step logical reasoning that never fails
+- A decision-making disorder
+- A type of long-term memory
+x: Kahneman and Tversky described heuristics such as availability and representativeness. They usually work well but in certain situations produce biases.
