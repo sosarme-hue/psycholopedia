@@ -1,0 +1,69 @@
+@clinica|est|psiquiatria/evaluacion/|estado mental
+Q: ¿Qué describe el examen del estado mental en una evaluación psiquiátrica?
+= El aspecto, la conducta, el lenguaje, el ánimo, el pensamiento, la percepción, la cognición y la introspección observados en la entrevista
+- Los resultados de la analítica de sangre
+- La puntuación total de varias escalas autoaplicadas
+- La historia familiar de enfermedades mentales
+X: El examen del estado mental es la descripción estructurada de lo que el clínico observa y explora durante la entrevista, de forma parecida a la exploración física.
+q: What does the mental state examination describe in a psychiatric assessment?
+= The appearance, behaviour, speech, mood, thought, perception, cognition and insight observed in the interview
+- The blood test results
+- The total score of several self-report scales
+- The family history of mental illness
+x: The mental state examination is the structured description of what the clinician observes and explores during the interview, much like a physical examination.
+
+@animo|est|salud-mental/depresion/|dos semanas
+Q: ¿Cuánto tiempo mínimo deben durar los síntomas para hablar de un episodio depresivo?
+= Al menos dos semanas
+- Al menos tres días
+- Al menos seis meses
+- Al menos un año
+X: Tanto la CIE-11 como el DSM-5-TR exigen síntomas la mayor parte del día, casi todos los días, durante al menos dos semanas.
+q: What is the minimum duration of symptoms for a depressive episode?
+= At least two weeks
+- At least three days
+- At least six months
+- At least one year
+x: Both ICD-11 and DSM-5-TR require symptoms most of the day, nearly every day, for at least two weeks.
+
+@ansiedad|est|salud-mental/ansiedad/|exposición gradual
+Q: ¿Cuál es el componente central de la terapia cognitivo-conductual en los trastornos de ansiedad?
+= La exposición gradual a lo que se teme, en lugar de evitarlo
+- La evitación de cualquier situación temida
+- El uso continuado de benzodiacepinas
+- La interpretación de los sueños
+X: La exposición rompe el ciclo de evitación que mantiene la ansiedad.
+q: What is the core component of cognitive behavioural therapy for anxiety disorders?
+= Gradual exposure to what is feared instead of avoiding it
+- Avoiding any feared situation
+- Ongoing use of benzodiazepines
+- Dream interpretation
+x: Exposure breaks the avoidance cycle that keeps anxiety going.
+
+@psicosis|est|salud-mental/psicosis/|contacto con la realidad
+Q: ¿Qué es la psicosis?
+= Un estado en el que la persona pierde en parte el contacto con la realidad compartida
+- Una forma grave de ansiedad
+- Un trastorno de la personalidad
+- Un sinónimo de doble personalidad
+X: Sus síntomas principales son las alucinaciones, los delirios y la desorganización del pensamiento y del lenguaje.
+q: What is psychosis?
+= A state in which the person partly loses contact with shared reality
+- A severe form of anxiety
+- A personality disorder
+- Another word for split personality
+x: Its main symptoms are hallucinations, delusions and disorganised thinking and speech.
+
+@adicciones|est|salud-mental/adicciones/|Entrevista motivacional
+Q: ¿Qué busca la entrevista motivacional?
+= Ayudar a resolver la ambivalencia entre cambiar y seguir igual, sin confrontación
+- Obligar a la persona a reconocer que es adicta
+- Asustar con las consecuencias del consumo
+- Sustituir cualquier otro tratamiento
+X: La entrevista motivacional se basa en la colaboración y en la autonomía de la persona.
+q: What does motivational interviewing aim to do?
+= Help resolve ambivalence between changing and staying the same, without confrontation
+- Force the person to admit they are an addict
+- Frighten them with the consequences of use
+- Replace any other treatment
+x: Motivational interviewing is based on collaboration and the person's autonomy.
