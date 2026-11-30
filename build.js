@@ -886,6 +886,75 @@ const PQF = (() => {
 })();
 const PQFA = Object.fromEntries([...Object.values(PQ.FA).flat(), ...PQ.FAX].map((f) => [f[0], f]));
 const pqfURL = (ci, lang) => sec("psiquiatria", lang, `${PQS[lang][1]}/${PQF[ci].slug[lang]}`);
+// ---------- Fichas v2 (formato largo, plantilla de la red; src/data/psiq-fichas2/*.md, ver su LEEME.md) ----------
+const slugify = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const mdInline = (t) => esc(t).replace(/\\\*/g, "&#42;")
+  .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/\*(.+?)\*/g, "<em>$1</em>")
+  .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, a, u) => `<a href="${u}" rel="noopener">${a}</a>`)
+  .replace(/\[([^\]]+)\]\(pq:(\d+)\)/g, (m, a, n) => `<a href="{{L}}@@PQ${n}@@">${a}</a>`)
+  .replace(/(^|[\s(])doi:\s?(10\.[^\s<]+[^\s<.,;)])/g, (m, p, d) => `${p}<a href="https://doi.org/${d}" rel="noopener">doi:${d}</a>`)
+  .replace(/PMID:\s?(\d+)/g, (m, n) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${n}/" rel="noopener">PMID: ${n}</a>`);
+function mdBlocks(src) {
+  const out = [], res = [], toc = []; let para = [], list = null, tbl = null;
+  const flush = () => { if (para.length) { out.push(`<p>${mdInline(para.join(" "))}</p>`); para = []; } if (list) { out.push(`<${list.t}>${list.i.map((x) => `<li>${mdInline(x)}</li>`).join("")}</${list.t}>`); list = null; } if (tbl) { const [h, ...r] = tbl.filter((x) => !/^\|?\s*:?-{3,}/.test(x)).map((x) => x.replace(/^\||\|$/g, "").split("|").map((c) => c.trim())); out.push(`<div class="tscroll"><table class="pqt"><thead><tr>${h.map((c) => `<th>${mdInline(c)}</th>`).join("")}</tr></thead><tbody>${r.map((row) => `<tr>${row.map((c) => `<td>${mdInline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`); tbl = null; } };
+  for (const ln of src.split("\n")) {
+    const l = ln.trimEnd();
+    if (!l.trim()) { flush(); continue; }
+    let m;
+    if ((m = l.match(/^## (.+)$/))) { flush(); const id = slugify(m[1]); toc.push([id, m[1]]); out.push(`<h2 id="${id}">${mdInline(m[1])}</h2>`); continue; }
+    if ((m = l.match(/^### (.+)$/))) { flush(); out.push(`<h3>${mdInline(m[1])}</h3>`); continue; }
+    if ((m = l.match(/^> (.+)$/))) { flush(); res.push(m[1]); continue; }
+    if (l.startsWith("|")) { if (para.length || list) flush(); (tbl = tbl || []).push(l); continue; }
+    if ((m = l.match(/^- (.+)$/))) { if (para.length || tbl || (list && list.t !== "ul")) flush(); (list = list || { t: "ul", i: [] }).i.push(m[1]); continue; }
+    if ((m = l.match(/^\d+\. (.+)$/))) { if (para.length || tbl || (list && list.t !== "ol")) flush(); (list = list || { t: "ol", i: [] }).i.push(m[1]); continue; }
+    if (list && /^\s{2,}\S/.test(ln)) { list.i[list.i.length - 1] += " " + l.trim(); continue; }
+    if (tbl) flush();
+    para.push(l.trim());
+  }
+  flush();
+  return { html: out.join("\n"), res, toc };
+}
+const PQF2 = (() => {
+  const dir = path.join(__dirname, "src/data/psiq-fichas2"), out = {};
+  if (!fs.existsSync(dir)) return out;
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".md")).sort()) {
+    const txt = fs.readFileSync(path.join(dir, f), "utf8");
+    const head = txt.split(/^=== /m)[0]; const ci = +(head.match(/^ci:\s*(\d+)/m) || [])[1];
+    if (!(ci >= 0) || !PQF[ci]) throw new Error(`psiq-fichas2/${f}: falta «ci:» válido`);
+    const o = { ci, es: null, en: null };
+    for (const blk of txt.split(/^=== /m).slice(1)) {
+      const lg = blk.slice(0, 2); const body = blk.slice(blk.indexOf("\n") + 1);
+      const R = (body.match(/^R: (.+)$/m) || [])[1]; if (!R) throw new Error(`psiq-fichas2/${f} (${lg}): falta «R:»`);
+      const b = mdBlocks(body.replace(/^R: .+$/m, "")); if (!b.res.length || b.toc.length < 8) throw new Error(`psiq-fichas2/${f} (${lg}): falta resumen o secciones`);
+      if (!/doi\.org|pubmed|nice\.org|who\.int/.test(b.html)) throw new Error(`psiq-fichas2/${f} (${lg}): fuentes sin enlaces`);
+      o[lg] = { R, ...b };
+    }
+    if (!o.es || !o.en) throw new Error(`psiq-fichas2/${f}: faltan es o en`);
+    if (out[ci]) throw new Error(`psiq-fichas2: ficha repetida ${ci}`);
+    out[ci] = o;
+  }
+  return out;
+})();
+function psiqFicha2(ci, lang) {
+  const es = lang === "es", c = PQ.C[ci], x = PQF2[ci][lang];
+  const [g, nes, nen, , , dos, cla] = c; const name = es ? nes : nen;
+  const di = dos ? dosBySlug(dos) : -1; const gi = cla ? CL.G.findIndex((y) => y.slug.es === cla) : -1; const mp = PQ.MP[ci];
+  const html = x.html.replace(/@@PQ(\d+)@@/g, (m, n) => { if (!PQF[+n]) throw new Error(`pq:${n} sin ficha`); return pqfURL(+n, lang).slice(base(lang).length); });
+  const toc = `<nav class="pqtoc" aria-label="${es ? "Contenido" : "Contents"}">${x.toc.map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join("")}</nav>`;
+  const res = `<aside class="pqres"><p class="pqresh">${es ? "En resumen" : "In brief"}</p><ul>${x.res.map((r) => `<li>${mdInline(r)}</li>`).join("")}</ul></aside>`;
+  const dcard = di >= 0 ? `<a class="card" style="max-width:440px;margin:0 0 16px" href="{{L}}${dosURL(di, lang).slice(base(lang).length)}">${cimg(I.DOSSIERS[di])}<span class="tag">${es ? "Dossier de salud mental" : "Mental health dossier"}</span><h3>${SALUD[di].t[lang]}</h3><p>${SALUD[di].d[lang]}</p><span class="more">${T[lang].leer} →</span></a>` : "";
+  const more = [gi >= 0 ? `<a href="{{L}}${clURL(CL.G[gi], lang).slice(base(lang).length)}">${es ? "Clasificación CIE-11 y DSM-5-TR" : "ICD-11 and DSM-5-TR classification"}: ${CL.G[gi].t[lang]}</a>` : "",
+    mp && !x.html.includes("medicapedia.org") ? `<a href="https://medicapedia.org/${es ? "" : "en/"}enf/${mp}.html" rel="noopener">${es ? "Historia en Medicapedia" : "History on Medicapedia"} ↗</a>` : "",
+    `<a href="{{L}}${pqR(2, lang)}">${es ? "Evaluación psiquiátrica y pruebas" : "Psychiatric assessment and tests"}</a>`, `<a href="{{L}}${pqR(3, lang)}">${es ? "Psicofármacos y seguridad" : "Psychotropic drugs and safety"}</a>`].filter(Boolean);
+  const body = phead(`${es ? "Psiquiatría" : "Psychiatry"} · ${PQ.G[g][lang]}`, esc(name), esc(x.R)) + pqSub(1, lang) + `
+<div class="wrap narrow prose pqf2">${pqHelp(lang)}${res}${toc}
+${html}
+<h2>${es ? "Para seguir leyendo" : "Further reading"}</h2>${dcard}<p class="pqlinks">${more.join("")}</p>
+<p class="note">${es ? "Información divulgativa basada en las guías y estudios citados; no incluye dosis y no sustituye la valoración de un profesional. No inicies, cambies ni suspendas un tratamiento por tu cuenta." : "Educational information based on the guidelines and studies cited; it includes no doses and does not replace a professional assessment. Do not start, change or stop a treatment on your own."}</p>
+<p><a href="{{L}}${pqR(1, lang)}#t-${ci + 1}">← ${es ? "Volver al catálogo de trastornos" : "Back to the disorders catalogue"}</a></p>
+${meta(lang)}</div>`;
+  return page({ lang, rel: pqfURL(ci, lang), alt: pqfURL(ci, es ? "en" : "es"), title: es ? `${nes}: síntomas, causas, diagnóstico y tratamiento` : `${nen}: symptoms, causes, diagnosis and treatment`, desc: x.R.length > 155 ? x.R.slice(0, x.R.lastIndexOf(" ", 152)) + "…" : x.R, nav: "psiquiatria", crumbs: [[es ? "Psiquiatría" : "Psychiatry", pqURL(0, lang)], [PQN[lang][1], pqURL(1, lang)], [name]], body, kind: es ? "Psiquiatría" : "Psychiatry" });
+}
 function psiqFicha(ci, lang) {
   const es = lang === "es", o = PQF[ci], x = o[lang], c = PQ.C[ci];
   const [g, nes, nen, , , dos, cla] = c; const name = es ? nes : nen;
@@ -1178,7 +1247,7 @@ for (const lang of LANGS) {
   write(sec("aprender", lang), aprender(lang));
   P.CURSOS.forEach((c, ci) => c.lecciones.forEach((_, li) => write(lecURL(ci, li, lang), leccion(ci, li, lang))));
   [psiqPortal, psiqTrastornos, psiqEvaluacion, psiqFarmacos, psiqTratamientos, psiqGuias].forEach((f, i) => write(pqURL(i, lang), f(lang)));
-  Object.keys(PQF).forEach((ci) => write(pqfURL(+ci, lang), psiqFicha(+ci, lang)));
+  Object.keys(PQF).forEach((ci) => write(pqfURL(+ci, lang), PQF2[ci] ? psiqFicha2(+ci, lang) : psiqFicha(+ci, lang)));
   SALUD.forEach((_, i) => write(dosURL(i, lang), dossier(i, lang)));
   write(clBase(lang), clasifIndex(lang));
   CL.G.forEach((_, i) => write(clURL(CL.G[i], lang), clasifGrupo(i, lang)));

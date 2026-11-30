@@ -297,3 +297,6 @@ a.gl{text-decoration-style:dotted;text-underline-offset:3px}
 .pqlinks a{display:block;font-size:13.5px;font-weight:600;color:var(--accent);margin-top:3px}
 .pqfa{font-size:13.5px;line-height:1.7}.pqfa a{display:inline;margin:0}
 .pqtoc{display:flex;flex-wrap:wrap;gap:6px 8px;margin:14px 0 6px}.pqtoc a{font-size:13px;font-weight:600;padding:5px 11px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--accent)}
+.pqres{background:var(--soft,#f3f6f4);border:1px solid var(--line);border-left:5px solid var(--accent);border-radius:14px;padding:14px 20px;margin:18px 0}.pqres .pqresh{margin:0 0 6px;font:700 .8rem var(--sans,inherit);letter-spacing:.08em;text-transform:uppercase;color:var(--accent)}.pqres ul{margin:0;padding-left:18px}.pqres li{margin:4px 0}
+.tscroll{overflow-x:auto;margin:1em 0}.pqt{width:100%;border-collapse:collapse;font-size:15px}.pqt th,.pqt td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-align:top}.pqt th{font-weight:600;color:var(--accent);border-bottom-width:2px}
+.pqf2 h3{margin-top:1.4em}
