@@ -72,7 +72,7 @@ const strip = (t) => String(t).replace(/<[^>]+>/g, "");
 const S = {
   historia: { es: "historia", en: "history" }, explorar: { es: "explorar", en: "explore" }, figuras: { es: "figuras", en: "people" },
   vida: { es: "vida-cotidiana", en: "everyday-life" }, curiosidades: { es: "curiosidades", en: "curiosities" }, tests: { es: "tests", en: "tests" },
-  quiz: { es: "quiz", en: "quiz" }, aprender: { es: "aprender", en: "learn" }, salud: { es: "salud-mental", en: "mental-health" },
+  quiz: { es: "quiz", en: "quiz" }, aprender: { es: "aprender", en: "learn" }, salud: { es: "salud-mental", en: "mental-health" }, psiquiatria: { es: "psiquiatria", en: "psychiatry" },
   consulta: { es: "desde-la-consulta", en: "from-the-surgery" }, autor: { es: "quien-esta-detras", en: "about" },
   enfoque: { es: "enfoque-editorial", en: "editorial-approach" }, legal: { es: "aviso-legal", en: "legal-notice" }, ayuda: { es: "donde-pedir-ayuda", en: "where-to-get-help" }, glosario: { es: "glosario", en: "glossary" }, privacidad: { es: "privacidad", en: "privacy" },
   blog: { es: "blog", en: "blog" }, momentos: { es: "momentos-dificiles", en: "hard-times" }, creditos: { es: "creditos-imagenes", en: "image-credits" },
@@ -84,7 +84,7 @@ const sec = (k, lang, sub = "") => `${base(lang)}${S[k][lang]}/${sub ? sub + "/"
 
 const T = {
   es: {
-    menu: [["historia", "Historia"], ["explorar", "Explorar"], ["vida", "Vida cotidiana"], ["salud", "Salud mental"], ["tests", "Tests"], ["quiz", "Quiz"], ["aprender", "Aprender"], ["blog", "Blog"]],
+    menu: [["historia", "Historia"], ["explorar", "Explorar"], ["vida", "Vida cotidiana"], ["salud", "Salud mental"], ["psiquiatria", "Psiquiatría"], ["tests", "Tests"], ["quiz", "Quiz"], ["aprender", "Aprender"], ["blog", "Blog"]],
     inicio: "Inicio", otro: "English", otroLang: "en", menuBtn: "Menú", leer: "Leer", preparacion: "En preparación", refs: "Referencias", relacionado: "Contenidos relacionados",
     actualizado: "Actualizado", autoria: "Texto: equipo editorial de Psycholopedia", errores: "¿Has visto un error? Escríbenos a", conecta: "Conecta con",
     tagline: "Comprender la mente. Entender la vida.",
@@ -93,7 +93,7 @@ const T = {
     secc: "Secciones", proyecto: "Proyecto", red: "Red de webs",
   },
   en: {
-    menu: [["historia", "History"], ["explorar", "Explore"], ["vida", "Everyday life"], ["salud", "Mental health"], ["tests", "Tests"], ["quiz", "Quiz"], ["aprender", "Learn"], ["blog", "Blog"]],
+    menu: [["historia", "History"], ["explorar", "Explore"], ["vida", "Everyday life"], ["salud", "Mental health"], ["psiquiatria", "Psychiatry"], ["tests", "Tests"], ["quiz", "Quiz"], ["aprender", "Learn"], ["blog", "Blog"]],
     inicio: "Home", otro: "Español", otroLang: "es", menuBtn: "Menu", leer: "Read", preparacion: "In preparation", refs: "References", relacionado: "Related content",
     actualizado: "Updated", autoria: "Text: Psycholopedia editorial team", errores: "Spotted a mistake? Write to", conecta: "Connects with",
     tagline: "Understand the mind. Understand life.",
@@ -272,11 +272,22 @@ function home(lang) {
 
 <section class="wrap section" id="${es ? "examenes" : "exams"}" style="padding-bottom:0"><div style="background:var(--dark);color:var(--darkink);padding:clamp(22px,4vw,36px);border-radius:18px;display:flex;flex-wrap:wrap;gap:18px 32px;align-items:center;justify-content:space-between"><div style="flex:1 1 420px"><span class="eyebrow" style="color:#e0b27a">${es ? "Nuevo · Para estudiantes y profesionales" : "New · For students and professionals"}</span><h2 style="color:var(--darkink)">${es ? "Exámenes tipo test de psicología" : "Psychology multiple-choice exams"}</h2><p>${es ? 'Cinco preguntas gratuitas de muestra, con cuatro respuestas y explicación. El examen completo de psicología (más de 200 preguntas en ocho bloques, en español e inglés, con el resultado en tu correo) está disponible con la suscripción anual a <a href="https://medpedia.net/" style="color:inherit;font-weight:700">Medpedia</a>.' : 'Five free sample questions with four answers and an explanation. The full psychology exam (over 200 questions in eight topics, in English and Spanish, with your result by email) comes with the annual <a href="https://medpedia.net/" style="color:inherit;font-weight:700">Medpedia</a> subscription.'}</p></div><div class="actions" style="margin:0"><a class="btn primary" style="background:var(--gold);border-color:var(--gold);color:#fff" href="{{L}}${es ? "examenes" : "exams"}/">${es ? "Hacer el examen de muestra →" : "Take the sample exam →"}</a><a class="btn" style="color:var(--darkink);border-color:rgba(255,255,255,.45);background:transparent" href="https://medpedia.net/">${es ? "Suscribirse en Medpedia" : "Subscribe on Medpedia"}</a></div></div></section>
 
+<section class="section wrap" id="${es ? "psiquiatria" : "psychiatry"}" style="padding-bottom:0">
+  <div class="shead"><div><span class="eyebrow">${es ? "Nuevo · Psicología, psiquiatría y salud mental" : "New · Psychology, psychiatry and mental health"}</span><h2>${es ? "Dos enfoques, una atención conectada" : "Two approaches, one connected care"}</h2></div><p>${es ? "La psicología conserva su espacio. La nueva área médica añade evaluación psiquiátrica, trastornos, psicofármacos y otros tratamientos, conectados con los dossiers que ya existen." : "Psychology keeps its place. The new medical area adds psychiatric assessment, disorders, psychotropic drugs and other treatments, linked to the existing dossiers."}</p></div>
+  <div class="grid g4">
+    <a class="card" href="{{L}}${S.salud[lang]}/"><span class="tag">${es ? "Psicología clínica" : "Clinical psychology"}</span><h3>${es ? "Salud mental y terapias" : "Mental health and therapies"}</h3><p>${es ? "Los diez dossiers de siempre, con sus textos y direcciones." : "The ten dossiers, with the same texts and addresses."}</p><span class="more">${T[lang].leer} →</span></a>
+    <a class="card" href="{{L}}${pqR(1, lang)}"><span class="tag">${es ? "Psiquiatría" : "Psychiatry"}</span><h3>${es ? `${PQ.C.length} trastornos` : `${PQ.C.length} disorders`}</h3><p>${es ? "Catálogo por grupos con buscador, enlazado a cada dossier." : "Catalogue by group with search, linked to each dossier."}</p><span class="more">${T[lang].leer} →</span></a>
+    <a class="card" href="{{L}}${pqR(3, lang)}"><span class="tag">${es ? "Psiquiatría" : "Psychiatry"}</span><h3>${es ? "Psicofármacos y seguridad" : "Psychotropic drugs and safety"}</h3><p>${es ? "Familias, controles, interacciones y retirada supervisada." : "Families, monitoring, interactions and supervised withdrawal."}</p><span class="more">${T[lang].leer} →</span></a>
+    <a class="card" href="{{L}}${pqR(2, lang)}"><span class="tag">${es ? "Psiquiatría" : "Psychiatry"}</span><h3>${es ? "Evaluación, tratamientos y guías" : "Assessment, treatments and guidelines"}</h3><p>${es ? "Pruebas dirigidas, TEC, estimulación magnética y guías oficiales." : "Targeted tests, ECT, magnetic stimulation and official guidelines."}</p><span class="more">${T[lang].leer} →</span></a>
+  </div>
+  <p style="margin-top:12px"><a class="btn primary" href="{{L}}${pqR(0, lang)}">${es ? "Entrar en Psiquiatría" : "Enter Psychiatry"} →</a></p>
+</section>
+
 <section class="section wrap">
   <div class="shead"><div><span class="eyebrow">${es ? "Tres formas de entrar" : "Three ways in"}</span><h2>${es ? "Descubrir, comprender, participar" : "Discover, understand, take part"}</h2></div></div>
   <div class="doors">
     <div class="door"><span class="tag">${es ? "Descubrir" : "Discover"}</span><h3>${es ? "Historias e ideas" : "Stories and ideas"}</h3><ul><li><a href="{{L}}${S.historia[lang]}/">${es ? "Historia en 24 capítulos" : "History in 24 chapters"}</a></li><li><a href="{{L}}${S.figuras[lang]}/">${es ? "Grandes figuras" : "Key figures"}</a></li><li><a href="{{L}}${S.explorar[lang]}/#escuelas">${es ? "Escuelas y corrientes" : "Schools and movements"}</a></li><li><a href="{{L}}${S.curiosidades[lang]}/">${es ? "Experimentos y curiosidades" : "Experiments and curiosities"}</a></li></ul></div>
-    <div class="door"><span class="tag">${es ? "Comprender" : "Understand"}</span><h3>${es ? "Conceptos y vida diaria" : "Concepts and daily life"}</h3><ul><li><a href="{{L}}${S.glosario[lang]}/">${es ? `Glosario de ${GL.length} términos` : `Glossary of ${GL.length} terms`}</a></li><li><a href="{{L}}${S.explorar[lang]}/#mapa">${es ? `Mapa de ${E.AREAS.length} áreas` : `Map of ${E.AREAS.length} areas`}</a></li><li><a href="{{L}}${S.explorar[lang]}/#ramas">${es ? "Ramas aplicadas" : "Applied branches"}</a></li><li><a href="{{L}}${S.vida[lang]}/">${es ? "Preguntas cotidianas" : "Everyday questions"}</a></li><li><a href="{{L}}${S.momentos[lang]}/">${es ? "Momentos difíciles de la vida" : "Life's hard times"}</a></li><li><a href="{{L}}${S.salud[lang]}/">${es ? "Salud mental" : "Mental health"}</a></li><li><a href="{{L}}${S.ayuda[lang]}/">${es ? "Dónde pedir ayuda" : "Where to get help"}</a></li></ul></div>
+    <div class="door"><span class="tag">${es ? "Comprender" : "Understand"}</span><h3>${es ? "Conceptos y vida diaria" : "Concepts and daily life"}</h3><ul><li><a href="{{L}}${S.glosario[lang]}/">${es ? `Glosario de ${GL.length} términos` : `Glossary of ${GL.length} terms`}</a></li><li><a href="{{L}}${S.explorar[lang]}/#mapa">${es ? `Mapa de ${E.AREAS.length} áreas` : `Map of ${E.AREAS.length} areas`}</a></li><li><a href="{{L}}${S.explorar[lang]}/#ramas">${es ? "Ramas aplicadas" : "Applied branches"}</a></li><li><a href="{{L}}${S.vida[lang]}/">${es ? "Preguntas cotidianas" : "Everyday questions"}</a></li><li><a href="{{L}}${S.momentos[lang]}/">${es ? "Momentos difíciles de la vida" : "Life's hard times"}</a></li><li><a href="{{L}}${S.salud[lang]}/">${es ? "Salud mental" : "Mental health"}</a></li><li><a href="{{L}}${pqR(0, lang)}">${es ? "Psiquiatría" : "Psychiatry"}</a></li><li><a href="{{L}}${S.ayuda[lang]}/">${es ? "Dónde pedir ayuda" : "Where to get help"}</a></li></ul></div>
     <div class="door"><span class="tag">${es ? "Participar" : "Take part"}</span><h3>${es ? "Jugar y aprender" : "Play and learn"}</h3><ul><li><a href="{{L}}${S.quiz[lang]}/">Quiz</a></li><li><a href="{{L}}${sec("razonamiento", lang).slice(base(lang).length)}">${es ? "Retos de razonamiento" : "Reasoning challenges"}</a></li><li><a href="{{L}}${S.tests[lang]}/">${es ? "Actividades de reflexión" : "Reflection activities"}</a></li><li><a href="{{L}}${S.aprender[lang]}/">${es ? "Cursos" : "Courses"}</a></li></ul></div>
   </div>
 </section>
@@ -726,6 +737,8 @@ function salud(lang) {
 <h2>${es ? "Cómo está hecho cada dossier" : "How each dossier is built"}</h2>
 <p>${es ? "Qué es · Qué no es · Cómo se evalúa · Qué intervenciones se estudian · Cómo buscar ayuda · Cómo acompañar · Qué mitos evitar." : "What it is · What it is not · How it is assessed · Which interventions are studied · How to seek help · How to support someone · Which myths to avoid."}</p>
 </div><div class="wrap"><h2>${es ? "Dossiers" : "Dossiers"}</h2><div class="grid">${SALUD.map((d, i) => `<a class="card" href="{{L}}${dosURL(i, lang).slice(base(lang).length)}">${cimg(I.DOSSIERS[i])}<h3>${d.t[lang]}</h3><p>${d.d[lang]}</p><span class="more">${T[lang].leer} →</span></a>`).join("")}</div></div><div class="wrap narrow prose">
+<h2>${es ? "Psiquiatría" : "Psychiatry"}</h2>
+<p>${es ? "La mirada médica, en un área propia: trastornos por grupos, evaluación y pruebas, psicofármacos, otros tratamientos y guías clínicas." : "The medical view, in its own area: disorders by group, assessment and tests, psychotropic drugs, other treatments and clinical guidelines."} <a href="{{L}}${pqR(0, lang)}">${es ? "Entrar en Psiquiatría" : "Enter Psychiatry"} →</a></p>
 <h2>${es ? "Clasificación de los trastornos mentales" : "Classification of mental disorders"}</h2>
 <p>${es ? "Cómo ordenan los trastornos mentales la CIE-11 de la OMS y el DSM-5-TR, en 22 grandes grupos, con enlaces a las fuentes oficiales." : "How WHO's ICD-11 and the DSM-5-TR organise mental disorders, in 22 major groups, with links to the official sources."} <a href="{{L}}${clBase(lang).slice(base(lang).length)}">${es ? "Ver la clasificación" : "See the classification"} →</a></p>
 <h2>${es ? "Terapias" : "Therapies"}</h2>
@@ -762,6 +775,101 @@ function consulta(lang) {
 </div><div class="wrap"><div class="grid">${CONSULTA.map((c, i) => `<a class="card" href="{{L}}${conURL(i, lang).slice(base(lang).length)}"><span class="tag">${es ? "Reflexión" : "Reflection"}</span><h3>${c.t[lang]}</h3><p>${c.d[lang]}</p><span class="more">${T[lang].leer} →</span></a>`).join("")}</div></div><div class="wrap narrow prose">
 <p><a href="{{L}}${S.autor[lang]}/">${es ? "Quién está detrás" : "Who is behind it"}</a> →</p></div>`;
   return page({ lang, rel: sec("consulta", lang), alt: sec("consulta", lang === "es" ? "en" : "es"), title: es ? "Desde la consulta" : "From the surgery", desc: es ? "Reflexiones de un médico de familia sobre psicología y atención primaria." : "Reflections from a family doctor on psychology and primary care.", crumbs: [[es ? "Desde la consulta" : "From the surgery"]], body });
+}
+
+// ---------- PSIQUIATRÍA (ampliación médica, 30-11-2026) ----------
+// Área nueva que enlaza los dossiers de salud mental sin modificarlos.
+const PQ = require("./src/data/psiquiatria");
+const PQS = { es: ["", "trastornos", "evaluacion", "psicofarmacos", "tratamientos", "guias"], en: ["", "disorders", "assessment", "psychotropic-drugs", "treatments", "guidelines"] };
+const PQN = { es: ["Portal", "Trastornos", "Evaluación", "Psicofármacos", "Otros tratamientos", "Guías"], en: ["Overview", "Disorders", "Assessment", "Psychotropic drugs", "Other treatments", "Guidelines"] };
+const pqURL = (i, lang) => sec("psiquiatria", lang, PQS[lang][i]);
+const pqR = (i, lang) => pqURL(i, lang).slice(base(lang).length);
+const pqSub = (cur, lang) => `<nav class="wrap psub" aria-label="${lang === "es" ? "Psiquiatría" : "Psychiatry"}">${PQN[lang].map((n, i) => i === cur ? `<a class="on" aria-current="page">${n}</a>` : `<a href="{{L}}${pqR(i, lang)}">${n}</a>`).join("")}</nav>`;
+const pqHelp = (lang) => lang === "es" ? `<div class="note warn"><b>Información, no consulta.</b> Esta área explica cómo se evalúan y tratan los trastornos mentales; no sirve para diagnosticar ni para decidir un tratamiento. No inicies, cambies ni suspendas una medicación por tu cuenta. En España, la <b>Línea 024</b> atiende gratis las 24 horas; en una emergencia, llama al <b>112</b>. <a href="{{L}}${S.ayuda.es}/">Dónde pedir ayuda →</a></div>` : `<div class="note warn"><b>Information, not a consultation.</b> This area explains how mental disorders are assessed and treated; it cannot diagnose or decide on treatment. Never start, change or stop a medicine on your own. In Spain, <b>024</b> is free and open 24 hours; in an emergency call <b>112</b>. Elsewhere, contact your local helpline or emergency services. <a href="{{L}}${S.ayuda.en}/">Where to get help →</a></div>`;
+const dosBySlug = (slug) => SALUD.findIndex((d) => d.slug.es === slug);
+const pqPage = (i, lang, title, desc, body) => page({ lang, rel: pqURL(i, lang), alt: pqURL(i, lang === "es" ? "en" : "es"), title, desc, nav: "psiquiatria", crumbs: i ? [[lang === "es" ? "Psiquiatría" : "Psychiatry", pqURL(0, lang)], [PQN[lang][i]]] : [[lang === "es" ? "Psiquiatría" : "Psychiatry"]], body, kind: lang === "es" ? "Psiquiatría" : "Psychiatry" });
+const pqCards = (rows, lang, tag) => `<div class="grid">${rows.map((r) => `<div class="card"><span class="tag">${tag}</span><h3>${r[lang === "es" ? 0 : 1]}</h3><p>${r[lang === "es" ? 2 : 3]}</p></div>`).join("")}</div>`;
+
+function psiqPortal(lang) {
+  const es = lang === "es";
+  const secs = [1, 2, 3, 4, 5].map((i) => [i, {
+    1: es ? [`${PQ.C.length} trastornos y situaciones clínicas, por grupos, con buscador y enlace a cada dossier.`] : [`${PQ.C.length} disorders and clinical situations, by group, with search and a link to each dossier.`],
+    2: es ? ["Entrevista, diagnóstico diferencial, pruebas dirigidas, escalas y seguimiento."] : ["Interview, differential diagnosis, targeted tests, scales and monitoring."],
+    3: es ? [`${PQ.MEDS.length} familias de medicamentos: para qué se usan, controles, interacciones y seguridad.`] : [`${PQ.MEDS.length} drug families: what they are used for, monitoring, interactions and safety.`],
+    4: es ? ["TEC, estimulación magnética, psicoeducación, rehabilitación y atención especializada."] : ["ECT, magnetic stimulation, psychoeducation, rehabilitation and specialist care."],
+    5: es ? ["Guías oficiales con su fecha de publicación o actualización."] : ["Official guidelines with their publication or update date."],
+  }[i][0]]);
+  const body = phead(es ? "Psicología, psiquiatría y salud mental" : "Psychology, psychiatry and mental health", es ? "Psiquiatría con contexto" : "Psychiatry in context",
+    es ? "Una ampliación médica de la psicología clínica que ya existe en Psycholopedia: evaluación psiquiátrica, trastornos, psicofármacos y otros tratamientos, conectados con los dossiers de salud mental." : "A medical extension of the clinical psychology already on Psycholopedia: psychiatric assessment, disorders, psychotropic drugs and other treatments, linked to the mental health dossiers.") + pqSub(0, lang) + `
+<div class="wrap narrow prose">${pqHelp(lang)}
+<h2>${es ? "Dos enfoques, una atención conectada" : "Two approaches, one connected care"}</h2>
+<p>${es ? "La psicología estudia cómo pensamos, sentimos y nos comportamos, y ofrece tratamientos psicológicos con eficacia demostrada. La psiquiatría es la especialidad médica que diagnostica y trata los trastornos mentales teniendo en cuenta también el cuerpo: las enfermedades físicas que pueden imitarlos, los medicamentos y su seguridad, y las situaciones que requieren atención urgente o especializada. En la práctica, ambas trabajan juntas." : "Psychology studies how we think, feel and behave, and offers psychological treatments with proven effectiveness. Psychiatry is the medical specialty that diagnoses and treats mental disorders while also taking the body into account: physical illnesses that can mimic them, medicines and their safety, and situations that need urgent or specialist care. In practice, the two work together."}</p>
+<p>${es ? "Los diez dossiers de salud mental siguen siendo los textos de referencia psicológica, con sus mismas direcciones. Esta área no los sustituye: los enlaza y añade la mirada médica." : "The ten mental health dossiers remain the psychological reference texts, at the same addresses. This area does not replace them: it links to them and adds the medical view."}</p>
+</div>
+<section class="wrap section" style="padding-top:10px"><div class="grid">${secs.map(([i, d]) => `<a class="card" href="{{L}}${pqR(i, lang)}"><span class="tag">${es ? "Psiquiatría" : "Psychiatry"}</span><h3>${PQN[lang][i]}</h3><p>${d}</p><span class="more">${T[lang].leer} →</span></a>`).join("")}<a class="card" href="{{L}}${S.salud[lang]}/"><span class="tag">${es ? "Psicología clínica" : "Clinical psychology"}</span><h3>${es ? "Dossiers de salud mental" : "Mental health dossiers"}</h3><p>${es ? "Los diez dossiers originales: qué es cada problema, cómo se evalúa, qué ayuda y cómo acompañar." : "The ten original dossiers: what each problem is, how it is assessed, what helps and how to support someone."}</p><span class="more">${T[lang].leer} →</span></a></div></section>
+<div class="wrap narrow prose">
+<h2>${es ? "Dossiers de salud mental" : "Mental health dossiers"}</h2>
+<ul>${SALUD.map((d, i) => `<li><a href="{{L}}${dosURL(i, lang).slice(base(lang).length)}">${d.t[lang]}</a></li>`).join("")}</ul>
+<p>${es ? "Más contexto en" : "More context in"} <a href="{{L}}${clBase(lang).slice(base(lang).length)}">${es ? "la clasificación CIE-11 y DSM-5-TR" : "the ICD-11 and DSM-5-TR classification"}</a> ${es ? "y en" : "and in"} <a href="{{L}}${S.consulta[lang]}/">${es ? "Desde la consulta" : "From the surgery"}</a>.</p>
+<h2>${es ? "Formación" : "Learning"}</h2>
+<p>${es ? "El quiz, los cursos y los exámenes de psicología se mantienen como están. La psiquiatría tendrá su propio banco de preguntas, separado del de psicología, con el examen completo en" : "The quiz, courses and psychology exams stay as they are. Psychiatry will have its own question bank, separate from psychology, with the full exam on"} <a href="https://medpedia.net/">Medpedia</a>.</p>
+<ul><li><a href="{{L}}${S.quiz[lang]}/">Quiz</a></li><li><a href="{{L}}${S.aprender[lang]}/">${es ? "Cursos" : "Courses"}</a></li><li><a href="{{L}}${es ? "examenes" : "exams"}/">${es ? "Exámenes tipo test de psicología" : "Psychology multiple-choice exams"}</a></li><li><a href="{{L}}${S.tests[lang]}/">${es ? "Tests y actividades de reflexión (no son pruebas diagnósticas)" : "Tests and reflection activities (not diagnostic tests)"}</a></li></ul>
+<h2>${es ? "Cómo crecerá esta área" : "How this area will grow"}</h2>
+<p>${es ? "Cada trastorno tendrá un complemento médico propio, distinto del dossier psicológico: evaluación y diagnóstico diferencial, pruebas indicadas y sus límites, opciones de tratamiento, seguridad y seguimiento, situaciones especiales (infancia, embarazo, lactancia, edad avanzada) y guías con su versión. Empezaremos por depresión, trastorno bipolar, psicosis, ansiedad y seguridad de los psicofármacos." : "Each disorder will get its own medical companion, distinct from the psychological dossier: assessment and differential diagnosis, indicated tests and their limits, treatment options, safety and monitoring, special situations (childhood, pregnancy, breastfeeding, older age) and guidelines with their version. We will start with depression, bipolar disorder, psychosis, anxiety and psychotropic drug safety."}</p>
+${meta(lang)}</div>`;
+  return pqPage(0, lang, es ? "Psiquiatría: trastornos, evaluación y tratamientos" : "Psychiatry: disorders, assessment and treatments", es ? "Área de psiquiatría de Psycholopedia: trastornos mentales, evaluación médica, psicofármacos, otros tratamientos y guías clínicas, conectados con los dossiers de salud mental." : "Psycholopedia's psychiatry area: mental disorders, medical assessment, psychotropic drugs, other treatments and clinical guidelines, linked to the mental health dossiers.", body);
+}
+
+function psiqTrastornos(lang) {
+  const es = lang === "es";
+  const cl = CL.G;
+  const card = (c) => { const [g, nes, nen, des, den, dos, cla] = c; const di = dos ? dosBySlug(dos) : -1; const gi = cla ? cl.findIndex((x) => x.slug.es === cla) : -1;
+    const links = [di >= 0 ? `<a href="{{L}}${dosURL(di, lang).slice(base(lang).length)}">${es ? "Dossier" : "Dossier"}: ${SALUD[di].t[lang]}</a>` : "", gi >= 0 ? `<a href="{{L}}${clURL(cl[gi], lang).slice(base(lang).length)}">${es ? "Clasificación" : "Classification"}: ${cl[gi].t[lang]}</a>` : ""].filter(Boolean);
+    return `<div class="card pqc" data-g="${g}" data-s="${esc((nes + " " + nen + " " + PQ.G[g].es + " " + PQ.G[g].en).toLowerCase())}"><span class="tag">${PQ.G[g][lang]}</span><h3>${es ? nes : nen}</h3><p>${es ? des : den}</p>${links.length ? `<p class="pqlinks">${links.join("")}</p>` : ""}<p style="margin-top:8px"><span class="pill soon">${es ? "Complemento médico en preparación" : "Medical companion in preparation"}</span></p></div>`; };
+  const body = phead(es ? "Psiquiatría" : "Psychiatry", es ? "Trastornos y situaciones clínicas" : "Disorders and clinical situations",
+    es ? `${PQ.C.length} temas agrupados como en la práctica clínica. Cada ficha enlaza el dossier psicológico que ya existe y, cuando procede, su lugar en la clasificación.` : `${PQ.C.length} topics grouped as in clinical practice. Each card links to the existing psychological dossier and, where relevant, its place in the classification.`) + pqSub(1, lang) + `
+<div class="wrap">${pqHelp(lang)}
+<p style="color:var(--mute)">${es ? "El autismo se aborda desde los apoyos y las condiciones asociadas, no como una enfermedad que curar." : "Autism is approached through support and associated conditions, not as an illness to be cured."}</p>
+<form class="search pqsearch" role="search" onsubmit="return false"><input type="search" id="pq-q" placeholder="${es ? "Busca: bipolar, pánico, insomnio…" : "Search: bipolar, panic, insomnia…"}" aria-label="${es ? "Buscar un trastorno" : "Search for a disorder"}" autocomplete="off"></form>
+<div class="filters" id="pq-f"><button type="button" class="on" data-g="*">${es ? "Todos" : "All"}</button>${Object.entries(PQ.G).map(([k, v]) => `<button type="button" data-g="${k}">${v[lang]}</button>`).join("")}</div>
+<p id="pq-n" class="meta" aria-live="polite" style="margin:0 0 10px">${PQ.C.length} ${es ? "temas" : "topics"}</p>
+<div class="grid" id="pq-grid" data-one="${es ? "tema" : "topic"}" data-many="${es ? "temas" : "topics"}" data-none="${es ? "No hay coincidencias. Prueba otro término o grupo." : "No matches. Try another term or group."}">${PQ.C.map(card).join("")}</div>
+${meta(lang)}</div>`;
+  return pqPage(1, lang, es ? "Trastornos mentales: catálogo de psiquiatría" : "Mental disorders: psychiatry catalogue", es ? `Catálogo de ${PQ.C.length} trastornos mentales y situaciones clínicas por grupos: ánimo, ansiedad, trauma, psicosis, alimentación, adicciones, neurodesarrollo, personalidad, sueño y más.` : `Catalogue of ${PQ.C.length} mental disorders and clinical situations by group: mood, anxiety, trauma, psychosis, eating, addictions, neurodevelopment, personality, sleep and more.`, body);
+}
+
+function psiqEvaluacion(lang) {
+  const es = lang === "es";
+  const body = phead(es ? "Psiquiatría" : "Psychiatry", es ? "Evaluación, pruebas y seguimiento" : "Assessment, tests and monitoring", es ? "No todo síntoma tiene una sola causa. Las pruebas se eligen por la sospecha clínica y por la seguridad del tratamiento; la entrevista y el contexto son lo central." : "Not every symptom has a single cause. Tests are chosen according to clinical suspicion and treatment safety; the interview and the context come first.") + pqSub(2, lang) + `
+<div class="wrap">${pqHelp(lang)}${pqCards(PQ.EVAL, lang, es ? "Evaluación" : "Assessment")}
+<div class="wrap narrow prose" style="padding:0"><p class="note">${es ? "Los tests y las actividades de reflexión de Psycholopedia conservan su finalidad divulgativa y no se convertirán en pruebas diagnósticas. Los cuestionarios clínicos de libre uso están en" : "Psycholopedia's tests and reflection activities keep their educational purpose and will not become diagnostic tests. The free-to-use clinical questionnaires are in"} <a href="{{L}}${sec("libres", lang).slice(base(lang).length)}">${es ? "Tests de libre uso" : "Free-to-use tests"}</a>, ${es ? "con sus límites explicados." : "with their limits explained."}</p>
+<p>${es ? "Para saber cómo se clasifican los trastornos, consulta" : "To learn how disorders are classified, see"} <a href="{{L}}${clBase(lang).slice(base(lang).length)}">${es ? "la clasificación CIE-11 y DSM-5-TR" : "the ICD-11 and DSM-5-TR classification"}</a>.</p>${meta(lang)}</div></div>`;
+  return pqPage(2, lang, es ? "Evaluación psiquiátrica: entrevista, pruebas y seguimiento" : "Psychiatric assessment: interview, tests and monitoring", es ? "Cómo se evalúa en psiquiatría: entrevista y examen mental, diagnóstico diferencial, analítica dirigida, escalas, neuroimagen y seguimiento de la medicación." : "How psychiatric assessment works: interview and mental state examination, differential diagnosis, targeted tests, scales, neuroimaging and medication monitoring.", body);
+}
+
+function psiqFarmacos(lang) {
+  const es = lang === "es";
+  const body = phead(es ? "Psiquiatría · Información farmacológica, no prescripción" : "Psychiatry · Drug information, not prescribing", es ? "Psicofármacos y seguridad" : "Psychotropic drugs and safety", es ? "Para qué se usa cada familia, qué controles necesita, qué interacciones importan y por qué la retirada debe ser supervisada. Sin recomendaciones de dosis." : "What each family is used for, which checks it needs, which interactions matter and why stopping must be supervised. No dosing advice.") + pqSub(3, lang) + `
+<div class="wrap">${pqHelp(lang)}<div class="grid">${PQ.MEDS.map((m) => `<div class="card"><span class="tag">${es ? m[0] : m[1]}</span><h3 style="font-size:15.5px">${es ? m[2] : m[3]}</h3><p>${es ? m[4] : m[5]}</p></div>`).join("")}</div>
+<div class="wrap narrow prose" style="padding:0"><p class="note">${es ? "Las listas son orientativas: pertenecer a una familia no implica tener las mismas indicaciones. La indicación autorizada depende del producto, la edad y el país. Consulta siempre la ficha técnica." : "The lists are only a guide: belonging to a family does not mean having the same indications. The authorised indication depends on the product, age and country. Always check the product information."}</p>
+<p><a href="https://cima.aemps.es/" rel="noopener">AEMPS · CIMA ↗</a> · <a href="https://www.ema.europa.eu/" rel="noopener">EMA ↗</a> · <a href="https://farmacos.ai" rel="noopener">Farmacos.ai ↗</a></p>${meta(lang)}</div></div>`;
+  return pqPage(3, lang, es ? "Psicofármacos: familias, controles y seguridad" : "Psychotropic drugs: families, monitoring and safety", es ? "Antidepresivos, antipsicóticos, clozapina, litio y estabilizadores, benzodiacepinas, tratamientos del TDAH y de las adicciones: usos, controles, interacciones y seguridad." : "Antidepressants, antipsychotics, clozapine, lithium and mood stabilisers, benzodiazepines, ADHD and addiction treatments: uses, monitoring, interactions and safety.", body);
+}
+
+function psiqTratamientos(lang) {
+  const es = lang === "es";
+  const body = phead(es ? "Psiquiatría" : "Psychiatry", es ? "Tratamientos más allá del medicamento" : "Treatments beyond medication", es ? "Los contenidos de psicoterapia se conservan en sus páginas. Aquí se explica cómo se coordinan con las decisiones médicas y qué otras intervenciones existen." : "The psychotherapy content stays on its own pages. Here we explain how it fits with medical decisions and what other interventions exist.") + pqSub(4, lang) + `
+<div class="wrap">${pqHelp(lang)}${pqCards(PQ.TRAT, lang, es ? "Tratamiento" : "Treatment")}
+<div class="wrap narrow prose" style="padding:0"><p>${es ? "Enfoques psicoterapéuticos:" : "Psychotherapy approaches:"} <a href="{{L}}${es ? "explorar/escuelas/psicologia-cognitiva/" : "explore/schools/cognitive-psychology/"}">${es ? "cognitivo-conductual" : "cognitive-behavioural"}</a>, <a href="{{L}}${es ? "explorar/escuelas/enfoques-contextuales/" : "explore/schools/contextual-approaches/"}">${es ? "terapias contextuales" : "contextual therapies"}</a>, <a href="{{L}}${es ? "explorar/escuelas/enfoques-sistemicos/" : "explore/schools/systemic-approaches/"}">${es ? "sistémica" : "systemic"}</a>, <a href="{{L}}${es ? "explorar/escuelas/humanismo/" : "explore/schools/humanism/"}">${es ? "humanista" : "humanistic"}</a> ${es ? "y" : "and"} <a href="{{L}}${es ? "explorar/escuelas/psicoanalisis/" : "explore/schools/psychoanalysis/"}">${es ? "psicodinámica" : "psychodynamic"}</a>.</p>${meta(lang)}</div></div>`;
+  return pqPage(4, lang, es ? "Otros tratamientos en psiquiatría: TEC, EMT y rehabilitación" : "Other psychiatric treatments: ECT, TMS and rehabilitation", es ? "Terapia electroconvulsiva, estimulación magnética transcraneal, psicoeducación familiar, rehabilitación y hospitalización: qué son y cuándo se consideran." : "Electroconvulsive therapy, transcranial magnetic stimulation, family psychoeducation, rehabilitation and hospital care: what they are and when they are considered.", body);
+}
+
+function psiqGuias(lang) {
+  const es = lang === "es";
+  const body = phead(es ? "Psiquiatría · Biblioteca clínica" : "Psychiatry · Clinical library", es ? "Guías clínicas y documentos de referencia" : "Clinical guidelines and reference documents", es ? "Distinguimos la publicación original, la última actualización y la fecha de consulta. Una guía veterana puede seguir vigente." : "We distinguish the original publication, the latest update and the date checked. An older guideline may still be current.") + pqSub(5, lang) + `
+<div class="wrap"><div class="grid">${PQ.GUIAS.map((g) => `<a class="card" href="${g[4]}" rel="noopener"><span class="tag">${es ? g[2] : g[3]}</span><h3>${es ? g[0] : g[1]}</h3><p>${es ? g[5] : g[6]}</p><span class="more">${es ? "Documento oficial" : "Official document"} ↗</span></a>`).join("")}</div>
+<div class="wrap narrow prose" style="padding:0"><p class="note">${es ? "Referencias comprobadas el 30 de noviembre de 2026. Las recomendaciones de otros países deben contextualizarse para España." : "References checked on 30 November 2026. Recommendations from other countries need to be put in context for each health system."}</p>${meta(lang)}</div></div>`;
+  return pqPage(5, lang, es ? "Guías clínicas de psiquiatría" : "Psychiatry clinical guidelines", es ? "Guías de referencia en psiquiatría (NICE, OMS mhGAP, VA/DoD, AEMPS) con su fecha de publicación o actualización." : "Reference guidelines in psychiatry (NICE, WHO mhGAP, VA/DoD, AEMPS) with their publication or update date.", body);
 }
 
 // ---------- PROYECTO ----------
@@ -1017,6 +1125,7 @@ for (const lang of LANGS) {
   write(sec("aprender", lang), aprender(lang));
   P.CURSOS.forEach((c, ci) => c.lecciones.forEach((_, li) => write(lecURL(ci, li, lang), leccion(ci, li, lang))));
   write(sec("salud", lang), salud(lang));
+  [psiqPortal, psiqTrastornos, psiqEvaluacion, psiqFarmacos, psiqTratamientos, psiqGuias].forEach((f, i) => write(pqURL(i, lang), f(lang)));
   SALUD.forEach((_, i) => write(dosURL(i, lang), dossier(i, lang)));
   write(clBase(lang), clasifIndex(lang));
   CL.G.forEach((_, i) => write(clURL(CL.G[i], lang), clasifGrupo(i, lang)));

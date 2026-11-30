@@ -287,3 +287,11 @@ a.gl{text-decoration-style:dotted;text-underline-offset:3px}
 .brand{gap:12px;font-size:23px}.brand .sym{width:48px;height:48px;border:0;flex:0 0 48px}.brand .sym img{width:48px!important;height:48px!important}
 @media (max-width:600px){.brand{gap:9px;font-size:20px}.brand .sym{width:38px;height:38px;flex-basis:38px}.brand .sym img{width:38px!important;height:38px!important}}
 .brand .sym{background:url(/assets/favicon.svg) center/contain no-repeat;color:transparent;font-size:0}
+/* Psiquiatría */
+.psub{display:flex;flex-wrap:wrap;gap:6px;margin:-6px auto 18px}
+.psub a{border:1px solid var(--line);background:var(--card);color:var(--accent);border-radius:20px;padding:5px 12px;font:600 13.5px var(--sans);text-decoration:none}
+.psub a:hover{border-color:var(--accent2)}
+.psub a.on{background:var(--accent);border-color:var(--accent);color:var(--onaccent)}
+.pqsearch{max-width:520px;margin:6px 0 12px}
+.pqlinks{margin-top:8px!important}
+.pqlinks a{display:block;font-size:13.5px;font-weight:600;color:var(--accent);margin-top:3px}
