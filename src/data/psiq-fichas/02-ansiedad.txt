@@ -1,0 +1,637 @@
+## 6 | ansiedad-generalizada | generalised-anxiety
+fa: sertralina escitalopram duloxetina venlafaxina pregabalina
+[es]
+R: La ansiedad generalizada es una preocupación excesiva y difícil de controlar sobre muchos temas cotidianos, presente la mayoría de los días durante meses, con tensión y síntomas físicos. Es frecuente, suele acompañarse de depresión y responde bien a la TCC y a algunos antidepresivos.
+S: Síntomas y diagnóstico
+- Preocupación persistente por salud, trabajo, dinero o familia, desproporcionada a la situación.
+- Inquietud, tensión muscular, cansancio, irritabilidad, dificultad para concentrarse y problemas de sueño.
+- Para el diagnóstico, los síntomas duran varios meses (seis en el DSM-5-TR) y causan malestar o afectan al funcionamiento.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de depresión, trastorno de pánico, TOC, ansiedad por la salud y TEPT.
+- Descartar hipertiroidismo, arritmias, consumo excesivo de cafeína, abstinencia de alcohol o sedantes y efectos de fármacos.
+- El GAD-7 ayuda a medir la intensidad y la evolución.
+P: Pruebas: cuándo y para qué
+- Analítica con función tiroidea y electrocardiograma si hay palpitaciones o síntomas físicos nuevos.
+- No hay pruebas que diagnostiquen la ansiedad.
+T: Tratamiento psicológico y social
+- Primer escalón: psicoeducación y autoayuda guiada o grupos psicoeducativos.
+- TCC individual centrada en la preocupación y la intolerancia a la incertidumbre, o relajación aplicada.
+- Ejercicio regular, sueño, reducir alcohol y cafeína.
+F: Medicación
+- ISRS como la sertralina o el escitalopram son la primera opción; alternativas son IRSN y pregabalina.
+- Las benzodiacepinas solo en crisis y a corto plazo por el riesgo de dependencia.
+- El efecto tarda semanas; se mantiene varios meses tras la mejoría.
+V: Seguridad y seguimiento
+- Inquietud inicial con antidepresivos; revisión precoz.
+- Pregabalina: riesgo de abuso y de depresión respiratoria combinada con opioides.
+- Retirada gradual de cualquier tratamiento.
+E: Situaciones especiales
+- Niños y adolescentes: TCC adaptada y participación de la familia.
+- Mayores: cuidado con sedantes por caídas y confusión.
+U: Cuándo pedir ayuda urgente
+- Dolor en el pecho, falta de aire intensa o síntomas nuevos: descartar urgencia médica (112).
+- Ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- NICE CG113: Ansiedad generalizada y trastorno de pánico en adultos.
+- Guía de Práctica Clínica del SNS para el manejo de pacientes con trastornos de ansiedad en atención primaria (GuíaSalud).
+[en]
+R: Generalised anxiety is excessive, hard-to-control worry about many everyday matters, present most days for months, with tension and physical symptoms. It is common, often comes with depression and responds well to CBT and some antidepressants.
+S: Symptoms and diagnosis
+- Persistent worry about health, work, money or family, out of proportion to the situation.
+- Restlessness, muscle tension, fatigue, irritability, poor concentration and sleep problems.
+- For a diagnosis, symptoms last several months (six in DSM-5-TR) and cause distress or affect functioning.
+D: Assessment and differential diagnosis
+- Distinguish from depression, panic disorder, OCD, health anxiety and PTSD.
+- Rule out hyperthyroidism, arrhythmias, excess caffeine, alcohol or sedative withdrawal and drug effects.
+- The GAD-7 helps measure severity and progress.
+P: Tests: when and why
+- Blood tests with thyroid function and an ECG if there are palpitations or new physical symptoms.
+- No test diagnoses anxiety.
+T: Psychological and social treatment
+- First step: psychoeducation and guided self-help or psychoeducational groups.
+- Individual CBT focused on worry and intolerance of uncertainty, or applied relaxation.
+- Regular exercise, sleep, less alcohol and caffeine.
+F: Medication
+- SSRIs such as sertraline or escitalopram are first choice; alternatives are SNRIs and pregabalin.
+- Benzodiazepines only in crises and short term because of dependence risk.
+- The effect takes weeks; treatment continues for months after improvement.
+V: Safety and monitoring
+- Early restlessness with antidepressants; review early.
+- Pregabalin: risk of misuse and of respiratory depression combined with opioids.
+- Any treatment is stopped gradually.
+E: Special situations
+- Children and adolescents: adapted CBT with family involvement.
+- Older people: caution with sedatives because of falls and confusion.
+U: When to seek urgent help
+- Chest pain, severe breathlessness or new symptoms: rule out a medical emergency (in Spain, 112).
+- Suicidal thoughts: 024 or 112.
+G: Reference guidelines
+- NICE CG113: Generalised anxiety disorder and panic disorder in adults.
+- Spanish National Health System guideline on anxiety disorders in primary care (GuíaSalud).
+
+## 7 | trastorno-de-panico | panic-disorder
+fa: sertralina escitalopram paroxetina venlafaxina clomipramina
+[es]
+R: El trastorno de pánico consiste en crisis de miedo intenso que aparecen de forma inesperada y repetida, seguidas de preocupación por sufrir nuevas crisis o de cambios de conducta para evitarlas. Las crisis asustan mucho pero no son peligrosas, y el tratamiento suele ser muy eficaz.
+S: Síntomas y diagnóstico
+- Crisis súbitas que alcanzan su máximo en minutos: palpitaciones, falta de aire, opresión torácica, mareo, temblor, hormigueos.
+- Miedo a morir, a perder el control o a «volverse loco».
+- Ansiedad anticipatoria y evitación de lugares o actividades.
+- Con frecuencia se asocia a agorafobia.
+D: Evaluación y diagnóstico diferencial
+- Primera crisis: descartar causas médicas como arritmias, angina, asma, hipertiroidismo o hipoglucemia.
+- Consumo de cafeína, estimulantes, cannabis o abstinencia de alcohol o benzodiacepinas.
+- Diferenciar de ansiedad social, fobias específicas, TEPT y ansiedad generalizada.
+P: Pruebas: cuándo y para qué
+- Electrocardiograma y analítica básica con función tiroidea, sobre todo en la primera valoración.
+- Evitar repetir pruebas si ya se descartó una causa física: refuerza el miedo.
+T: Tratamiento psicológico y social
+- La TCC con exposición interoceptiva y a situaciones evitadas es el tratamiento de elección.
+- Psicoeducación sobre el ciclo del pánico y la hiperventilación.
+- Reducir conductas de seguridad y visitas repetidas a urgencias.
+F: Medicación
+- ISRS como primera opción; alternativas son la venlafaxina o la clomipramina.
+- Las benzodiacepinas no se recomiendan para el tratamiento a largo plazo.
+V: Seguridad y seguimiento
+- Al iniciar ISRS puede aumentar la inquietud; empezar con dosis bajas y revisar.
+- Evitar el consumo de alcohol como forma de calmarse.
+E: Situaciones especiales
+- Embarazo: la TCC es la primera opción.
+- Adolescentes: TCC con la familia.
+U: Cuándo pedir ayuda urgente
+- Dolor torácico con factores de riesgo cardiaco, desmayo o síntomas diferentes a los habituales: 112.
+- Ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- NICE CG113: Ansiedad generalizada y trastorno de pánico en adultos.
+- Guía de Práctica Clínica del SNS sobre trastornos de ansiedad en atención primaria (GuíaSalud).
+[en]
+R: Panic disorder consists of attacks of intense fear that come unexpectedly and repeatedly, followed by worry about further attacks or changes in behaviour to avoid them. Attacks are very frightening but not dangerous, and treatment is usually very effective.
+S: Symptoms and diagnosis
+- Sudden attacks peaking within minutes: palpitations, breathlessness, chest tightness, dizziness, trembling, tingling.
+- Fear of dying, losing control or "going mad".
+- Anticipatory anxiety and avoidance of places or activities.
+- Often associated with agoraphobia.
+D: Assessment and differential diagnosis
+- First attack: rule out medical causes such as arrhythmias, angina, asthma, hyperthyroidism or hypoglycaemia.
+- Caffeine, stimulants, cannabis or alcohol or benzodiazepine withdrawal.
+- Distinguish from social anxiety, specific phobias, PTSD and generalised anxiety.
+P: Tests: when and why
+- ECG and basic bloods with thyroid function, especially at first assessment.
+- Avoid repeating tests once a physical cause is excluded: it reinforces fear.
+T: Psychological and social treatment
+- CBT with interoceptive exposure and exposure to avoided situations is the treatment of choice.
+- Psychoeducation about the panic cycle and hyperventilation.
+- Reduce safety behaviours and repeated emergency visits.
+F: Medication
+- SSRIs first; alternatives are venlafaxine or clomipramine.
+- Benzodiazepines are not recommended for long-term treatment.
+V: Safety and monitoring
+- Restlessness may increase when starting SSRIs; start low and review.
+- Avoid using alcohol to calm down.
+E: Special situations
+- Pregnancy: CBT is first choice.
+- Adolescents: CBT with the family.
+U: When to seek urgent help
+- Chest pain with cardiac risk factors, fainting or symptoms unlike usual attacks: in Spain, 112.
+- Suicidal thoughts: 024 or 112.
+G: Reference guidelines
+- NICE CG113: Generalised anxiety disorder and panic disorder in adults.
+- Spanish National Health System guideline on anxiety disorders in primary care (GuíaSalud).
+
+## 8 | agorafobia | agoraphobia
+fa: sertralina escitalopram paroxetina
+[es]
+R: La agorafobia es el miedo intenso a situaciones de las que podría ser difícil escapar o recibir ayuda si aparecen síntomas de pánico, como el transporte público, las multitudes, los espacios abiertos o cerrados o salir solo de casa. Lleva a evitarlas y puede limitar mucho la vida.
+S: Síntomas y diagnóstico
+- Miedo o ansiedad en dos o más tipos de situaciones: transporte, espacios abiertos, espacios cerrados, colas o multitudes, salir solo.
+- Evitación, necesidad de ir acompañado o soportar la situación con gran malestar.
+- Persiste durante meses y afecta al funcionamiento; puede existir con o sin trastorno de pánico.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de fobia específica, ansiedad social, TEPT y depresión con aislamiento.
+- Valorar causas médicas de mareo o caídas en mayores, que generan miedos razonables.
+P: Pruebas: cuándo y para qué
+- Como en el trastorno de pánico, según los síntomas físicos.
+T: Tratamiento psicológico y social
+- TCC con exposición gradual en vivo a las situaciones evitadas, planificada con el terapeuta.
+- Implicar a la familia para no reforzar la evitación.
+- Si la persona no puede salir, empezar con atención domiciliaria o telemática.
+F: Medicación
+- ISRS, igual que en el trastorno de pánico, combinados con la exposición.
+V: Seguridad y seguimiento
+- Evitar benzodiacepinas a largo plazo y el alcohol como forma de afrontamiento.
+E: Situaciones especiales
+- En personas mayores, adaptar la exposición a la movilidad real.
+U: Cuándo pedir ayuda urgente
+- Aislamiento total con depresión o ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- NICE CG113: Ansiedad generalizada y trastorno de pánico en adultos.
+[en]
+R: Agoraphobia is intense fear of situations from which escape or help might be difficult if panic symptoms occur, such as public transport, crowds, open or enclosed spaces or leaving home alone. It leads to avoidance and can greatly restrict life.
+S: Symptoms and diagnosis
+- Fear or anxiety in two or more kinds of situation: transport, open spaces, enclosed spaces, queues or crowds, being out alone.
+- Avoidance, needing a companion or enduring the situation with great distress.
+- It lasts for months and affects functioning; it can occur with or without panic disorder.
+D: Assessment and differential diagnosis
+- Distinguish from specific phobia, social anxiety, PTSD and depression with withdrawal.
+- Consider medical causes of dizziness or falls in older people, which create reasonable fears.
+P: Tests: when and why
+- As in panic disorder, according to physical symptoms.
+T: Psychological and social treatment
+- CBT with gradual in vivo exposure to avoided situations, planned with the therapist.
+- Involve the family so as not to reinforce avoidance.
+- If the person cannot go out, begin with home or remote care.
+F: Medication
+- SSRIs, as in panic disorder, combined with exposure.
+V: Safety and monitoring
+- Avoid long-term benzodiazepines and alcohol as a coping strategy.
+E: Special situations
+- In older people, adapt exposure to real mobility.
+U: When to seek urgent help
+- Complete isolation with depression or suicidal thoughts: in Spain 024 or 112.
+G: Reference guidelines
+- NICE CG113: Generalised anxiety disorder and panic disorder in adults.
+
+## 9 | ansiedad-social | social-anxiety
+fa: sertralina escitalopram paroxetina venlafaxina
+[es]
+R: La ansiedad social es un miedo intenso y persistente a ser observado, juzgado o humillado en situaciones sociales, como hablar, comer en público o conocer gente. No es simple timidez: lleva a evitar esas situaciones y afecta a los estudios, el trabajo y las relaciones.
+S: Síntomas y diagnóstico
+- Miedo a actuar de forma embarazosa o a mostrar síntomas como rubor, temblor o sudor.
+- Evitación o anticipación angustiosa de situaciones sociales o de actuación.
+- Empieza con frecuencia en la adolescencia y tiende a cronificarse sin tratamiento.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de timidez normal, agorafobia, depresión, autismo y trastorno de la personalidad por evitación.
+- Valorar consumo de alcohol o cannabis como forma de afrontar las situaciones.
+P: Pruebas: cuándo y para qué
+- No se necesitan pruebas, salvo dudas médicas concretas.
+T: Tratamiento psicológico y social
+- TCC individual específica para la ansiedad social (modelos de Clark y Wells o de Heimberg) como primera opción.
+- Exposición a situaciones sociales y reducción de conductas de seguridad.
+- Autoayuda guiada basada en TCC si se prefiere.
+F: Medicación
+- ISRS (escitalopram, sertralina) si la persona prefiere medicación o la TCC no basta; alternativas son la venlafaxina o la paroxetina.
+V: Seguridad y seguimiento
+- Revisión al inicio del antidepresivo; mantener al menos seis meses tras la mejoría.
+- Atención al alcohol como «ayuda» social.
+E: Situaciones especiales
+- Niños y adolescentes: TCC con participación de padres y del centro escolar.
+U: Cuándo pedir ayuda urgente
+- Aislamiento con depresión o ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- NICE CG159: Ansiedad social: reconocimiento, evaluación y tratamiento.
+[en]
+R: Social anxiety is an intense, persistent fear of being watched, judged or humiliated in social situations such as speaking, eating in public or meeting people. It is not just shyness: it leads to avoidance and affects study, work and relationships.
+S: Symptoms and diagnosis
+- Fear of acting embarrassingly or of showing symptoms such as blushing, trembling or sweating.
+- Avoidance or distressing anticipation of social or performance situations.
+- Often starts in adolescence and tends to persist without treatment.
+D: Assessment and differential diagnosis
+- Distinguish from normal shyness, agoraphobia, depression, autism and avoidant personality disorder.
+- Consider alcohol or cannabis use as a way of coping.
+P: Tests: when and why
+- No tests are needed unless there are specific medical doubts.
+T: Psychological and social treatment
+- Individual CBT specific to social anxiety (Clark and Wells or Heimberg models) as first choice.
+- Exposure to social situations and reduction of safety behaviours.
+- Guided CBT-based self-help if preferred.
+F: Medication
+- SSRIs (escitalopram, sertraline) if the person prefers medication or CBT is not enough; alternatives are venlafaxine or paroxetine.
+V: Safety and monitoring
+- Review when starting an antidepressant; continue for at least six months after improvement.
+- Attention to alcohol used as a social "aid".
+E: Special situations
+- Children and adolescents: CBT with parents and school involved.
+U: When to seek urgent help
+- Isolation with depression or suicidal thoughts: in Spain 024 or 112.
+G: Reference guidelines
+- NICE CG159: Social anxiety disorder: recognition, assessment and treatment.
+
+## 10 | fobias-especificas | specific-phobias
+[es]
+R: Una fobia específica es un miedo intenso y desproporcionado a un objeto o situación concretos, como animales, alturas, volar, la sangre o las inyecciones. La persona suele reconocer que es excesivo, pero lo evita. La exposición gradual es muy eficaz, a menudo en pocas sesiones.
+S: Síntomas y diagnóstico
+- Miedo inmediato ante el estímulo, con evitación o malestar intenso.
+- Persiste en el tiempo y limita actividades (viajes, revisiones médicas, ocio).
+- La fobia a la sangre o las inyecciones puede producir desmayos por una bajada de tensión.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de agorafobia, TEPT tras un suceso concreto, TOC y ansiedad social.
+- Valorar el impacto real: por ejemplo, evitar vacunas o tratamientos necesarios.
+P: Pruebas: cuándo y para qué
+- No se necesitan pruebas.
+T: Tratamiento psicológico y social
+- Exposición gradual en vivo, en imaginación o con realidad virtual; puede hacerse en una sesión prolongada.
+- En la fobia a la sangre, la técnica de tensión aplicada evita el desmayo.
+F: Medicación
+- Los fármacos no son el tratamiento de las fobias específicas; las benzodiacepinas puntuales pueden dificultar el aprendizaje de la exposición.
+V: Seguridad y seguimiento
+- Planificar con antelación procedimientos médicos en personas con fobia a agujas.
+E: Situaciones especiales
+- Los miedos son normales en la infancia; se trata solo si son intensos y persistentes.
+U: Cuándo pedir ayuda urgente
+- Raramente es urgente; consultar si impide un tratamiento médico necesario.
+G: Guías de referencia
+- CIE-11 y DSM-5-TR: criterios de fobia específica.
+[en]
+R: A specific phobia is an intense, disproportionate fear of a particular object or situation, such as animals, heights, flying, blood or injections. The person usually recognises it is excessive but avoids it. Gradual exposure is very effective, often in a few sessions.
+S: Symptoms and diagnosis
+- Immediate fear when faced with the stimulus, with avoidance or intense distress.
+- Persists over time and limits activities (travel, medical check-ups, leisure).
+- Blood or injection phobia can cause fainting through a drop in blood pressure.
+D: Assessment and differential diagnosis
+- Distinguish from agoraphobia, PTSD after a specific event, OCD and social anxiety.
+- Assess real impact: for example, avoiding vaccines or necessary treatments.
+P: Tests: when and why
+- No tests are needed.
+T: Psychological and social treatment
+- Gradual exposure in vivo, in imagination or with virtual reality; it can be done in one extended session.
+- In blood phobia, the applied tension technique prevents fainting.
+F: Medication
+- Drugs are not the treatment for specific phobias; occasional benzodiazepines can hinder learning from exposure.
+V: Safety and monitoring
+- Plan medical procedures ahead for people with needle phobia.
+E: Special situations
+- Fears are normal in childhood; treat only if intense and persistent.
+U: When to seek urgent help
+- Rarely urgent; seek advice if it prevents necessary medical treatment.
+G: Reference guidelines
+- ICD-11 and DSM-5-TR criteria for specific phobia.
+
+## 11 | trastorno-obsesivo-compulsivo | obsessive-compulsive-disorder
+fa: fluoxetina fluvoxamina sertralina paroxetina escitalopram clomipramina aripiprazol risperidona
+[es]
+R: El TOC se caracteriza por obsesiones, pensamientos, imágenes o impulsos intrusivos que generan ansiedad, y compulsiones, conductas o actos mentales repetidos para neutralizarla. Ocupa tiempo, causa sufrimiento y tiene tratamientos eficaces: la exposición con prevención de respuesta y los ISRS.
+S: Síntomas y diagnóstico
+- Obsesiones de contaminación, daño, duda, orden, religiosas o sexuales, vividas como ajenas a los propios valores.
+- Compulsiones de lavado, comprobación, orden, recuento o búsqueda de reaseguración.
+- Ocupan más de una hora al día o causan malestar significativo.
+- Se especifica el grado de introspección (buena, escasa o ausente).
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de ansiedad generalizada, trastornos de tics, TCA, trastorno dismórfico corporal y psicosis.
+- Pensamientos intrusivos de dañar a un bebé en el posparto suelen ser TOC, no riesgo real.
+- La Y-BOCS mide la gravedad.
+P: Pruebas: cuándo y para qué
+- No se necesitan pruebas salvo inicio brusco en la infancia tras infección o signos neurológicos.
+- Electrocardiograma si se usa clomipramina o dosis altas de citalopram o escitalopram.
+T: Tratamiento psicológico y social
+- TCC con exposición y prevención de respuesta (EPR) como primera opción.
+- Implicar a la familia para reducir la acomodación y la reaseguración.
+F: Medicación
+- ISRS, a menudo a dosis más altas y durante más tiempo que en la depresión; respuesta en 8-12 semanas.
+- La clomipramina es una alternativa eficaz.
+- En casos resistentes se añaden dosis bajas de antipsicóticos como aripiprazol o risperidona en unidades especializadas.
+O: Otros tratamientos
+- Estimulación magnética transcraneal profunda y, excepcionalmente, neurocirugía en casos muy graves y refractarios.
+V: Seguridad y seguimiento
+- Mantener al menos un año tras la respuesta; retirada gradual.
+- Vigilar efectos de dosis altas de ISRS y electrocardiograma con clomipramina.
+E: Situaciones especiales
+- Niños: TCC con EPR adaptada; sertralina o fluoxetina si hace falta.
+- Embarazo y posparto: empeoramiento frecuente; TCC y valoración especializada.
+U: Cuándo pedir ayuda urgente
+- Depresión grave asociada o ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- NICE CG31: Trastorno obsesivo-compulsivo y trastorno dismórfico corporal.
+- APA: guía de tratamiento del TOC.
+[en]
+R: OCD is characterised by obsessions, intrusive thoughts, images or urges that cause anxiety, and compulsions, repeated behaviours or mental acts to neutralise it. It takes up time, causes suffering and has effective treatments: exposure and response prevention and SSRIs.
+S: Symptoms and diagnosis
+- Obsessions about contamination, harm, doubt, order, religion or sex, experienced as alien to one's values.
+- Compulsions of washing, checking, ordering, counting or seeking reassurance.
+- They take more than an hour a day or cause significant distress.
+- The level of insight is specified (good, poor or absent).
+D: Assessment and differential diagnosis
+- Distinguish from generalised anxiety, tic disorders, eating disorders, body dysmorphic disorder and psychosis.
+- Postpartum intrusive thoughts of harming a baby are usually OCD, not real risk.
+- The Y-BOCS measures severity.
+P: Tests: when and why
+- No tests needed unless there is sudden onset in childhood after infection or neurological signs.
+- ECG if clomipramine or high doses of citalopram or escitalopram are used.
+T: Psychological and social treatment
+- CBT with exposure and response prevention (ERP) as first choice.
+- Involve the family to reduce accommodation and reassurance.
+F: Medication
+- SSRIs, often at higher doses and for longer than in depression; response in 8-12 weeks.
+- Clomipramine is an effective alternative.
+- In resistant cases low-dose antipsychotics such as aripiprazole or risperidone are added in specialist services.
+O: Other treatments
+- Deep transcranial magnetic stimulation and, exceptionally, neurosurgery in very severe, refractory cases.
+V: Safety and monitoring
+- Continue for at least a year after response; stop gradually.
+- Watch for effects of high-dose SSRIs and ECG with clomipramine.
+E: Special situations
+- Children: adapted CBT with ERP; sertraline or fluoxetine if needed.
+- Pregnancy and postpartum: worsening is common; CBT and specialist assessment.
+U: When to seek urgent help
+- Associated severe depression or suicidal thoughts: in Spain 024 or 112.
+G: Reference guidelines
+- NICE CG31: Obsessive-compulsive disorder and body dysmorphic disorder.
+- APA practice guideline for OCD.
+
+## 12 | trastorno-dismorfico-corporal | body-dysmorphic-disorder
+fa: fluoxetina sertralina escitalopram clomipramina
+[es]
+R: El trastorno dismórfico corporal es la preocupación intensa por uno o varios defectos del aspecto físico que los demás no perciben o consideran mínimos, con conductas repetitivas como mirarse al espejo o compararse. Causa gran sufrimiento y tiene un riesgo de suicidio elevado.
+S: Síntomas y diagnóstico
+- Preocupación por piel, nariz, pelo, musculatura u otras partes del cuerpo durante horas al día.
+- Comprobaciones en el espejo, camuflaje, búsqueda de reaseguración o de tratamientos estéticos.
+- Introspección a menudo escasa; en algunos casos la convicción es delirante.
+- La dismorfia muscular es una variante, más frecuente en hombres.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de TCA (si la preocupación es solo el peso), TOC, ansiedad social y depresión.
+- Preguntar por ideas de suicidio y por procedimientos estéticos previos.
+P: Pruebas: cuándo y para qué
+- No se necesitan pruebas diagnósticas.
+T: Tratamiento psicológico y social
+- TCC específica con exposición y prevención de respuesta.
+- Los tratamientos estéticos no suelen aliviar el trastorno y a menudo lo empeoran.
+F: Medicación
+- ISRS, a menudo a dosis altas, o clomipramina, incluso cuando la convicción es delirante.
+V: Seguridad y seguimiento
+- Valoración regular del riesgo de suicidio.
+- Coordinación con dermatología o cirugía estética si la persona consulta allí.
+E: Situaciones especiales
+- Suele empezar en la adolescencia; detección en el ámbito escolar y en las consultas de dermatología.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio o autolesiones: 024 o 112.
+G: Guías de referencia
+- NICE CG31: Trastorno obsesivo-compulsivo y trastorno dismórfico corporal.
+[en]
+R: Body dysmorphic disorder is intense preoccupation with one or more flaws in appearance that others do not see or find slight, with repetitive behaviours such as mirror checking or comparing. It causes great suffering and carries a high suicide risk.
+S: Symptoms and diagnosis
+- Preoccupation with skin, nose, hair, muscles or other body parts for hours a day.
+- Mirror checking, camouflaging, seeking reassurance or cosmetic treatments.
+- Insight is often poor; in some cases the conviction is delusional.
+- Muscle dysmorphia is a variant, more common in men.
+D: Assessment and differential diagnosis
+- Distinguish from eating disorders (if the concern is only weight), OCD, social anxiety and depression.
+- Ask about suicidal thoughts and previous cosmetic procedures.
+P: Tests: when and why
+- No diagnostic tests are needed.
+T: Psychological and social treatment
+- Specific CBT with exposure and response prevention.
+- Cosmetic treatments rarely relieve the disorder and often worsen it.
+F: Medication
+- SSRIs, often at high doses, or clomipramine, even when the conviction is delusional.
+V: Safety and monitoring
+- Regular suicide risk assessment.
+- Coordination with dermatology or cosmetic surgery if the person seeks help there.
+E: Special situations
+- It usually begins in adolescence; detection at school and in dermatology clinics.
+U: When to seek urgent help
+- Suicidal thoughts or self-harm: in Spain 024 or 112.
+G: Reference guidelines
+- NICE CG31: Obsessive-compulsive disorder and body dysmorphic disorder.
+
+## 45 | ansiedad-por-la-salud | health-anxiety
+fa: sertralina fluoxetina paroxetina
+[es]
+R: La ansiedad por la salud, antes llamada hipocondría, es el miedo persistente a tener o desarrollar una enfermedad grave, que no se calma con exploraciones y pruebas normales. Lleva a comprobaciones, búsquedas en internet y consultas repetidas, o al contrario, a evitar al médico.
+S: Síntomas y diagnóstico
+- Preocupación intensa por la salud durante meses, con interpretación catastrófica de sensaciones corporales.
+- Comprobaciones del cuerpo, búsqueda de información y de reaseguración que alivian solo por poco tiempo.
+- La CIE-11 la sitúa entre los trastornos obsesivo-compulsivos y relacionados.
+D: Evaluación y diagnóstico diferencial
+- Valorar siempre que no exista una enfermedad física no diagnosticada, sin multiplicar pruebas.
+- Diferenciar de síntomas somáticos persistentes, trastorno de pánico, TOC, depresión y delirio somático.
+P: Pruebas: cuándo y para qué
+- Las pruebas indicadas por la clínica, explicando de antemano qué significa un resultado normal.
+- Evitar pruebas repetidas sin nuevos datos.
+T: Tratamiento psicológico y social
+- TCC centrada en la ansiedad por la salud: reducir comprobaciones, búsquedas y reaseguración.
+- Un único médico de referencia con revisiones programadas, no a demanda.
+F: Medicación
+- ISRS cuando la TCC no está disponible o no basta, o si hay depresión asociada.
+V: Seguridad y seguimiento
+- Coordinación entre atención primaria y especialistas para no duplicar pruebas.
+E: Situaciones especiales
+- Personas mayores o con enfermedades reales: mantener la vigilancia de síntomas nuevos.
+U: Cuándo pedir ayuda urgente
+- Síntomas físicos nuevos y graves: 112; ideas de suicidio: 024.
+G: Guías de referencia
+- CIE-11 (6B23 Hipocondría) y DSM-5-TR (trastorno de ansiedad por enfermedad).
+[en]
+R: Health anxiety, formerly called hypochondriasis, is persistent fear of having or developing a serious illness that normal examinations and tests do not settle. It leads to checking, internet searching and repeated consultations or, conversely, to avoiding doctors.
+S: Symptoms and diagnosis
+- Intense health worry for months, with catastrophic interpretation of body sensations.
+- Body checking, information seeking and reassurance seeking that relieve only briefly.
+- ICD-11 places it among obsessive-compulsive and related disorders.
+D: Assessment and differential diagnosis
+- Always consider an undiagnosed physical illness, without multiplying tests.
+- Distinguish from persistent somatic symptoms, panic disorder, OCD, depression and somatic delusion.
+P: Tests: when and why
+- Clinically indicated tests, explaining beforehand what a normal result means.
+- Avoid repeated tests without new findings.
+T: Psychological and social treatment
+- CBT for health anxiety: reduce checking, searching and reassurance seeking.
+- A single reference doctor with scheduled rather than on-demand reviews.
+F: Medication
+- SSRIs when CBT is unavailable or not enough, or if there is associated depression.
+V: Safety and monitoring
+- Coordination between primary care and specialists to avoid duplicate tests.
+E: Special situations
+- Older people or those with real illnesses: keep watching for new symptoms.
+U: When to seek urgent help
+- New, severe physical symptoms: in Spain 112; suicidal thoughts: 024.
+G: Reference guidelines
+- ICD-11 (6B23 Hypochondriasis) and DSM-5-TR (illness anxiety disorder).
+
+## 46 | trastorno-por-acumulacion | hoarding-disorder
+fa: sertralina fluoxetina
+[es]
+R: El trastorno por acumulación es la dificultad persistente para deshacerse de objetos, sea cual sea su valor, por la necesidad de guardarlos y el malestar al tirarlos. Los objetos se acumulan hasta impedir usar las estancias y pueden crear riesgos de incendio, caídas o insalubridad.
+S: Síntomas y diagnóstico
+- Acumulación que congestiona la vivienda; a veces también adquisición excesiva.
+- Malestar intenso o indecisión al intentar desprenderse de cosas.
+- Introspección a menudo escasa; suele empeorar con la edad.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de TOC, depresión, demencia, psicosis y autismo.
+- Valorar la seguridad de la vivienda y si hay personas dependientes o animales a su cargo.
+- Escalas con fotografías de las habitaciones ayudan a medir la gravedad.
+P: Pruebas: cuándo y para qué
+- Valoración cognitiva y neuroimagen si aparece en la vejez o con otros cambios de conducta.
+T: Tratamiento psicológico y social
+- TCC específica para la acumulación, con visitas al domicilio y práctica de clasificar y desprenderse.
+- Las limpiezas forzadas sin consentimiento suelen fracasar y aumentar el sufrimiento.
+- Coordinación con servicios sociales y bomberos cuando hay riesgo.
+F: Medicación
+- No hay fármacos con indicación específica; los ISRS se usan sobre todo si hay depresión o TOC asociados.
+V: Seguridad y seguimiento
+- Planes de reducción de riesgos (salidas libres, detectores de humo) mientras dura el tratamiento.
+E: Situaciones especiales
+- Personas mayores que viven solas: valorar deterioro cognitivo y necesidades de apoyo.
+U: Cuándo pedir ayuda urgente
+- Riesgo de incendio, derrumbe o insalubridad grave: servicios sociales o 112.
+G: Guías de referencia
+- CIE-11 y DSM-5-TR: criterios del trastorno por acumulación.
+[en]
+R: Hoarding disorder is persistent difficulty discarding possessions, whatever their value, because of a need to save them and distress at throwing them away. Items build up until rooms cannot be used and can create risks of fire, falls or poor hygiene.
+S: Symptoms and diagnosis
+- Accumulation that clutters the home; sometimes excessive acquisition too.
+- Intense distress or indecision when trying to discard things.
+- Insight is often poor; it usually worsens with age.
+D: Assessment and differential diagnosis
+- Distinguish from OCD, depression, dementia, psychosis and autism.
+- Assess home safety and whether dependants or animals are in the person's care.
+- Scales using photos of rooms help measure severity.
+P: Tests: when and why
+- Cognitive assessment and neuroimaging if it starts in old age or with other behaviour changes.
+T: Psychological and social treatment
+- Specific CBT for hoarding, with home visits and practice in sorting and discarding.
+- Forced clean-outs without consent usually fail and increase distress.
+- Coordination with social services and fire services when there is risk.
+F: Medication
+- No drug is specifically indicated; SSRIs are used mainly if depression or OCD co-occur.
+V: Safety and monitoring
+- Risk reduction plans (clear exits, smoke alarms) during treatment.
+E: Special situations
+- Older people living alone: assess cognitive decline and support needs.
+U: When to seek urgent help
+- Risk of fire, collapse or serious health hazard: social services or, in Spain, 112.
+G: Reference guidelines
+- ICD-11 and DSM-5-TR criteria for hoarding disorder.
+
+## 47 | tricotilomania-y-dermatilomania | trichotillomania-and-skin-picking
+fa: fluoxetina sertralina
+[es]
+R: La tricotilomanía (arrancarse el pelo) y la dermatilomanía (pellizcarse o rascarse la piel) son conductas repetitivas centradas en el cuerpo que la persona intenta frenar sin conseguirlo. Producen pérdida de pelo o lesiones, vergüenza y aislamiento, y mejoran con técnicas de reversión de hábitos.
+S: Síntomas y diagnóstico
+- Arrancarse pelo del cuero cabelludo, cejas o pestañas, o pellizcarse la piel, con zonas visibles de pérdida o heridas.
+- Intentos repetidos de reducir o parar.
+- Puede hacerse de forma automática o focalizada, como forma de calmar tensión.
+D: Evaluación y diagnóstico diferencial
+- Descartar causas dermatológicas de picor o caída del pelo.
+- Diferenciar de TOC, trastorno dismórfico corporal, autolesiones y estereotipias del autismo.
+- Preguntar si se ingiere el pelo (riesgo de tricobezoar).
+P: Pruebas: cuándo y para qué
+- Valoración dermatológica según el caso; atención a infecciones de la piel.
+T: Tratamiento psicológico y social
+- Entrenamiento en reversión de hábitos: conciencia de la conducta, respuesta incompatible y control de estímulos.
+- Terapias de aceptación y compromiso y manejo de emociones como complemento.
+F: Medicación
+- La evidencia es limitada; ISRS si hay ansiedad o depresión asociadas, y N-acetilcisteína en algunos casos.
+V: Seguridad y seguimiento
+- Cuidado de heridas e infecciones; dolor abdominal si se ingiere pelo.
+E: Situaciones especiales
+- En niños pequeños puede ser transitorio; en adolescentes, implicar a la familia sin castigos.
+U: Cuándo pedir ayuda urgente
+- Dolor abdominal intenso o vómitos tras ingerir pelo, o infección extensa: urgencias.
+G: Guías de referencia
+- CIE-11 y DSM-5-TR: trastornos de conducta repetitiva centrada en el cuerpo.
+[en]
+R: Trichotillomania (hair pulling) and skin-picking disorder are body-focused repetitive behaviours that the person tries and fails to stop. They cause hair loss or skin damage, shame and isolation, and improve with habit reversal techniques.
+S: Symptoms and diagnosis
+- Pulling hair from the scalp, eyebrows or eyelashes, or picking the skin, with visible loss or wounds.
+- Repeated attempts to reduce or stop.
+- It may be automatic or focused, as a way of easing tension.
+D: Assessment and differential diagnosis
+- Rule out dermatological causes of itching or hair loss.
+- Distinguish from OCD, body dysmorphic disorder, self-harm and autistic stereotypies.
+- Ask whether hair is swallowed (risk of trichobezoar).
+P: Tests: when and why
+- Dermatological assessment as needed; watch for skin infections.
+T: Psychological and social treatment
+- Habit reversal training: awareness, competing response and stimulus control.
+- Acceptance and commitment approaches and emotion management as add-ons.
+F: Medication
+- Evidence is limited; SSRIs if anxiety or depression co-occur, and N-acetylcysteine in some cases.
+V: Safety and monitoring
+- Wound and infection care; abdominal pain if hair is swallowed.
+E: Special situations
+- In young children it may be transient; in adolescents involve the family without punishment.
+U: When to seek urgent help
+- Severe abdominal pain or vomiting after swallowing hair, or extensive infection: emergency department.
+G: Reference guidelines
+- ICD-11 and DSM-5-TR: body-focused repetitive behaviour disorders.
+
+## 48 | ansiedad-por-separacion | separation-anxiety
+fa: sertralina fluoxetina
+[es]
+R: La ansiedad por separación es un miedo excesivo e inapropiado para la edad a separarse de las personas de apego, con preocupación porque les ocurra algo. Es uno de los trastornos de ansiedad más frecuentes en la infancia, y la CIE-11 y el DSM-5-TR reconocen que también aparece en adultos.
+S: Síntomas y diagnóstico
+- Malestar intenso al separarse o anticipar la separación, con quejas físicas como dolor de tripa o de cabeza.
+- Miedo a que la figura de apego sufra un accidente o a perderse.
+- Rechazo a ir al colegio, a dormir fuera o a quedarse solo; pesadillas sobre separación.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de la ansiedad normal de separación de los primeros años, de la ansiedad social y del rechazo escolar por acoso.
+- Valorar cambios familiares, duelos o enfermedades en la familia.
+P: Pruebas: cuándo y para qué
+- Solo para descartar causas médicas de las quejas físicas si son nuevas o atípicas.
+T: Tratamiento psicológico y social
+- TCC con exposición gradual a la separación y participación activa de los padres.
+- Coordinación con el centro escolar para un regreso progresivo.
+- En adultos, TCC adaptada a la relación de apego y a los miedos concretos.
+F: Medicación
+- ISRS solo en casos graves o si la TCC no basta, con seguimiento estrecho en menores.
+V: Seguridad y seguimiento
+- Evitar que la familia refuerce la evitación (por ejemplo, permitir faltar al colegio de forma prolongada).
+E: Situaciones especiales
+- Puede reaparecer en momentos de cambio, como mudanzas o el inicio de etapas escolares.
+U: Cuándo pedir ayuda urgente
+- Raramente urgente; consultar pronto si hay absentismo escolar prolongado o síntomas depresivos.
+G: Guías de referencia
+- NICE CG159 y guías de ansiedad infantil; criterios CIE-11 y DSM-5-TR.
+[en]
+R: Separation anxiety disorder is excessive, age-inappropriate fear of being separated from attachment figures, with worry that something will happen to them. It is one of the most common anxiety disorders in childhood, and ICD-11 and DSM-5-TR recognise that it also occurs in adults.
+S: Symptoms and diagnosis
+- Intense distress at separation or anticipated separation, with physical complaints such as stomach ache or headache.
+- Fear that the attachment figure will have an accident, or of getting lost.
+- Refusal to go to school, sleep away or be alone; nightmares about separation.
+D: Assessment and differential diagnosis
+- Distinguish from normal separation anxiety in the early years, social anxiety and school refusal due to bullying.
+- Consider family changes, bereavement or illness in the family.
+P: Tests: when and why
+- Only to rule out medical causes of physical complaints if new or atypical.
+T: Psychological and social treatment
+- CBT with gradual exposure to separation and active parent involvement.
+- Coordination with the school for a gradual return.
+- In adults, CBT adapted to the attachment relationship and specific fears.
+F: Medication
+- SSRIs only in severe cases or if CBT is not enough, with close monitoring in young people.
+V: Safety and monitoring
+- Avoid the family reinforcing avoidance (for example, allowing long absences from school).
+E: Special situations
+- It may return at times of change, such as moving house or starting a new school stage.
+U: When to seek urgent help
+- Rarely urgent; seek help early if there is prolonged school absence or depressive symptoms.
+G: Reference guidelines
+- NICE CG159 and child anxiety guidelines; ICD-11 and DSM-5-TR criteria.

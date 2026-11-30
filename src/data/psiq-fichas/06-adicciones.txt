@@ -1,0 +1,498 @@
+## 24 | trastorno-por-consumo-de-alcohol | alcohol-use-disorder
+fa: naltrexona disulfiram diazepam lorazepam clometiazol
+[es]
+R: El trastorno por consumo de alcohol es la pérdida de control sobre la bebida, que continúa pese a sus daños en la salud, la familia o el trabajo, a menudo con tolerancia y síntomas de abstinencia. Es una de las principales causas evitables de enfermedad y muerte, y el tratamiento funciona, también cuando hay recaídas.
+S: Síntomas y diagnóstico
+- Beber más o durante más tiempo de lo previsto y fracasar al intentar reducir.
+- Deseo intenso (craving), abandono de actividades, consumo en situaciones de riesgo.
+- Tolerancia y abstinencia: temblor, sudoración, ansiedad, insomnio, náuseas; en casos graves convulsiones o delirium tremens.
+- La CIE-11 distingue consumo perjudicial y dependencia; el DSM-5-TR gradúa la gravedad.
+D: Evaluación y diagnóstico diferencial
+- Cribado con AUDIT o AUDIT-C; entrevista sin juicios.
+- Valorar depresión, ansiedad, ideas de suicidio y consumo de otras sustancias.
+- Exploración física: hígado, sistema nervioso, tensión arterial.
+P: Pruebas: cuándo y para qué
+- Analítica con función hepática (GGT, transaminasas), VCM, plaquetas y, según el caso, CDT.
+- Valorar elastografía hepática si hay consumo prolongado.
+T: Tratamiento psicológico y social
+- Intervención breve en atención primaria para consumos de riesgo.
+- Entrevista motivacional, TCC, prevención de recaídas y terapia de pareja o familiar.
+- Grupos de ayuda mutua y centros de atención a las adicciones de la red pública (gratuitos).
+F: Medicación
+- Desintoxicación: benzodiacepinas en pauta descendente o clometiazol, con tiamina para prevenir la encefalopatía de Wernicke.
+- Prevención de recaídas: naltrexona, acamprosato o nalmefeno (para reducir el consumo); disulfiram solo con compromiso de abstinencia y supervisión.
+V: Seguridad y seguimiento
+- No dejar de beber de golpe si hay dependencia importante sin supervisión médica: riesgo de convulsiones y delirium tremens.
+- Disulfiram: reacción grave si se bebe.
+- Naltrexona: bloquea los opioides analgésicos.
+E: Situaciones especiales
+- Embarazo: ningún consumo es seguro; derivación prioritaria.
+- Mayores: más sensibilidad al alcohol e interacciones con fármacos.
+U: Cuándo pedir ayuda urgente
+- Confusión, alucinaciones, convulsiones o fiebre en la abstinencia: 112.
+- Intoxicación grave con vómitos o pérdida de conciencia: 112.
+G: Guías de referencia
+- NICE CG115: Consumo de alcohol: diagnóstico, evaluación y tratamiento (2011).
+- Socidrogalcohol: guías clínicas de alcoholismo.
+[en]
+R: Alcohol use disorder is loss of control over drinking that continues despite harm to health, family or work, often with tolerance and withdrawal. It is one of the leading preventable causes of illness and death, and treatment works, including after relapses.
+S: Symptoms and diagnosis
+- Drinking more or for longer than intended and failing to cut down.
+- Craving, giving up activities, drinking in risky situations.
+- Tolerance and withdrawal: tremor, sweating, anxiety, insomnia, nausea; in severe cases seizures or delirium tremens.
+- ICD-11 distinguishes harmful use and dependence; DSM-5-TR grades severity.
+D: Assessment and differential diagnosis
+- Screening with AUDIT or AUDIT-C; non-judgemental interview.
+- Assess depression, anxiety, suicidal thoughts and other substance use.
+- Physical examination: liver, nervous system, blood pressure.
+P: Tests: when and why
+- Bloods with liver function (GGT, transaminases), MCV, platelets and, where useful, CDT.
+- Consider liver elastography after prolonged drinking.
+T: Psychological and social treatment
+- Brief intervention in primary care for risky drinking.
+- Motivational interviewing, CBT, relapse prevention and couple or family therapy.
+- Mutual aid groups and public addiction services (free in Spain).
+F: Medication
+- Detoxification: tapering benzodiazepines or clomethiazole, with thiamine to prevent Wernicke's encephalopathy.
+- Relapse prevention: naltrexone, acamprosate or nalmefene (to reduce drinking); disulfiram only with commitment to abstinence and supervision.
+V: Safety and monitoring
+- Do not stop suddenly without medical supervision if dependence is significant: risk of seizures and delirium tremens.
+- Disulfiram: severe reaction if alcohol is taken.
+- Naltrexone: blocks opioid painkillers.
+E: Special situations
+- Pregnancy: no amount is safe; priority referral.
+- Older people: more sensitive to alcohol and drug interactions.
+U: When to seek urgent help
+- Confusion, hallucinations, seizures or fever during withdrawal: in Spain 112.
+- Severe intoxication with vomiting or loss of consciousness: 112.
+G: Reference guidelines
+- NICE CG115: Alcohol-use disorders: diagnosis, assessment and management (2011).
+- Socidrogalcohol clinical guidelines on alcoholism.
+
+## 25 | trastorno-por-consumo-de-opioides | opioid-use-disorder
+fa: metadona buprenorfina naltrexona naloxona
+[es]
+R: El trastorno por consumo de opioides incluye la dependencia de heroína y también de opioides de prescripción como la oxicodona o el fentanilo. Tiene un alto riesgo de sobredosis, pero los tratamientos con agonistas opioides reducen de forma clara el consumo, las infecciones y la mortalidad.
+S: Síntomas y diagnóstico
+- Pérdida de control, craving, tolerancia y abstinencia (dolores, bostezos, diarrea, piel de gallina, ansiedad).
+- Uso de opioides prescritos en mayor dosis o por otros motivos de los indicados.
+- Consecuencias sociales, legales y de salud.
+D: Evaluación y diagnóstico diferencial
+- Historia de consumo, vía (inyectada, fumada), sobredosis previas y otras sustancias (benzodiacepinas, alcohol).
+- Valorar dolor crónico, depresión, ansiedad y riesgo de suicidio.
+P: Pruebas: cuándo y para qué
+- Tóxicos en orina al inicio y en el seguimiento.
+- Serologías de VIH, hepatitis B y C; vacunación de hepatitis B.
+- Electrocardiograma con metadona (QT).
+T: Tratamiento psicológico y social
+- Atención en centros de adicciones con abordaje integral: médico, psicológico y social.
+- Programas de reducción de daños: material de inyección estéril, salas de consumo supervisado donde existan, naloxona para familiares.
+- Apoyo para vivienda, empleo y situación legal.
+F: Medicación
+- Tratamiento con agonistas: metadona o buprenorfina (con o sin naloxona), de mantenimiento prolongado.
+- Naltrexona para prevenir recaídas tras la desintoxicación en personas muy motivadas.
+- Naloxona para revertir sobredosis.
+V: Seguridad y seguimiento
+- Riesgo de sobredosis tras periodos sin consumo (salida de prisión, alta hospitalaria), por pérdida de tolerancia.
+- Combinar opioides con benzodiacepinas o alcohol aumenta mucho el riesgo de muerte.
+- Metadona: interacciones y QT largo.
+E: Situaciones especiales
+- Embarazo: mantener o iniciar tratamiento con agonistas, no desintoxicar; síndrome de abstinencia neonatal manejable.
+- Dolor crónico: revisar la necesidad de opioides con la unidad del dolor.
+U: Cuándo pedir ayuda urgente
+- Sobredosis: no responde, respira lento o no respira, pupilas puntiformes. Llamar al 112 y administrar naloxona si se dispone.
+G: Guías de referencia
+- OMS: directrices sobre el tratamiento de la dependencia de opioides.
+- Socidrogalcohol: guías clínicas sobre opiáceos.
+[en]
+R: Opioid use disorder includes dependence on heroin and on prescription opioids such as oxycodone or fentanyl. It carries a high overdose risk, but opioid agonist treatment clearly reduces use, infections and mortality.
+S: Symptoms and diagnosis
+- Loss of control, craving, tolerance and withdrawal (aches, yawning, diarrhoea, goose bumps, anxiety).
+- Using prescribed opioids at higher doses or for reasons other than prescribed.
+- Social, legal and health consequences.
+D: Assessment and differential diagnosis
+- History of use, route (injected, smoked), previous overdoses and other substances (benzodiazepines, alcohol).
+- Assess chronic pain, depression, anxiety and suicide risk.
+P: Tests: when and why
+- Urine drug screens at the start and during follow-up.
+- HIV, hepatitis B and C serology; hepatitis B vaccination.
+- ECG with methadone (QT).
+T: Psychological and social treatment
+- Care in addiction services with a comprehensive approach: medical, psychological and social.
+- Harm reduction: sterile injecting equipment, supervised consumption rooms where they exist, naloxone for relatives.
+- Support with housing, employment and legal issues.
+F: Medication
+- Agonist treatment: methadone or buprenorphine (with or without naloxone), as long-term maintenance.
+- Naltrexone to prevent relapse after detoxification in highly motivated people.
+- Naloxone to reverse overdose.
+V: Safety and monitoring
+- Overdose risk after periods without use (release from prison, hospital discharge) because tolerance is lost.
+- Combining opioids with benzodiazepines or alcohol greatly raises the risk of death.
+- Methadone: interactions and long QT.
+E: Special situations
+- Pregnancy: continue or start agonist treatment rather than detoxifying; neonatal withdrawal is manageable.
+- Chronic pain: review the need for opioids with the pain team.
+U: When to seek urgent help
+- Overdose: unresponsive, slow or absent breathing, pinpoint pupils. Call 112 in Spain and give naloxone if available.
+G: Reference guidelines
+- WHO guidelines on the treatment of opioid dependence.
+- Socidrogalcohol clinical guidelines on opiates.
+
+## 26 | trastorno-por-consumo-de-estimulantes | stimulant-use-disorder
+[es]
+R: El trastorno por consumo de estimulantes incluye la cocaína, las anfetaminas, la metanfetamina y otras sustancias que aumentan la actividad cerebral. Produce problemas cardiovasculares, psiquiátricos y sociales. No hay medicamentos de sustitución aprobados, pero las intervenciones psicosociales son eficaces.
+S: Síntomas y diagnóstico
+- Consumo en atracones, craving intenso y pérdida de control.
+- Tras el consumo, bajón con cansancio, ánimo bajo y aumento del apetito y del sueño.
+- Complicaciones: ansiedad, paranoia, psicosis, problemas cardiacos y del tabique nasal.
+D: Evaluación y diagnóstico diferencial
+- Valorar consumo de alcohol a la vez (la combinación con cocaína forma cocaetileno, más tóxico).
+- Diferenciar psicosis inducida de un trastorno psicótico primario.
+- Valorar TDAH, depresión e ideas de suicidio.
+P: Pruebas: cuándo y para qué
+- Tóxicos en orina.
+- Electrocardiograma y tensión arterial; troponinas si hay dolor torácico tras el consumo.
+T: Tratamiento psicológico y social
+- Manejo de contingencias (incentivos por análisis negativos), con buena evidencia.
+- TCC, prevención de recaídas y entrevista motivacional.
+- Reducción de daños y atención a la salud sexual cuando procede.
+F: Medicación
+- No hay fármacos aprobados para la dependencia de cocaína o anfetaminas.
+- Se tratan los síntomas: insomnio, agitación o psicosis con la medicación adecuada y por poco tiempo.
+V: Seguridad y seguimiento
+- Riesgo de infarto, ictus y arritmias incluso en personas jóvenes.
+- Interacciones peligrosas con algunos fármacos.
+E: Situaciones especiales
+- Embarazo: riesgos para el feto; derivación prioritaria.
+- Consumo sexualizado de drogas (chemsex): servicios específicos.
+U: Cuándo pedir ayuda urgente
+- Dolor torácico, convulsiones, fiebre alta, agitación extrema o psicosis: 112.
+G: Guías de referencia
+- NICE CG51: Uso indebido de drogas: intervenciones psicosociales (2007).
+- Socidrogalcohol: guía clínica de cocaína.
+[en]
+R: Stimulant use disorder covers cocaine, amphetamines, methamphetamine and other substances that increase brain activity. It causes cardiovascular, psychiatric and social problems. No substitution medicines are approved, but psychosocial interventions are effective.
+S: Symptoms and diagnosis
+- Binge use, intense craving and loss of control.
+- After use, a crash with fatigue, low mood and increased appetite and sleep.
+- Complications: anxiety, paranoia, psychosis, heart problems and nasal septum damage.
+D: Assessment and differential diagnosis
+- Assess simultaneous alcohol use (with cocaine it forms the more toxic cocaethylene).
+- Distinguish induced psychosis from a primary psychotic disorder.
+- Assess ADHD, depression and suicidal thoughts.
+P: Tests: when and why
+- Urine drug screen.
+- ECG and blood pressure; troponin if there is chest pain after use.
+T: Psychological and social treatment
+- Contingency management (incentives for negative tests), with good evidence.
+- CBT, relapse prevention and motivational interviewing.
+- Harm reduction and sexual health care where relevant.
+F: Medication
+- No drugs are approved for cocaine or amphetamine dependence.
+- Symptoms are treated: insomnia, agitation or psychosis with suitable short-term medication.
+V: Safety and monitoring
+- Risk of heart attack, stroke and arrhythmias even in young people.
+- Dangerous interactions with some drugs.
+E: Special situations
+- Pregnancy: risks to the foetus; priority referral.
+- Sexualised drug use (chemsex): specific services.
+U: When to seek urgent help
+- Chest pain, seizures, high fever, extreme agitation or psychosis: in Spain 112.
+G: Reference guidelines
+- NICE CG51: Drug misuse: psychosocial interventions (2007).
+- Socidrogalcohol clinical guideline on cocaine.
+
+## 27 | trastorno-por-consumo-de-cannabis | cannabis-use-disorder
+[es]
+R: El trastorno por consumo de cannabis es la pérdida de control sobre su uso, con efectos en la memoria, la motivación, los estudios o el trabajo. El cannabis actual tiene más THC que hace décadas, y el consumo frecuente en la adolescencia aumenta el riesgo de psicosis.
+S: Síntomas y diagnóstico
+- Consumo diario o casi diario, craving y fracaso al intentar dejarlo.
+- Abstinencia: irritabilidad, insomnio, pesadillas, pérdida de apetito y ansiedad durante una o dos semanas.
+- Problemas de memoria, concentración y motivación.
+D: Evaluación y diagnóstico diferencial
+- Valorar síntomas psicóticos, ansiedad, depresión y consumo de otras sustancias.
+- Síndrome de hiperémesis cannabinoide: vómitos cíclicos que alivian las duchas calientes.
+P: Pruebas: cuándo y para qué
+- Tóxicos en orina, sabiendo que pueden seguir positivos semanas tras el consumo crónico.
+T: Tratamiento psicológico y social
+- Entrevista motivacional, TCC y manejo de contingencias.
+- En adolescentes, intervenciones familiares.
+- Plan para el insomnio y la irritabilidad de la abstinencia.
+F: Medicación
+- No hay fármacos aprobados; se tratan síntomas de abstinencia o trastornos asociados.
+V: Seguridad y seguimiento
+- Vigilar la aparición de síntomas psicóticos, sobre todo con antecedentes familiares.
+- No conducir bajo sus efectos.
+E: Situaciones especiales
+- Embarazo y lactancia: evitar el consumo.
+- Adolescentes: mayor riesgo de dependencia y de efectos en el desarrollo cerebral.
+U: Cuándo pedir ayuda urgente
+- Psicosis, ideas de suicidio o vómitos incoercibles: urgencias o 112.
+G: Guías de referencia
+- NICE CG51: Uso indebido de drogas: intervenciones psicosociales (2007).
+- Socidrogalcohol: guía clínica de cannabis.
+[en]
+R: Cannabis use disorder is loss of control over its use, with effects on memory, motivation, study or work. Today's cannabis has more THC than decades ago, and frequent use in adolescence raises the risk of psychosis.
+S: Symptoms and diagnosis
+- Daily or near-daily use, craving and failure to stop.
+- Withdrawal: irritability, insomnia, nightmares, loss of appetite and anxiety for one or two weeks.
+- Memory, concentration and motivation problems.
+D: Assessment and differential diagnosis
+- Assess psychotic symptoms, anxiety, depression and other substance use.
+- Cannabinoid hyperemesis syndrome: cyclical vomiting relieved by hot showers.
+P: Tests: when and why
+- Urine drug screen, bearing in mind it may stay positive for weeks after chronic use.
+T: Psychological and social treatment
+- Motivational interviewing, CBT and contingency management.
+- In adolescents, family interventions.
+- A plan for withdrawal insomnia and irritability.
+F: Medication
+- No drugs are approved; withdrawal symptoms or associated disorders are treated.
+V: Safety and monitoring
+- Watch for psychotic symptoms, especially with a family history.
+- Do not drive under its effects.
+E: Special situations
+- Pregnancy and breastfeeding: avoid use.
+- Adolescents: higher risk of dependence and of effects on brain development.
+U: When to seek urgent help
+- Psychosis, suicidal thoughts or uncontrollable vomiting: emergency department or, in Spain, 112.
+G: Reference guidelines
+- NICE CG51: Drug misuse: psychosocial interventions (2007).
+- Socidrogalcohol clinical guideline on cannabis.
+
+## 28 | dependencia-de-sedantes-e-hipnoticos | sedative-and-hypnotic-dependence
+fa: diazepam lorazepam alprazolam clonazepam lormetazepam zolpidem zopiclona
+[es]
+R: La dependencia de sedantes e hipnóticos, sobre todo benzodiacepinas y fármacos Z, aparece con frecuencia tras un uso prolongado iniciado por insomnio o ansiedad. España está entre los países con mayor consumo. La retirada gradual y acompañada es posible y mejora la memoria, el equilibrio y la calidad de vida.
+S: Síntomas y diagnóstico
+- Tolerancia, necesidad de dosis mayores o de tomarlo cada día para funcionar.
+- Síntomas al reducir: ansiedad de rebote, insomnio, irritabilidad, temblor y, en casos graves, convulsiones.
+- Obtención de recetas de varios médicos o uso no prescrito.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar dependencia física con uso prescrito de un trastorno por consumo con pérdida de control.
+- Valorar la ansiedad o el insomnio de base, el alcohol y los opioides.
+P: Pruebas: cuándo y para qué
+- No suelen ser necesarias; tóxicos si hay consumo no prescrito.
+T: Tratamiento psicológico y social
+- Información clara y plan pactado de reducción.
+- TCC para el insomnio y para la ansiedad durante y después de la retirada.
+F: Medicación
+- Reducción gradual en semanas o meses; a veces se pasa a una benzodiacepina de vida media larga como el diazepam.
+- Tratar la ansiedad o el insomnio con alternativas no adictivas.
+V: Seguridad y seguimiento
+- Nunca suspender de golpe dosis altas: riesgo de convulsiones.
+- En mayores, riesgo de caídas, fracturas y confusión con el uso prolongado.
+- Combinadas con opioides o alcohol: riesgo de depresión respiratoria.
+E: Situaciones especiales
+- Personas mayores: prioridad para la deprescripción.
+- Embarazo: planificar la retirada con el especialista.
+U: Cuándo pedir ayuda urgente
+- Convulsiones, confusión o somnolencia extrema: 112.
+G: Guías de referencia
+- NICE NG215: Medicamentos asociados a dependencia o síntomas de retirada (2022).
+- Programas autonómicos de deprescripción de benzodiacepinas del Sistema Nacional de Salud.
+[en]
+R: Sedative and hypnotic dependence, mainly on benzodiazepines and Z-drugs, often develops after long-term use started for insomnia or anxiety. Spain is among the countries with the highest use. Gradual, supported withdrawal is possible and improves memory, balance and quality of life.
+S: Symptoms and diagnosis
+- Tolerance, needing higher doses or daily use to function.
+- Symptoms on reduction: rebound anxiety, insomnia, irritability, tremor and, in severe cases, seizures.
+- Getting prescriptions from several doctors or non-prescribed use.
+D: Assessment and differential diagnosis
+- Distinguish physical dependence with prescribed use from a use disorder with loss of control.
+- Assess underlying anxiety or insomnia, alcohol and opioids.
+P: Tests: when and why
+- Usually not needed; drug screen if there is non-prescribed use.
+T: Psychological and social treatment
+- Clear information and an agreed reduction plan.
+- CBT for insomnia and anxiety during and after withdrawal.
+F: Medication
+- Gradual reduction over weeks or months; sometimes switching to a long-acting benzodiazepine such as diazepam.
+- Treat anxiety or insomnia with non-addictive alternatives.
+V: Safety and monitoring
+- Never stop high doses abruptly: risk of seizures.
+- In older people, long-term use risks falls, fractures and confusion.
+- Combined with opioids or alcohol: risk of respiratory depression.
+E: Special situations
+- Older people: deprescribing is a priority.
+- Pregnancy: plan withdrawal with the specialist.
+U: When to seek urgent help
+- Seizures, confusion or extreme drowsiness: in Spain 112.
+G: Reference guidelines
+- NICE NG215: Medicines associated with dependence or withdrawal symptoms (2022).
+- Regional benzodiazepine deprescribing programmes in Spain.
+
+## 29 | trastorno-por-juego-de-apuestas | gambling-disorder
+fa: naltrexona
+[es]
+R: El trastorno por juego de apuestas es la pérdida de control sobre el juego con dinero, presencial o en línea, que continúa pese a las deudas, los conflictos y el daño. Es una adicción comportamental reconocida por la CIE-11 y el DSM-5-TR, con riesgo de suicidio elevado.
+S: Síntomas y diagnóstico
+- Necesidad de apostar cantidades crecientes, intentos fallidos de parar, irritabilidad al dejarlo.
+- Volver a jugar para recuperar lo perdido, mentir para ocultarlo, pedir dinero prestado.
+- Deudas, problemas familiares, laborales o legales.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de juego social y de conductas de juego en una manía.
+- Valorar depresión, consumo de alcohol, TDAH e ideas de suicidio.
+- Revisar fármacos agonistas dopaminérgicos (párkinson) o aripiprazol, que pueden favorecer el juego.
+P: Pruebas: cuándo y para qué
+- No hay pruebas diagnósticas; cuestionarios como el PGSI o el NODS ayudan al cribado.
+T: Tratamiento psicológico y social
+- TCC específica, entrevista motivacional y prevención de recaídas.
+- Control del dinero con apoyo familiar y autoexclusión del juego presencial y en línea (Registro General de Interdicciones de Acceso al Juego).
+- Asociaciones de jugadores en rehabilitación y asesoramiento sobre deudas.
+F: Medicación
+- No hay fármacos aprobados; la naltrexona tiene cierto respaldo en casos seleccionados.
+V: Seguridad y seguimiento
+- Evaluación periódica del riesgo de suicidio, sobre todo con deudas graves.
+E: Situaciones especiales
+- Jóvenes: apuestas deportivas en línea y mecánicas de juego en videojuegos (cajas de recompensa).
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- CIE-11 (6C50) y DSM-5-TR: trastorno por juego de apuestas.
+- The Lancet Public Health: Comisión sobre el juego de apuestas y la salud pública (2024).
+[en]
+R: Gambling disorder is loss of control over gambling with money, in person or online, continuing despite debt, conflict and harm. It is a behavioural addiction recognised by ICD-11 and DSM-5-TR, with a high suicide risk.
+S: Symptoms and diagnosis
+- Need to bet increasing amounts, failed attempts to stop, irritability on stopping.
+- Gambling again to win back losses, lying to hide it, borrowing money.
+- Debts and family, work or legal problems.
+D: Assessment and differential diagnosis
+- Distinguish from social gambling and gambling behaviour during mania.
+- Assess depression, alcohol use, ADHD and suicidal thoughts.
+- Review dopamine agonists (Parkinson's) or aripiprazole, which can promote gambling.
+P: Tests: when and why
+- No diagnostic tests; questionnaires such as the PGSI or NODS help screening.
+T: Psychological and social treatment
+- Specific CBT, motivational interviewing and relapse prevention.
+- Money management with family support and self-exclusion from in-person and online gambling (Spain's General Register of Gambling Access Bans).
+- Recovery associations and debt advice.
+F: Medication
+- No drugs are approved; naltrexone has some support in selected cases.
+V: Safety and monitoring
+- Regular suicide risk assessment, especially with serious debt.
+E: Special situations
+- Young people: online sports betting and gambling mechanics in video games (loot boxes).
+U: When to seek urgent help
+- Suicidal thoughts: in Spain 024 or 112.
+G: Reference guidelines
+- ICD-11 (6C50) and DSM-5-TR: gambling disorder.
+- The Lancet Public Health Commission on gambling (2024).
+
+## 44 | trastorno-por-consumo-de-tabaco | tobacco-use-disorder
+fa: vareniclina bupropion nicotina
+[es]
+R: El trastorno por consumo de tabaco es la dependencia de la nicotina: fumar o vapear de forma compulsiva pese a querer dejarlo y a los daños. Es la primera causa evitable de muerte y es especialmente frecuente en personas con trastornos mentales graves, que también pueden dejarlo con el apoyo adecuado.
+S: Síntomas y diagnóstico
+- Fumar más de lo previsto, intentos fallidos de dejarlo y craving.
+- Abstinencia: irritabilidad, ansiedad, dificultad para concentrarse, aumento del apetito e insomnio.
+- El test de Fagerström valora la dependencia física.
+D: Evaluación y diagnóstico diferencial
+- Valorar consumo de otras sustancias (cannabis, alcohol) y trastornos mentales asociados.
+- Revisar fármacos cuya concentración cambia al dejar de fumar.
+P: Pruebas: cuándo y para qué
+- Cooximetría para motivar y comprobar la abstinencia.
+- Espirometría y cribados según la edad y el riesgo.
+T: Tratamiento psicológico y social
+- Consejo breve en cada consulta y apoyo conductual intensivo individual o en grupo.
+- Unidades de tabaquismo y programas de atención primaria.
+F: Medicación
+- Vareniclina o terapia sustitutiva con nicotina combinada (parche más una forma rápida) son los tratamientos más eficaces; bupropión como alternativa.
+- En España, la vareniclina y el bupropión están financiados con receta dentro de programas de deshabituación.
+- Los cigarrillos electrónicos no son un tratamiento autorizado en España.
+V: Seguridad y seguimiento
+- Al dejar de fumar, suben los niveles de clozapina y olanzapina: ajustar la dosis y vigilar efectos adversos.
+- Bupropión: contraindicado si hay riesgo de convulsiones o TCA.
+- Vigilar el ánimo durante el abandono en personas con depresión.
+E: Situaciones especiales
+- Embarazo: apoyo conductual primero; terapia sustitutiva con nicotina si hace falta.
+- Trastorno mental grave: los tratamientos son seguros y eficaces; dejar de fumar mejora el ánimo y la ansiedad a medio plazo.
+U: Cuándo pedir ayuda urgente
+- Cambios bruscos del ánimo o ideas de suicidio durante el abandono: 024 o 112.
+G: Guías de referencia
+- NICE NG209: Tabaco: prevención y tratamiento de la dependencia (2021).
+- Sociedad Española de Neumología y Cirugía Torácica (SEPAR): normativas de tratamiento del tabaquismo.
+[en]
+R: Tobacco use disorder is nicotine dependence: compulsive smoking or vaping despite wanting to stop and despite harm. It is the leading preventable cause of death and is particularly common in people with severe mental illness, who can also quit with the right support.
+S: Symptoms and diagnosis
+- Smoking more than intended, failed quit attempts and craving.
+- Withdrawal: irritability, anxiety, poor concentration, increased appetite and insomnia.
+- The Fagerström test assesses physical dependence.
+D: Assessment and differential diagnosis
+- Assess other substance use (cannabis, alcohol) and associated mental disorders.
+- Review drugs whose levels change when smoking stops.
+P: Tests: when and why
+- Carbon monoxide testing to motivate and confirm abstinence.
+- Spirometry and screening according to age and risk.
+T: Psychological and social treatment
+- Brief advice at every visit and intensive individual or group behavioural support.
+- Smoking cessation services and primary care programmes.
+F: Medication
+- Varenicline or combination nicotine replacement (patch plus a fast-acting form) are most effective; bupropion is an alternative.
+- In Spain, varenicline and bupropion are reimbursed on prescription within cessation programmes.
+- E-cigarettes are not an authorised treatment in Spain.
+V: Safety and monitoring
+- On stopping smoking, clozapine and olanzapine levels rise: adjust the dose and watch for side effects.
+- Bupropion: contraindicated with seizure risk or eating disorders.
+- Monitor mood during quitting in people with depression.
+E: Special situations
+- Pregnancy: behavioural support first; nicotine replacement if needed.
+- Severe mental illness: treatments are safe and effective; stopping smoking improves mood and anxiety in the medium term.
+U: When to seek urgent help
+- Sudden mood changes or suicidal thoughts while quitting: in Spain 024 or 112.
+G: Reference guidelines
+- NICE NG209: Tobacco: preventing uptake, promoting quitting and treating dependence (2021).
+- Spanish Society of Pneumology and Thoracic Surgery (SEPAR) smoking treatment guidance.
+
+## 55 | trastorno-por-uso-de-videojuegos | gaming-disorder
+[es]
+R: El trastorno por uso de videojuegos, incluido en la CIE-11, es la pérdida de control sobre el juego digital, que pasa por delante de otras actividades y continúa pese a sus consecuencias durante al menos un año. Jugar mucho no es por sí mismo un trastorno: lo define la pérdida de control y el daño.
+S: Síntomas y diagnóstico
+- Control deficiente del inicio, la frecuencia, la duración o el final del juego.
+- Prioridad creciente sobre estudios, trabajo, sueño, relaciones y otras aficiones.
+- Continúa pese a consecuencias negativas claras.
+D: Evaluación y diagnóstico diferencial
+- Valorar depresión, ansiedad social, TDAH y autismo, que a menudo están detrás.
+- Diferenciar del uso intenso pero controlado y de las apuestas dentro de los juegos (más cerca del juego de apuestas).
+P: Pruebas: cuándo y para qué
+- No hay pruebas diagnósticas.
+T: Tratamiento psicológico y social
+- TCC, entrevista motivacional e intervenciones familiares en menores.
+- Acuerdos sobre tiempos, horarios y espacios sin pantallas, sobre todo por la noche.
+- Recuperar actividades y relaciones alternativas.
+F: Medicación
+- No hay fármacos específicos; se tratan los trastornos asociados (TDAH, depresión).
+V: Seguridad y seguimiento
+- Sueño, alimentación, actividad física y rendimiento escolar.
+E: Situaciones especiales
+- Adolescentes: implicar a padres y centros educativos sin prohibiciones absolutas que rompan la relación.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio o agresividad grave al limitar el juego: 024 o 112.
+G: Guías de referencia
+- CIE-11 (6C51 Trastorno por uso de videojuegos).
+- OMS: preguntas y respuestas sobre el trastorno por videojuegos.
+[en]
+R: Gaming disorder, included in ICD-11, is loss of control over digital gaming, which takes priority over other activities and continues despite its consequences for at least a year. Playing a lot is not in itself a disorder: loss of control and harm define it.
+S: Symptoms and diagnosis
+- Impaired control over the onset, frequency, duration or ending of gaming.
+- Increasing priority over study, work, sleep, relationships and other interests.
+- Continuation despite clear negative consequences.
+D: Assessment and differential diagnosis
+- Assess depression, social anxiety, ADHD and autism, which often lie behind it.
+- Distinguish from heavy but controlled use and from in-game gambling (closer to gambling disorder).
+P: Tests: when and why
+- There are no diagnostic tests.
+T: Psychological and social treatment
+- CBT, motivational interviewing and family interventions for minors.
+- Agreements on time, schedules and screen-free spaces, especially at night.
+- Rebuilding alternative activities and relationships.
+F: Medication
+- No specific drugs; associated disorders (ADHD, depression) are treated.
+V: Safety and monitoring
+- Sleep, diet, physical activity and school performance.
+E: Special situations
+- Adolescents: involve parents and schools without absolute bans that break the relationship.
+U: When to seek urgent help
+- Suicidal thoughts or serious aggression when gaming is limited: in Spain 024 or 112.
+G: Reference guidelines
+- ICD-11 (6C51 Gaming disorder).
+- WHO questions and answers on gaming disorder.

@@ -1,0 +1,295 @@
+## 13 | trastorno-por-estres-postraumatico | post-traumatic-stress-disorder
+fa: sertralina paroxetina venlafaxina fluoxetina
+[es]
+R: El trastorno por estrés postraumático (TEPT) puede aparecer tras vivir o presenciar un suceso amenazante, como una agresión, un accidente grave, una catástrofe o la guerra. La mayoría de las personas expuestas se recupera; en el TEPT los síntomas persisten y limitan la vida, pero los tratamientos centrados en el trauma son muy eficaces.
+S: Síntomas y diagnóstico
+- Reexperimentación: recuerdos intrusos vívidos, pesadillas o escenas retrospectivas (flashbacks).
+- Evitación de recuerdos, lugares o conversaciones relacionados con el suceso.
+- Sensación persistente de amenaza: hipervigilancia, sobresaltos, insomnio, irritabilidad.
+- El DSM-5-TR incluye además cambios negativos en el pensamiento y el ánimo, como culpa o desconfianza.
+- Se diagnostica si los síntomas duran más de un mes y afectan al funcionamiento.
+D: Evaluación y diagnóstico diferencial
+- Preguntar por el trauma con tacto, sin forzar detalles, y por la seguridad actual (por ejemplo, violencia que continúa).
+- Diferenciar de reacción de estrés agudo, trastorno de adaptación, depresión, duelo prolongado y TEPT complejo.
+- Valorar consumo de alcohol y drogas, ideas de suicidio y lesión cerebral si hubo traumatismo.
+- El PCL-5 ayuda a medir la intensidad.
+P: Pruebas: cuándo y para qué
+- No hay pruebas diagnósticas; valoración neurológica si hubo golpe en la cabeza o pérdida de conciencia.
+T: Tratamiento psicológico y social
+- Terapias centradas en el trauma: TCC centrada en el trauma (terapia cognitiva para el TEPT, exposición prolongada, terapia de procesamiento cognitivo) y EMDR.
+- El «debriefing» psicológico obligatorio en una sesión tras el suceso no previene el TEPT y no se recomienda.
+- Apoyo práctico, seguridad y red social.
+F: Medicación
+- Los antidepresivos como sertralina, paroxetina o venlafaxina se usan si la persona prefiere medicación, no puede hacer psicoterapia o hay depresión asociada.
+- Las benzodiacepinas no se recomiendan: no previenen ni tratan el TEPT.
+- En pesadillas graves pueden valorarse otros fármacos en atención especializada.
+V: Seguridad y seguimiento
+- Valoración del riesgo de suicidio y de consumo de sustancias.
+- Si hay violencia de género o abuso, activar los recursos de protección.
+E: Situaciones especiales
+- Niños: TCC centrada en el trauma con los cuidadores.
+- Profesionales de emergencias y militares: programas específicos.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio: 024 o 112. Violencia de género: 016 (no deja rastro en la factura).
+G: Guías de referencia
+- NICE NG116: Trastorno por estrés postraumático (2018).
+- ISTSS: guías de prevención y tratamiento del TEPT (2019).
+[en]
+R: Post-traumatic stress disorder (PTSD) can follow experiencing or witnessing a threatening event such as an assault, serious accident, disaster or war. Most exposed people recover; in PTSD symptoms persist and limit life, but trauma-focused treatments are very effective.
+S: Symptoms and diagnosis
+- Re-experiencing: vivid intrusive memories, nightmares or flashbacks.
+- Avoidance of reminders, places or conversations related to the event.
+- Persistent sense of threat: hypervigilance, startle, insomnia, irritability.
+- DSM-5-TR also includes negative changes in thinking and mood, such as guilt or distrust.
+- It is diagnosed when symptoms last more than a month and affect functioning.
+D: Assessment and differential diagnosis
+- Ask about trauma sensitively, without forcing details, and about current safety (for example ongoing violence).
+- Distinguish from acute stress reaction, adjustment disorder, depression, prolonged grief and complex PTSD.
+- Assess alcohol and drug use, suicidal thoughts and brain injury if there was trauma to the head.
+- The PCL-5 helps measure severity.
+P: Tests: when and why
+- No diagnostic tests; neurological assessment if there was a head injury or loss of consciousness.
+T: Psychological and social treatment
+- Trauma-focused therapies: trauma-focused CBT (cognitive therapy for PTSD, prolonged exposure, cognitive processing therapy) and EMDR.
+- Compulsory single-session psychological debriefing after the event does not prevent PTSD and is not recommended.
+- Practical support, safety and social network.
+F: Medication
+- Antidepressants such as sertraline, paroxetine or venlafaxine are used if the person prefers medication, cannot do psychotherapy or has depression.
+- Benzodiazepines are not recommended: they neither prevent nor treat PTSD.
+- For severe nightmares other drugs may be considered in specialist care.
+V: Safety and monitoring
+- Assess suicide risk and substance use.
+- If there is gender violence or abuse, activate protection resources.
+E: Special situations
+- Children: trauma-focused CBT with carers.
+- Emergency workers and military personnel: specific programmes.
+U: When to seek urgent help
+- Suicidal thoughts: in Spain 024 or 112. Gender violence: 016 (does not appear on the phone bill).
+G: Reference guidelines
+- NICE NG116: Post-traumatic stress disorder (2018).
+- ISTSS prevention and treatment guidelines for PTSD (2019).
+
+## 14 | reaccion-de-estres-agudo | acute-stress-reaction
+[es]
+R: La reacción de estrés agudo es la respuesta inmediata y transitoria a un suceso muy estresante o traumático: aturdimiento, ansiedad, tristeza, rabia o desconexión durante horas o días. En la CIE-11 se considera una reacción normal y no un trastorno, y la mayoría de las personas se recupera sin tratamiento específico.
+S: Síntomas y diagnóstico
+- Aturdimiento, confusión, sensación de irrealidad, llanto, agitación o retraimiento.
+- Síntomas físicos: palpitaciones, temblor, insomnio.
+- Suele empezar en horas y ceder en pocos días o semanas.
+- El DSM-5-TR describe el trastorno de estrés agudo cuando hay síntomas intensos entre tres días y un mes.
+D: Evaluación y diagnóstico diferencial
+- Descartar lesiones físicas, intoxicación o traumatismo craneal.
+- Identificar a quienes tienen más riesgo de TEPT: síntomas muy intensos, traumas previos, falta de apoyo.
+P: Pruebas: cuándo y para qué
+- Solo las necesarias por las lesiones o el estado físico.
+T: Tratamiento psicológico y social
+- Primeros auxilios psicológicos: seguridad, calma, conexión con allegados, información práctica y apoyo para resolver necesidades.
+- Vigilancia activa y nueva valoración a las 2-4 semanas.
+- TCC centrada en el trauma si los síntomas son intensos y persisten.
+F: Medicación
+- No se recomiendan benzodiacepinas de forma rutinaria; puede ayudar tratar el insomnio a muy corto plazo.
+V: Seguridad y seguimiento
+- Revisar a las pocas semanas para detectar TEPT, depresión o consumo de alcohol.
+E: Situaciones especiales
+- Niños: mantener rutinas y presencia de los cuidadores; explicar lo ocurrido de forma adaptada.
+U: Cuándo pedir ayuda urgente
+- Desorientación grave, agitación, ideas de suicidio o síntomas que no ceden: 112 o 024.
+G: Guías de referencia
+- OMS: Primera ayuda psicológica, guía para trabajadores de campo.
+- NICE NG116: Trastorno por estrés postraumático (2018).
+[en]
+R: An acute stress reaction is the immediate, transient response to a very stressful or traumatic event: numbness, anxiety, sadness, anger or detachment for hours or days. ICD-11 regards it as a normal reaction rather than a disorder, and most people recover without specific treatment.
+S: Symptoms and diagnosis
+- Numbness, confusion, sense of unreality, crying, agitation or withdrawal.
+- Physical symptoms: palpitations, trembling, insomnia.
+- It usually starts within hours and settles within days or weeks.
+- DSM-5-TR describes acute stress disorder when intense symptoms last from three days to a month.
+D: Assessment and differential diagnosis
+- Rule out physical injury, intoxication or head injury.
+- Identify people at higher risk of PTSD: very intense symptoms, previous trauma, lack of support.
+P: Tests: when and why
+- Only those needed for injuries or physical state.
+T: Psychological and social treatment
+- Psychological first aid: safety, calm, connection with loved ones, practical information and help with needs.
+- Active monitoring and reassessment after 2-4 weeks.
+- Trauma-focused CBT if symptoms are intense and persist.
+F: Medication
+- Routine benzodiazepines are not recommended; very short-term treatment of insomnia may help.
+V: Safety and monitoring
+- Review after a few weeks to detect PTSD, depression or alcohol use.
+E: Special situations
+- Children: keep routines and carers present; explain what happened in an age-appropriate way.
+U: When to seek urgent help
+- Severe disorientation, agitation, suicidal thoughts or symptoms that do not settle: in Spain 112 or 024.
+G: Reference guidelines
+- WHO: Psychological first aid, guide for field workers.
+- NICE NG116: Post-traumatic stress disorder (2018).
+
+## 15 | trastornos-de-adaptacion | adjustment-disorders
+fa: sertralina
+[es]
+R: Un trastorno de adaptación es una reacción emocional o conductual desproporcionada ante un cambio o estrés identificable, como una separación, un despido o una enfermedad, que aparece en las semanas siguientes. Suele mejorar en meses al adaptarse a la nueva situación o resolverse el problema.
+S: Síntomas y diagnóstico
+- Preocupación constante por el estresor, tristeza, ansiedad, irritabilidad o dificultad para concentrarse.
+- Afecta al trabajo, los estudios o las relaciones.
+- Empieza en el primer mes (CIE-11) o en los tres primeros meses (DSM-5-TR) y suele ceder en unos seis meses.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de un episodio depresivo, ansiedad generalizada, TEPT y duelo normal.
+- Valorar riesgo de suicidio, que no es despreciable, y consumo de alcohol.
+P: Pruebas: cuándo y para qué
+- No se necesitan pruebas, salvo síntomas físicos nuevos.
+T: Tratamiento psicológico y social
+- Intervenciones breves de apoyo, resolución de problemas y TCC.
+- Ayuda práctica con el problema (laboral, legal, económico) y red social.
+F: Medicación
+- No suele ser necesaria; si aparecen criterios de depresión o ansiedad, se tratan como tales.
+- Hipnóticos solo de forma puntual para el insomnio.
+V: Seguridad y seguimiento
+- Revisar la evolución: si los síntomas persisten o empeoran, replantear el diagnóstico.
+E: Situaciones especiales
+- Adolescentes: frecuente tras conflictos familiares o escolares; implicar a la familia.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio o conductas de riesgo: 024 o 112.
+G: Guías de referencia
+- CIE-11 (6B43 Trastorno de adaptación) y DSM-5-TR.
+[en]
+R: An adjustment disorder is a disproportionate emotional or behavioural reaction to an identifiable change or stress, such as a separation, redundancy or illness, appearing in the following weeks. It usually improves within months as the person adapts or the problem resolves.
+S: Symptoms and diagnosis
+- Constant preoccupation with the stressor, sadness, anxiety, irritability or poor concentration.
+- It affects work, study or relationships.
+- It starts within the first month (ICD-11) or three months (DSM-5-TR) and usually settles within about six months.
+D: Assessment and differential diagnosis
+- Distinguish from a depressive episode, generalised anxiety, PTSD and normal grief.
+- Assess suicide risk, which is not negligible, and alcohol use.
+P: Tests: when and why
+- No tests needed unless there are new physical symptoms.
+T: Psychological and social treatment
+- Brief supportive interventions, problem solving and CBT.
+- Practical help with the problem (work, legal, financial) and social network.
+F: Medication
+- Usually not needed; if criteria for depression or anxiety appear, they are treated as such.
+- Hypnotics only occasionally for insomnia.
+V: Safety and monitoring
+- Review progress: if symptoms persist or worsen, reconsider the diagnosis.
+E: Special situations
+- Adolescents: common after family or school conflict; involve the family.
+U: When to seek urgent help
+- Suicidal thoughts or risky behaviour: in Spain 024 or 112.
+G: Reference guidelines
+- ICD-11 (6B43 Adjustment disorder) and DSM-5-TR.
+
+## 49 | trastorno-de-duelo-prolongado | prolonged-grief-disorder
+fa: sertralina escitalopram
+[es]
+R: El trastorno de duelo prolongado describe un duelo intenso que persiste mucho más de lo esperable, con anhelo constante de la persona fallecida y un dolor emocional que impide retomar la vida. Lo reconocen la CIE-11 y el DSM-5-TR; afecta a una minoría de personas en duelo y responde a terapias específicas.
+S: Síntomas y diagnóstico
+- Anhelo o preocupación persistente por la persona fallecida.
+- Dolor emocional intenso: culpa, rabia, dificultad para aceptar la muerte, sensación de haber perdido una parte de uno mismo.
+- Al menos seis meses después de la pérdida (CIE-11) o doce meses en adultos (DSM-5-TR), y más allá de las normas culturales.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar del duelo normal, de la depresión y del TEPT cuando la muerte fue traumática.
+- Valorar el riesgo de suicidio y el deseo de reunirse con el fallecido.
+P: Pruebas: cuándo y para qué
+- No se necesitan pruebas diagnósticas.
+T: Tratamiento psicológico y social
+- Terapias específicas del duelo prolongado basadas en TCC, que trabajan la aceptación de la pérdida y la reconstrucción de la vida.
+- Grupos de apoyo al duelo y redes comunitarias.
+- El duelo normal no necesita tratamiento: acompañamiento e información.
+F: Medicación
+- Los antidepresivos ayudan si hay depresión asociada, pero no sustituyen a la terapia específica.
+V: Seguridad y seguimiento
+- Seguimiento del riesgo de suicidio y del consumo de alcohol o sedantes.
+E: Situaciones especiales
+- Duelo por suicidio, muerte de un hijo o muertes traumáticas: más riesgo; ofrecer apoyo precoz.
+- Niños: información sincera y adaptada y mantener rutinas.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio o de reunirse con la persona fallecida: 024 o 112.
+G: Guías de referencia
+- CIE-11 (6B42 Trastorno de duelo prolongado) y DSM-5-TR.
+[en]
+R: Prolonged grief disorder describes intense grief that lasts much longer than expected, with constant longing for the deceased and emotional pain that prevents resuming life. ICD-11 and DSM-5-TR recognise it; it affects a minority of bereaved people and responds to specific therapies.
+S: Symptoms and diagnosis
+- Persistent longing for or preoccupation with the deceased.
+- Intense emotional pain: guilt, anger, difficulty accepting the death, feeling that part of oneself has been lost.
+- At least six months after the loss (ICD-11) or twelve months in adults (DSM-5-TR), and beyond cultural norms.
+D: Assessment and differential diagnosis
+- Distinguish from normal grief, depression and PTSD when the death was traumatic.
+- Assess suicide risk and the wish to be reunited with the deceased.
+P: Tests: when and why
+- No diagnostic tests are needed.
+T: Psychological and social treatment
+- Specific CBT-based therapies for prolonged grief, working on accepting the loss and rebuilding life.
+- Bereavement support groups and community networks.
+- Normal grief needs no treatment: support and information.
+F: Medication
+- Antidepressants help if depression co-occurs but do not replace specific therapy.
+V: Safety and monitoring
+- Follow up suicide risk and alcohol or sedative use.
+E: Special situations
+- Bereavement by suicide, death of a child or traumatic deaths: higher risk; offer early support.
+- Children: honest, age-appropriate information and keeping routines.
+U: When to seek urgent help
+- Thoughts of suicide or of joining the deceased: in Spain 024 or 112.
+G: Reference guidelines
+- ICD-11 (6B42 Prolonged grief disorder) and DSM-5-TR.
+
+## 50 | tept-complejo | complex-ptsd
+fa: sertralina paroxetina venlafaxina
+[es]
+R: El TEPT complejo, recogido en la CIE-11, aparece tras traumas prolongados o repetidos de los que es difícil escapar, como el maltrato en la infancia, la violencia de pareja o la tortura. Incluye los síntomas del TEPT y además problemas persistentes en la regulación emocional, la imagen de uno mismo y las relaciones.
+S: Síntomas y diagnóstico
+- Reexperimentación, evitación y sensación de amenaza, como en el TEPT.
+- Dificultad para regular las emociones, con reacciones intensas o desconexión.
+- Creencias de inutilidad, vergüenza o culpa.
+- Dificultad para mantener relaciones y sentirse cerca de los demás.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de trastorno límite de la personalidad, depresión, trastornos disociativos y TEPT.
+- Valorar seguridad actual, autolesiones, consumo de sustancias e ideas de suicidio.
+- El Cuestionario Internacional de Trauma (ITQ) ayuda a distinguir TEPT y TEPT complejo.
+P: Pruebas: cuándo y para qué
+- No hay pruebas diagnósticas.
+T: Tratamiento psicológico y social
+- Tratamiento por fases: estabilización y habilidades de regulación, procesamiento del trauma (TCC centrada en el trauma o EMDR) y reintegración.
+- Suelen necesitarse más sesiones que en el TEPT simple.
+- Relación terapéutica segura y estable.
+F: Medicación
+- Los antidepresivos ayudan con síntomas de TEPT y depresión; no hay fármacos específicos.
+V: Seguridad y seguimiento
+- Plan de seguridad ante autolesiones o crisis.
+- Protección frente a violencia que continúe.
+E: Situaciones especiales
+- Adolescentes con maltrato: coordinación con servicios de protección de la infancia.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio o autolesiones graves: 024 o 112. Violencia de género: 016.
+G: Guías de referencia
+- CIE-11 (6B41 TEPT complejo).
+- ISTSS: guías de tratamiento del TEPT (2019) y posicionamiento sobre el TEPT complejo.
+[en]
+R: Complex PTSD, included in ICD-11, follows prolonged or repeated trauma that is hard to escape, such as childhood abuse, intimate partner violence or torture. It includes PTSD symptoms plus persistent problems with emotion regulation, self-image and relationships.
+S: Symptoms and diagnosis
+- Re-experiencing, avoidance and sense of threat, as in PTSD.
+- Difficulty regulating emotions, with intense reactions or shutting down.
+- Beliefs of worthlessness, shame or guilt.
+- Difficulty sustaining relationships and feeling close to others.
+D: Assessment and differential diagnosis
+- Distinguish from borderline personality disorder, depression, dissociative disorders and PTSD.
+- Assess current safety, self-harm, substance use and suicidal thoughts.
+- The International Trauma Questionnaire (ITQ) helps distinguish PTSD and complex PTSD.
+P: Tests: when and why
+- There are no diagnostic tests.
+T: Psychological and social treatment
+- Phased treatment: stabilisation and regulation skills, trauma processing (trauma-focused CBT or EMDR) and reintegration.
+- More sessions are usually needed than in simple PTSD.
+- A safe, stable therapeutic relationship.
+F: Medication
+- Antidepressants help with PTSD and depressive symptoms; there are no specific drugs.
+V: Safety and monitoring
+- A safety plan for self-harm or crises.
+- Protection from ongoing violence.
+E: Special situations
+- Abused adolescents: coordination with child protection services.
+U: When to seek urgent help
+- Suicidal thoughts or serious self-harm: in Spain 024 or 112. Gender violence: 016.
+G: Reference guidelines
+- ICD-11 (6B41 Complex PTSD).
+- ISTSS PTSD treatment guidelines (2019) and position on complex PTSD.

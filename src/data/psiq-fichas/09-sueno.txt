@@ -1,0 +1,305 @@
+## 34 | insomnio-cronico | chronic-insomnia
+fa: zolpidem zopiclona lormetazepam melatonina trazodona
+[es]
+R: El insomnio crónico es la dificultad para iniciar o mantener el sueño, o despertar demasiado pronto, al menos tres noches por semana durante tres meses o más, con cansancio, irritabilidad o problemas de concentración durante el día. Afecta a alrededor del 10 % de los adultos. La terapia cognitivo-conductual para el insomnio (TCC-I) es el tratamiento de primera elección, por delante de los fármacos.
+S: Síntomas y diagnóstico
+- Tardar mucho en dormirse, despertarse muchas veces o muy temprano sin poder volver a dormir.
+- Consecuencias diurnas: fatiga, somnolencia, mal humor, errores, preocupación por el sueño.
+- Ocurre a pesar de tener oportunidad y un entorno adecuado para dormir.
+- Insomnio crónico: al menos 3 noches por semana durante al menos 3 meses.
+D: Evaluación y diagnóstico diferencial
+- Historia del sueño y diario de sueño de 2 semanas; escalas como el Índice de Gravedad del Insomnio.
+- Buscar causas y factores asociados: depresión, ansiedad, dolor, enfermedades médicas, alcohol, cafeína, fármacos estimulantes o corticoides.
+- Descartar otros trastornos del sueño: apnea del sueño (ronquidos, pausas respiratorias), piernas inquietas y trastornos del ritmo circadiano.
+P: Pruebas: cuándo y para qué
+- No se necesitan pruebas para diagnosticar el insomnio.
+- Polisomnografía o poligrafía si se sospecha apnea del sueño u otros trastornos; ferritina si hay piernas inquietas.
+- Actigrafía en casos seleccionados para estudiar horarios de sueño.
+T: Tratamiento psicológico y social
+- TCC-I: control de estímulos, restricción del tiempo en cama, reestructuración de pensamientos sobre el sueño, técnicas de relajación e higiene del sueño.
+- Puede hacerse de forma individual, en grupo o mediante programas digitales validados.
+- La higiene del sueño por sí sola tiene un efecto pequeño.
+F: Medicación
+- Solo a corto plazo (de días a pocas semanas) y cuando la TCC-I no es suficiente o no está disponible.
+- Hipnóticos Z (zolpidem, zopiclona) y benzodiacepinas (por ejemplo, lormetazepam): riesgo de tolerancia, dependencia, caídas y somnolencia al día siguiente.
+- Melatonina de liberación prolongada en mayores de 55 años; antidepresivos sedantes como la trazodona a dosis bajas si hay depresión u otras razones.
+- Los antagonistas de orexina (por ejemplo, daridorexant) son una opción más reciente en algunos países.
+V: Seguridad y seguimiento
+- Revisar a las pocas semanas y planificar la retirada gradual de hipnóticos.
+- Precaución al conducir o manejar maquinaria y no combinar con alcohol.
+- En personas mayores, los hipnóticos aumentan el riesgo de caídas y fracturas.
+E: Situaciones especiales
+- Personas mayores: primero TCC-I; evitar benzodiacepinas y antihistamínicos sedantes.
+- Embarazo: medidas no farmacológicas y valorar con el médico cualquier medicamento.
+- Insomnio con depresión o ansiedad: tratar ambos a la vez.
+U: Cuándo pedir ayuda urgente
+- Somnolencia grave con riesgo al conducir, conductas complejas durante el sueño con hipnóticos o ideas de suicidio: 112 o 024.
+G: Guías de referencia
+- Guía europea de la ESRS para el diagnóstico y tratamiento del insomnio (2023).
+- Guía práctica de la American Academy of Sleep Medicine sobre tratamiento farmacológico (2017) y conductual (2021) del insomnio crónico.
+- Guía de Práctica Clínica para el manejo del insomnio en atención primaria del Sistema Nacional de Salud (2009).
+[en]
+R: Chronic insomnia is difficulty falling or staying asleep, or waking too early, at least three nights a week for three months or more, with tiredness, irritability or poor concentration during the day. It affects around 10% of adults. Cognitive behavioural therapy for insomnia (CBT-I) is the first-choice treatment, ahead of medicines.
+S: Symptoms and diagnosis
+- Taking a long time to fall asleep, waking often or very early without being able to get back to sleep.
+- Daytime consequences: fatigue, sleepiness, low mood, mistakes, worry about sleep.
+- It happens despite adequate opportunity and surroundings for sleep.
+- Chronic insomnia: at least 3 nights a week for at least 3 months.
+D: Assessment and differential diagnosis
+- Sleep history and a 2-week sleep diary; scales such as the Insomnia Severity Index.
+- Look for causes and associated factors: depression, anxiety, pain, medical conditions, alcohol, caffeine, stimulating drugs or corticosteroids.
+- Rule out other sleep disorders: sleep apnoea (snoring, breathing pauses), restless legs and circadian rhythm disorders.
+P: Tests: when and why
+- No tests are needed to diagnose insomnia.
+- Polysomnography or respiratory polygraphy if sleep apnoea or other disorders are suspected; ferritin if restless legs.
+- Actigraphy in selected cases to study sleep timing.
+T: Psychological and social treatment
+- CBT-I: stimulus control, sleep restriction, restructuring of thoughts about sleep, relaxation techniques and sleep hygiene.
+- It can be delivered individually, in groups or through validated digital programmes.
+- Sleep hygiene alone has a small effect.
+F: Medication
+- Short-term only (days to a few weeks) and when CBT-I is not enough or not available.
+- Z-drugs (zolpidem, zopiclone) and benzodiazepines (for example lormetazepam): risk of tolerance, dependence, falls and next-day drowsiness.
+- Prolonged-release melatonin in people over 55; low-dose sedating antidepressants such as trazodone if there is depression or other reasons.
+- Orexin receptor antagonists (for example daridorexant) are a newer option in some countries.
+V: Safety and monitoring
+- Review within a few weeks and plan gradual withdrawal of hypnotics.
+- Take care with driving or operating machinery and do not combine with alcohol.
+- In older people, hypnotics increase the risk of falls and fractures.
+E: Special situations
+- Older people: CBT-I first; avoid benzodiazepines and sedating antihistamines.
+- Pregnancy: non-drug measures, and discuss any medicine with the doctor.
+- Insomnia with depression or anxiety: treat both at the same time.
+U: When to seek urgent help
+- Severe sleepiness with driving risk, complex sleep behaviours on hypnotics or suicidal thoughts: 112, or 024 in Spain.
+G: Reference guidelines
+- ESRS European guideline for the diagnosis and treatment of insomnia (2023).
+- American Academy of Sleep Medicine clinical practice guidelines on pharmacological (2017) and behavioural (2021) treatment of chronic insomnia.
+- Spanish National Health System clinical practice guideline on insomnia in primary care (2009).
+
+## 35 | trastornos-del-ritmo-circadiano | circadian-rhythm-disorders
+fa: melatonina
+[es]
+R: Los trastornos del ritmo circadiano del sueño aparecen cuando el reloj biológico interno no coincide con el horario que la persona necesita o desea. Los más frecuentes son la fase de sueño retrasada (típica de adolescentes), la fase avanzada (en personas mayores), el trastorno por trabajo a turnos y el desfase horario (jet lag). El tratamiento se basa en la luz, la melatonina en el momento adecuado y horarios regulares.
+S: Síntomas y diagnóstico
+- Fase retrasada: dormirse muy tarde (por ejemplo, de madrugada) y dificultad para despertarse por la mañana, con sueño normal si se respeta el propio horario.
+- Fase avanzada: sueño temprano por la tarde y despertar de madrugada.
+- Trabajo a turnos: insomnio y somnolencia excesiva relacionados con turnos nocturnos o rotativos.
+- Ritmo irregular o de curso libre: frecuente en demencias o en personas ciegas.
+D: Evaluación y diagnóstico diferencial
+- Diario de sueño durante al menos una a dos semanas, incluyendo días libres.
+- Cuestionarios de cronotipo (por ejemplo, Horne-Östberg).
+- Diferenciar de insomnio, depresión, mala higiene del sueño, uso nocturno de pantallas y rechazo escolar.
+P: Pruebas: cuándo y para qué
+- Actigrafía para objetivar los horarios de sueño.
+- Medición del inicio de secreción de melatonina con luz tenue en centros especializados.
+- Polisomnografía solo si se sospechan otros trastornos del sueño.
+T: Tratamiento psicológico y social
+- Horarios regulares de acostarse y levantarse, también los fines de semana.
+- Luz brillante por la mañana en la fase retrasada (por la tarde en la avanzada) y evitar luz intensa y pantallas por la noche.
+- En trabajo a turnos: siestas planificadas, oscuridad para dormir de día y organización de los turnos en sentido horario.
+- Medidas para el desfase horario: adaptar horarios y exposición a la luz al destino.
+F: Medicación
+- Melatonina a dosis bajas unas horas antes de la hora deseada de sueño en la fase retrasada y en el desfase horario.
+- Los hipnóticos no corrigen el ritmo y su uso debe ser excepcional.
+V: Seguridad y seguimiento
+- Vigilar la somnolencia al conducir, sobre todo tras turnos de noche.
+- Revisar la evolución con el diario de sueño.
+E: Situaciones especiales
+- Adolescentes: valorar la repercusión escolar y la relación con ansiedad o depresión.
+- Personas ciegas: el ritmo de curso libre puede tratarse con melatonina o tasimelteón.
+- Demencia: luz de día, actividad y rutinas.
+U: Cuándo pedir ayuda urgente
+- Somnolencia grave con accidentes o casi accidentes al volante: dejar de conducir y consultar; en caso de accidente, 112.
+G: Guías de referencia
+- Guía práctica de la American Academy of Sleep Medicine para los trastornos del ritmo circadiano intrínsecos (2015).
+- Clasificación Internacional de los Trastornos del Sueño, 3.ª edición revisada (ICSD-3-TR, 2023).
+[en]
+R: Circadian rhythm sleep disorders occur when the internal body clock does not match the schedule a person needs or wants. The most common are delayed sleep phase (typical in adolescents), advanced sleep phase (in older people), shift work disorder and jet lag. Treatment is based on light, correctly timed melatonin and regular schedules.
+S: Symptoms and diagnosis
+- Delayed phase: falling asleep very late (for example in the early hours) and difficulty waking in the morning, with normal sleep if one's own schedule is followed.
+- Advanced phase: sleepiness early in the evening and waking in the early morning.
+- Shift work: insomnia and excessive sleepiness linked to night or rotating shifts.
+- Irregular or free-running rhythm: common in dementia or in blind people.
+D: Assessment and differential diagnosis
+- Sleep diary for at least one to two weeks, including days off.
+- Chronotype questionnaires (for example Horne-Östberg).
+- Distinguish from insomnia, depression, poor sleep habits, night-time screen use and school refusal.
+P: Tests: when and why
+- Actigraphy to record sleep timing objectively.
+- Dim-light melatonin onset measurement in specialist centres.
+- Polysomnography only if other sleep disorders are suspected.
+T: Psychological and social treatment
+- Regular bed and wake times, including weekends.
+- Bright light in the morning for delayed phase (in the evening for advanced) and avoid bright light and screens at night.
+- In shift work: planned naps, darkness for daytime sleep and forward-rotating shifts.
+- Jet lag measures: adjust schedules and light exposure to the destination.
+F: Medication
+- Low-dose melatonin a few hours before the desired sleep time for delayed phase and jet lag.
+- Hypnotics do not correct the rhythm and should be used only exceptionally.
+V: Safety and monitoring
+- Watch for drowsy driving, especially after night shifts.
+- Review progress with the sleep diary.
+E: Special situations
+- Adolescents: assess school impact and links with anxiety or depression.
+- Blind people: free-running rhythm can be treated with melatonin or tasimelteon.
+- Dementia: daylight, activity and routines.
+U: When to seek urgent help
+- Severe sleepiness with crashes or near misses while driving: stop driving and seek advice; after a crash, call 112.
+G: Reference guidelines
+- American Academy of Sleep Medicine clinical practice guideline for intrinsic circadian rhythm sleep-wake disorders (2015).
+- International Classification of Sleep Disorders, third edition, text revision (ICSD-3-TR, 2023).
+
+## 36 | delirium | delirium
+fa: haloperidol
+[es]
+R: El delirium (síndrome confusional agudo) es una alteración brusca y fluctuante de la atención y la conciencia causada por una enfermedad médica, un fármaco, una intoxicación o una abstinencia. Es muy frecuente en personas mayores hospitalizadas, tras una cirugía y en cuidados intensivos. Es una urgencia médica: aumenta la mortalidad y el riesgo de deterioro cognitivo, y hay que buscar y tratar su causa.
+S: Síntomas y diagnóstico
+- Inicio en horas o días, con empeoramiento típico por la tarde y la noche.
+- Falta de atención, desorientación, pensamiento desorganizado y alteración del nivel de conciencia.
+- Formas hiperactivas (agitación, alucinaciones), hipoactivas (somnolencia, apatía; pasan desapercibidas con frecuencia) o mixtas.
+- Alteración del ciclo de sueño y vigilia.
+D: Evaluación y diagnóstico diferencial
+- Herramientas de cribado: 4AT o CAM (CAM-ICU en cuidados intensivos).
+- Buscar la causa: infecciones, deshidratación, alteraciones de electrolitos o glucosa, retención urinaria, estreñimiento, dolor, hipoxia, fármacos (anticolinérgicos, opioides, benzodiacepinas), abstinencia de alcohol.
+- Diferenciar de demencia (inicio gradual, atención más conservada), depresión y psicosis; el delirium sobre una demencia es frecuente.
+P: Pruebas: cuándo y para qué
+- Análisis de sangre (hemograma, electrolitos, función renal y hepática, glucosa, calcio), análisis de orina, saturación de oxígeno y ECG.
+- Según el caso: radiografía de tórax, cultivos, niveles de fármacos, TC craneal si hay caída, focalidad neurológica o anticoagulación, y punción lumbar o EEG si hay sospecha concreta.
+T: Tratamiento psicológico y social
+- Tratar la causa y revisar toda la medicación.
+- Medidas no farmacológicas: orientación, gafas y audífonos, luz de día y oscuridad de noche, movilización precoz, hidratación, evitar sondas y contenciones.
+- Presencia de familiares y comunicación tranquila.
+- Prevención con programas multicomponente en pacientes de riesgo (por ejemplo, HELP).
+F: Medicación
+- Ningún fármaco trata el delirium en sí.
+- Antipsicóticos como el haloperidol solo a dosis bajas y durante poco tiempo si hay angustia intensa o riesgo para la persona u otros; evitar en Parkinson y demencia con cuerpos de Lewy.
+- Las benzodiacepinas pueden empeorarlo; se reservan para la abstinencia de alcohol o benzodiacepinas.
+V: Seguridad y seguimiento
+- Prevenir caídas, úlceras por presión y desnutrición.
+- Tras el episodio, valorar la cognición: puede revelar una demencia previa no diagnosticada.
+- Informar a la persona y la familia de lo ocurrido.
+E: Situaciones especiales
+- Cuidados paliativos al final de la vida: puede ser irreversible; el objetivo es el confort.
+- Abstinencia de alcohol (delirium tremens): urgencia con tratamiento específico.
+U: Cuándo pedir ayuda urgente
+- Confusión brusca en una persona mayor o enferma, somnolencia que no despierta bien o agitación intensa: 112 o urgencias.
+G: Guías de referencia
+- NICE CG103: Delirium: prevención, diagnóstico y tratamiento (actualizada 2023).
+- SIGN 157: Evaluación y tratamiento del delirium (2019).
+[en]
+R: Delirium (acute confusional state) is a sudden, fluctuating disturbance of attention and awareness caused by a medical illness, a drug, intoxication or withdrawal. It is very common in older hospital patients, after surgery and in intensive care. It is a medical emergency: it increases mortality and the risk of cognitive decline, and its cause must be found and treated.
+S: Symptoms and diagnosis
+- Onset over hours or days, typically worse in the evening and at night.
+- Inattention, disorientation, disorganised thinking and altered level of consciousness.
+- Hyperactive (agitation, hallucinations), hypoactive (drowsiness, apathy; often missed) or mixed forms.
+- Disturbed sleep-wake cycle.
+D: Assessment and differential diagnosis
+- Screening tools: 4AT or CAM (CAM-ICU in intensive care).
+- Look for the cause: infections, dehydration, electrolyte or glucose disturbances, urinary retention, constipation, pain, hypoxia, drugs (anticholinergics, opioids, benzodiazepines), alcohol withdrawal.
+- Distinguish from dementia (gradual onset, attention better preserved), depression and psychosis; delirium on top of dementia is common.
+P: Tests: when and why
+- Blood tests (full blood count, electrolytes, kidney and liver function, glucose, calcium), urinalysis, oxygen saturation and ECG.
+- Depending on the case: chest X-ray, cultures, drug levels, head CT after a fall, with focal signs or on anticoagulants, and lumbar puncture or EEG when specifically suspected.
+T: Psychological and social treatment
+- Treat the cause and review all medication.
+- Non-drug measures: orientation, glasses and hearing aids, daylight by day and darkness at night, early mobilisation, hydration, avoiding catheters and restraints.
+- Presence of family and calm communication.
+- Prevention with multicomponent programmes in at-risk patients (for example HELP).
+F: Medication
+- No drug treats delirium itself.
+- Antipsychotics such as haloperidol only at low doses and short-term if there is severe distress or risk to the person or others; avoid in Parkinson's disease and dementia with Lewy bodies.
+- Benzodiazepines can make it worse; they are reserved for alcohol or benzodiazepine withdrawal.
+V: Safety and monitoring
+- Prevent falls, pressure sores and malnutrition.
+- After the episode, assess cognition: it may reveal previously undiagnosed dementia.
+- Explain to the person and family what happened.
+E: Special situations
+- Palliative care at the end of life: it may be irreversible; the aim is comfort.
+- Alcohol withdrawal (delirium tremens): an emergency with specific treatment.
+U: When to seek urgent help
+- Sudden confusion in an older or ill person, drowsiness with difficulty waking or severe agitation: emergency services (112 in Europe).
+G: Reference guidelines
+- NICE CG103: Delirium: prevention, diagnosis and management (updated 2023).
+- SIGN 157: Risk reduction and management of delirium (2019).
+
+## 37 | sintomas-conductuales-en-demencias | behavioural-symptoms-in-dementia
+fa: donepezilo rivastigmina galantamina memantina risperidona sertralina
+[es]
+R: La mayoría de las personas con demencia presenta en algún momento síntomas conductuales y psicológicos: agitación, agresividad, apatía, depresión, ansiedad, delirios, alucinaciones, deambulación o alteraciones del sueño. Causan gran sufrimiento a la persona y a los cuidadores. Lo primero es buscar desencadenantes y aplicar medidas no farmacológicas; los antipsicóticos tienen riesgos importantes.
+S: Síntomas y diagnóstico
+- Agitación, inquietud, gritos o agresividad física o verbal.
+- Apatía (el síntoma más frecuente), depresión y ansiedad.
+- Delirios (por ejemplo, de robo o infidelidad) y alucinaciones, más frecuentes en la demencia con cuerpos de Lewy.
+- Desinhibición, conductas repetitivas, deambulación y alteración del ritmo de sueño y vigilia.
+D: Evaluación y diagnóstico diferencial
+- Descartar primero un delirium y causas físicas: dolor, infecciones, estreñimiento, retención urinaria, deshidratación y efectos de fármacos.
+- Analizar la conducta: cuándo, dónde, con quién y qué la desencadena o la alivia (por ejemplo, el modelo DICE).
+- Escalas como el Inventario Neuropsiquiátrico (NPI) o la escala de Cohen-Mansfield.
+- Valorar la sobrecarga y el bienestar del cuidador.
+P: Pruebas: cuándo y para qué
+- Análisis básicos y de orina si hay empeoramiento brusco o sospecha de causa médica.
+- ECG antes de usar antipsicóticos o citalopram.
+T: Tratamiento psicológico y social
+- Atención centrada en la persona y adaptación del entorno: rutinas, luz, ruido, actividades significativas y ejercicio.
+- Formación y apoyo a los cuidadores; recursos de respiro.
+- Intervenciones como la musicoterapia, la estimulación cognitiva o el contacto social.
+- Tratar el dolor de forma pautada puede reducir la agitación.
+F: Medicación
+- Inhibidores de la acetilcolinesterasa (donepezilo, rivastigmina, galantamina) o memantina para la demencia, que pueden ayudar algo en algunos síntomas, sobre todo en la demencia con cuerpos de Lewy.
+- Antipsicóticos (por ejemplo, risperidona) solo si hay riesgo grave o angustia intensa y fallan otras medidas: dosis mínima, durante poco tiempo, revisión a las 6 semanas. Aumentan el riesgo de ictus y de muerte.
+- Antidepresivos como la sertralina en la depresión; el citalopram se ha estudiado en la agitación, con vigilancia del ECG.
+- Evitar benzodiacepinas y fármacos anticolinérgicos.
+V: Seguridad y seguimiento
+- Revisar cada fármaco psicotrópico con frecuencia y retirarlo cuando sea posible.
+- Prevenir caídas, desnutrición y riesgos en casa (gas, conducción, fugas).
+- Proteger frente al maltrato y la sobrecarga del cuidador.
+E: Situaciones especiales
+- Demencia con cuerpos de Lewy o Parkinson: sensibilidad grave a los antipsicóticos; evitar haloperidol.
+- Demencia frontotemporal: los inhibidores de la acetilcolinesterasa no ayudan; los ISRS pueden reducir la desinhibición.
+- Residencias: protocolos de reducción de antipsicóticos.
+U: Cuándo pedir ayuda urgente
+- Confusión brusca, fiebre, caída con golpe en la cabeza o agresividad con riesgo grave: 112.
+G: Guías de referencia
+- NICE NG97: Demencia: evaluación, tratamiento y apoyo (2018).
+- Guía de Práctica Clínica sobre la atención integral a las personas con enfermedad de Alzheimer y otras demencias del Sistema Nacional de Salud (2010).
+- Guía práctica de la American Psychiatric Association sobre antipsicóticos en la agitación o psicosis de la demencia (2016).
+[en]
+R: Most people with dementia at some point have behavioural and psychological symptoms: agitation, aggression, apathy, depression, anxiety, delusions, hallucinations, wandering or sleep disturbance. They cause great distress to the person and carers. The first step is to look for triggers and use non-drug measures; antipsychotics carry significant risks.
+S: Symptoms and diagnosis
+- Agitation, restlessness, shouting or physical or verbal aggression.
+- Apathy (the most common symptom), depression and anxiety.
+- Delusions (for example of theft or infidelity) and hallucinations, more frequent in dementia with Lewy bodies.
+- Disinhibition, repetitive behaviours, wandering and disturbed sleep-wake rhythm.
+D: Assessment and differential diagnosis
+- First rule out delirium and physical causes: pain, infections, constipation, urinary retention, dehydration and drug effects.
+- Analyse the behaviour: when, where, with whom and what triggers or relieves it (for example the DICE approach).
+- Scales such as the Neuropsychiatric Inventory (NPI) or the Cohen-Mansfield Agitation Inventory.
+- Assess carer burden and wellbeing.
+P: Tests: when and why
+- Basic blood and urine tests if there is sudden worsening or a suspected medical cause.
+- ECG before using antipsychotics or citalopram.
+T: Psychological and social treatment
+- Person-centred care and adapting the environment: routines, light, noise, meaningful activities and exercise.
+- Carer training and support; respite services.
+- Interventions such as music therapy, cognitive stimulation or social contact.
+- Regular pain treatment can reduce agitation.
+F: Medication
+- Acetylcholinesterase inhibitors (donepezil, rivastigmine, galantamine) or memantine for dementia, which may help some symptoms, especially in dementia with Lewy bodies.
+- Antipsychotics (for example risperidone) only if there is serious risk or severe distress and other measures fail: lowest dose, short-term, review at 6 weeks. They increase the risk of stroke and death.
+- Antidepressants such as sertraline for depression; citalopram has been studied for agitation, with ECG monitoring.
+- Avoid benzodiazepines and anticholinergic drugs.
+V: Safety and monitoring
+- Review every psychotropic drug frequently and withdraw it when possible.
+- Prevent falls, malnutrition and hazards at home (gas, driving, wandering).
+- Protect against abuse and carer burnout.
+E: Special situations
+- Dementia with Lewy bodies or Parkinson's disease: severe sensitivity to antipsychotics; avoid haloperidol.
+- Frontotemporal dementia: acetylcholinesterase inhibitors do not help; SSRIs may reduce disinhibition.
+- Care homes: antipsychotic reduction protocols.
+U: When to seek urgent help
+- Sudden confusion, fever, a fall with a head injury or dangerous aggression: emergency services (112 in Europe).
+G: Reference guidelines
+- NICE NG97: Dementia: assessment, management and support (2018).
+- Spanish National Health System clinical practice guideline on comprehensive care for people with Alzheimer's disease and other dementias (2010).
+- American Psychiatric Association practice guideline on antipsychotics for agitation or psychosis in dementia (2016).

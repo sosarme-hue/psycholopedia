@@ -1,0 +1,277 @@
+## 16 | primer-episodio-psicotico | first-episode-psychosis
+fa: aripiprazol risperidona paliperidona quetiapina olanzapina
+[es]
+R: Un primer episodio psicótico es la primera vez que una persona pierde en parte el contacto con la realidad, con alucinaciones, delirios o pensamiento desorganizado. Suele aparecer entre los 15 y los 30 años. La atención rápida y especializada mejora mucho el pronóstico: muchas personas se recuperan bien.
+S: Síntomas y diagnóstico
+- Alucinaciones, sobre todo auditivas, e ideas delirantes como sentirse perseguido o vigilado.
+- Lenguaje o conducta desorganizados, aislamiento, descenso del rendimiento.
+- A menudo hay una fase previa de meses con cambios sutiles (fase prodrómica).
+- El diagnóstico concreto (esquizofrenia, psicosis breve, inducida por sustancias, afectiva) puede tardar en definirse.
+D: Evaluación y diagnóstico diferencial
+- Valoración urgente para descartar causas médicas: infecciones, encefalitis autoinmune, epilepsia, tumores, enfermedades endocrinas o metabólicas.
+- Consumo de cannabis, estimulantes u otras sustancias, y fármacos como corticoides.
+- Diferenciar de manía o depresión con síntomas psicóticos.
+- Valorar riesgo de suicidio y de agresión, y la situación familiar y social.
+P: Pruebas: cuándo y para qué
+- Analítica completa con función tiroidea, glucosa, iones, función renal y hepática, B12, serologías (VIH, sífilis) según el caso.
+- Tóxicos en orina.
+- Neuroimagen, sobre todo si hay signos neurológicos o presentación atípica; EEG o punción lumbar si se sospecha encefalitis.
+- Antes de antipsicóticos: peso, perímetro abdominal, tensión, glucosa, lípidos y electrocardiograma.
+T: Tratamiento psicológico y social
+- Equipos de intervención temprana en psicosis, cuando están disponibles.
+- TCC para la psicosis e intervención familiar.
+- Apoyo para mantener los estudios o el empleo (empleo con apoyo).
+- Reducción o abandono del consumo de cannabis.
+F: Medicación
+- Antipsicótico a la dosis más baja eficaz, elegido con la persona según el perfil de efectos adversos.
+- Mantener al menos uno o dos años tras la remisión; la retirada, si se decide, gradual y supervisada.
+- Si no responde a dos antipsicóticos bien tomados, valorar clozapina.
+V: Seguridad y seguimiento
+- Controles metabólicos periódicos, prolactina si hay síntomas y vigilancia de efectos motores.
+- Atención a la depresión pospsicótica y al riesgo de suicidio.
+E: Situaciones especiales
+- Adolescentes: mayor sensibilidad a efectos metabólicos.
+- Mujeres en edad fértil: considerar la prolactina y la planificación del embarazo.
+U: Cuándo pedir ayuda urgente
+- Riesgo para la persona o para otros, conducta muy desorganizada o confusión con fiebre: 112 o urgencias.
+G: Guías de referencia
+- NICE CG178: Psicosis y esquizofrenia en adultos (2014).
+- NICE CG155: Psicosis y esquizofrenia en niños y jóvenes.
+[en]
+R: A first episode of psychosis is the first time a person partly loses contact with reality, with hallucinations, delusions or disorganised thinking. It usually appears between 15 and 30. Fast, specialist care greatly improves outcome: many people recover well.
+S: Symptoms and diagnosis
+- Hallucinations, mainly auditory, and delusions such as feeling persecuted or watched.
+- Disorganised speech or behaviour, withdrawal, falling performance.
+- Often preceded by months of subtle changes (prodromal phase).
+- The specific diagnosis (schizophrenia, brief psychosis, substance-induced, affective) may take time to establish.
+D: Assessment and differential diagnosis
+- Urgent assessment to rule out medical causes: infections, autoimmune encephalitis, epilepsy, tumours, endocrine or metabolic disease.
+- Cannabis, stimulants or other substances, and drugs such as corticosteroids.
+- Distinguish from mania or depression with psychotic features.
+- Assess suicide and aggression risk and the family and social situation.
+P: Tests: when and why
+- Full bloods with thyroid function, glucose, electrolytes, kidney and liver function, B12 and serology (HIV, syphilis) as appropriate.
+- Urine drug screen.
+- Neuroimaging, especially with neurological signs or atypical presentation; EEG or lumbar puncture if encephalitis is suspected.
+- Before antipsychotics: weight, waist, blood pressure, glucose, lipids and ECG.
+T: Psychological and social treatment
+- Early intervention in psychosis teams, where available.
+- CBT for psychosis and family intervention.
+- Support to stay in education or work (supported employment).
+- Reducing or stopping cannabis use.
+F: Medication
+- An antipsychotic at the lowest effective dose, chosen with the person according to side-effect profile.
+- Continue for at least one to two years after remission; if stopping is decided, gradual and supervised.
+- If there is no response to two antipsychotics taken properly, consider clozapine.
+V: Safety and monitoring
+- Regular metabolic checks, prolactin if symptomatic and monitoring of motor effects.
+- Attention to post-psychotic depression and suicide risk.
+E: Special situations
+- Adolescents: greater sensitivity to metabolic effects.
+- Women of childbearing age: consider prolactin and pregnancy planning.
+U: When to seek urgent help
+- Risk to self or others, very disorganised behaviour or confusion with fever: in Spain 112 or the emergency department.
+G: Reference guidelines
+- NICE CG178: Psychosis and schizophrenia in adults (2014).
+- NICE CG155: Psychosis and schizophrenia in children and young people.
+
+## 17 | esquizofrenia | schizophrenia
+fa: aripiprazol risperidona paliperidona quetiapina olanzapina haloperidol amisulprida cariprazina lurasidona clozapina
+[es]
+R: La esquizofrenia es un trastorno mental grave que afecta a la percepción, el pensamiento, las emociones y la conducta, con síntomas psicóticos durante al menos un mes y un curso de larga duración. Afecta a cerca de una de cada cien personas. Con tratamiento continuado y apoyos, muchas personas llevan una vida autónoma y satisfactoria.
+S: Síntomas y diagnóstico
+- Síntomas positivos: alucinaciones, delirios, pensamiento y conducta desorganizados.
+- Síntomas negativos: menos motivación, expresión emocional reducida, aislamiento, pobreza del habla.
+- Síntomas cognitivos: atención, memoria de trabajo y funciones ejecutivas.
+- La CIE-11 exige síntomas durante al menos un mes; el DSM-5-TR, alteración durante seis meses.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de trastorno esquizoafectivo, trastorno bipolar con psicosis, trastorno delirante y psicosis inducidas.
+- Descartar causas médicas y neurológicas en el primer episodio.
+- Valorar consumo de sustancias, depresión, riesgo de suicidio y salud física.
+P: Pruebas: cuándo y para qué
+- En el primer episodio, como en cualquier psicosis: analítica, tóxicos y neuroimagen si está indicada.
+- Seguimiento: peso, perímetro abdominal, tensión, glucosa o HbA1c, lípidos, prolactina si hay síntomas, electrocardiograma según el fármaco.
+- Con clozapina: hemogramas periódicos obligatorios.
+T: Tratamiento psicológico y social
+- TCC para la psicosis, intervención familiar y psicoeducación.
+- Rehabilitación psicosocial, entrenamiento cognitivo y en habilidades sociales.
+- Empleo con apoyo y recursos de vivienda.
+- Ejercicio, alimentación y ayuda para dejar de fumar.
+F: Medicación
+- Antipsicóticos orales o inyectables de liberación prolongada, elegidos según eficacia, efectos adversos y preferencias.
+- La clozapina es el tratamiento indicado en la esquizofrenia resistente.
+- Mantener el tratamiento reduce mucho las recaídas.
+V: Seguridad y seguimiento
+- Síndrome metabólico, efectos extrapiramidales, discinesia tardía, hiperprolactinemia y QT largo según el fármaco.
+- Clozapina: neutropenia, miocarditis, estreñimiento grave y convulsiones.
+- Síndrome neuroléptico maligno: fiebre, rigidez y confusión, una urgencia.
+- Vigilar el riesgo de suicidio, especialmente en los primeros años.
+E: Situaciones especiales
+- Embarazo: no suspender bruscamente; planificar con el especialista.
+- Mayores: más sensibilidad a efectos adversos.
+U: Cuándo pedir ayuda urgente
+- Riesgo para la persona o para otros, o fiebre con rigidez y confusión con antipsicóticos: 112.
+- Fiebre o dolor de garganta con clozapina: consultar en el mismo día.
+G: Guías de referencia
+- NICE CG178: Psicosis y esquizofrenia en adultos (2014).
+- APA: guía de tratamiento de la esquizofrenia (2020).
+- Guía de Práctica Clínica del SNS sobre la esquizofrenia y el trastorno psicótico incipiente (GuíaSalud).
+[en]
+R: Schizophrenia is a severe mental disorder affecting perception, thinking, emotions and behaviour, with psychotic symptoms for at least a month and a long-term course. It affects about one in a hundred people. With continued treatment and support, many people lead independent, fulfilling lives.
+S: Symptoms and diagnosis
+- Positive symptoms: hallucinations, delusions, disorganised thinking and behaviour.
+- Negative symptoms: reduced motivation, blunted emotional expression, withdrawal, poverty of speech.
+- Cognitive symptoms: attention, working memory and executive function.
+- ICD-11 requires symptoms for at least a month; DSM-5-TR, disturbance for six months.
+D: Assessment and differential diagnosis
+- Distinguish from schizoaffective disorder, bipolar disorder with psychosis, delusional disorder and induced psychoses.
+- Rule out medical and neurological causes in a first episode.
+- Assess substance use, depression, suicide risk and physical health.
+P: Tests: when and why
+- In a first episode, as in any psychosis: bloods, drug screen and neuroimaging when indicated.
+- Follow-up: weight, waist, blood pressure, glucose or HbA1c, lipids, prolactin if symptomatic, ECG depending on the drug.
+- With clozapine: mandatory regular blood counts.
+T: Psychological and social treatment
+- CBT for psychosis, family intervention and psychoeducation.
+- Psychosocial rehabilitation, cognitive remediation and social skills training.
+- Supported employment and housing resources.
+- Exercise, diet and help to stop smoking.
+F: Medication
+- Oral or long-acting injectable antipsychotics, chosen by efficacy, side effects and preferences.
+- Clozapine is the indicated treatment in treatment-resistant schizophrenia.
+- Continuing treatment greatly reduces relapse.
+V: Safety and monitoring
+- Metabolic syndrome, extrapyramidal effects, tardive dyskinesia, hyperprolactinaemia and long QT depending on the drug.
+- Clozapine: neutropenia, myocarditis, severe constipation and seizures.
+- Neuroleptic malignant syndrome: fever, rigidity and confusion, an emergency.
+- Monitor suicide risk, especially in the early years.
+E: Special situations
+- Pregnancy: do not stop abruptly; plan with the specialist.
+- Older people: more sensitive to side effects.
+U: When to seek urgent help
+- Risk to self or others, or fever with rigidity and confusion on antipsychotics: in Spain 112.
+- Fever or sore throat on clozapine: seek advice the same day.
+G: Reference guidelines
+- NICE CG178: Psychosis and schizophrenia in adults (2014).
+- APA practice guideline for schizophrenia (2020).
+- Spanish National Health System guideline on schizophrenia and incipient psychosis (GuíaSalud).
+
+## 18 | trastorno-esquizoafectivo | schizoaffective-disorder
+fa: paliperidona aripiprazol quetiapina olanzapina risperidona litio acido-valproico clozapina
+[es]
+R: El trastorno esquizoafectivo combina síntomas de esquizofrenia con episodios maníacos o depresivos que aparecen a la vez durante buena parte de la enfermedad. Es un diagnóstico que requiere seguimiento en el tiempo y su tratamiento une antipsicóticos con estabilizadores o antidepresivos según el caso.
+S: Síntomas y diagnóstico
+- Síntomas psicóticos (delirios, alucinaciones) junto a episodios de manía o depresión en el mismo periodo.
+- En el DSM-5-TR, además, al menos dos semanas de psicosis sin síntomas afectivos.
+- Tipos bipolar o depresivo según los episodios.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de esquizofrenia con depresión, trastorno bipolar con síntomas psicóticos y depresión psicótica.
+- Revisión longitudinal de la historia, con ayuda de familiares.
+- Descartar sustancias y causas médicas.
+P: Pruebas: cuándo y para qué
+- Igual que en la esquizofrenia y el trastorno bipolar, con controles según los fármacos (litemias, metabólicos, hemograma con clozapina).
+T: Tratamiento psicológico y social
+- Psicoeducación, intervención familiar, TCC y rehabilitación psicosocial.
+- Detección de señales tempranas de recaída afectiva y psicótica.
+F: Medicación
+- Antipsicótico de base; la paliperidona tiene indicación específica en algunos países.
+- Tipo bipolar: añadir estabilizador (litio, valproato) si hace falta.
+- Tipo depresivo: antidepresivo junto al antipsicótico en algunos casos.
+- Clozapina en casos resistentes o con riesgo de suicidio alto.
+V: Seguridad y seguimiento
+- Controles metabólicos, de litio o valproato y valoración del riesgo de suicidio.
+E: Situaciones especiales
+- Mujeres en edad fértil: evitar valproato salvo programa de prevención de embarazo.
+U: Cuándo pedir ayuda urgente
+- Manía o psicosis con riesgo, o ideas de suicidio: 112 o 024.
+G: Guías de referencia
+- NICE CG178 y CG185 (principios aplicables).
+- APA: guía de tratamiento de la esquizofrenia (2020).
+[en]
+R: Schizoaffective disorder combines symptoms of schizophrenia with manic or depressive episodes occurring at the same time for much of the illness. The diagnosis requires follow-up over time, and treatment combines antipsychotics with mood stabilisers or antidepressants as needed.
+S: Symptoms and diagnosis
+- Psychotic symptoms (delusions, hallucinations) together with manic or depressive episodes in the same period.
+- In DSM-5-TR, also at least two weeks of psychosis without mood symptoms.
+- Bipolar or depressive type according to the episodes.
+D: Assessment and differential diagnosis
+- Distinguish from schizophrenia with depression, bipolar disorder with psychotic features and psychotic depression.
+- Longitudinal review of the history, with help from relatives.
+- Rule out substances and medical causes.
+P: Tests: when and why
+- As in schizophrenia and bipolar disorder, with monitoring according to the drugs (lithium levels, metabolic checks, blood counts with clozapine).
+T: Psychological and social treatment
+- Psychoeducation, family intervention, CBT and psychosocial rehabilitation.
+- Detecting early signs of affective and psychotic relapse.
+F: Medication
+- An antipsychotic as the base; paliperidone has a specific indication in some countries.
+- Bipolar type: add a stabiliser (lithium, valproate) if needed.
+- Depressive type: an antidepressant with the antipsychotic in some cases.
+- Clozapine in resistant cases or with high suicide risk.
+V: Safety and monitoring
+- Metabolic, lithium or valproate checks and suicide risk assessment.
+E: Special situations
+- Women who could become pregnant: avoid valproate unless in a pregnancy prevention programme.
+U: When to seek urgent help
+- Mania or psychosis with risk, or suicidal thoughts: in Spain 112 or 024.
+G: Reference guidelines
+- NICE CG178 and CG185 (applicable principles).
+- APA practice guideline for schizophrenia (2020).
+
+## 19 | trastorno-delirante | delusional-disorder
+fa: aripiprazol risperidona
+[es]
+R: El trastorno delirante se caracteriza por una o varias ideas delirantes firmes, a menudo verosímiles (persecución, celos, enfermedad, erotomanía o grandeza), que duran meses, sin otros síntomas psicóticos destacados. Fuera del tema del delirio, la persona puede funcionar con bastante normalidad.
+S: Síntomas y diagnóstico
+- Convicción inamovible pese a pruebas en contra, centrada en un tema.
+- Pocas o ninguna alucinación; lenguaje y conducta organizados.
+- Duración de al menos tres meses (CIE-11) o un mes (DSM-5-TR).
+- Rara vez la persona se considera enferma; suele consultar por las consecuencias.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de esquizofrenia, depresión psicótica, TOC con poca introspección y trastorno dismórfico corporal.
+- En mayores, descartar demencia, déficit sensorial (sordera) y causas médicas.
+- Valorar el riesgo de violencia en delirios de celos o persecución.
+P: Pruebas: cuándo y para qué
+- Analítica y neuroimagen si el inicio es tardío o hay signos neurológicos o cognitivos.
+T: Tratamiento psicológico y social
+- Relación de confianza sin confrontar ni dar la razón al delirio.
+- TCC para la psicosis centrada en el malestar y las consecuencias.
+- Atención a la familia, sobre todo en delirios de celos.
+F: Medicación
+- Antipsicóticos a dosis bajas, con respuesta variable; ayuda trabajar la adherencia.
+V: Seguridad y seguimiento
+- Valorar riesgos para terceros y medidas de protección si son necesarias.
+E: Situaciones especiales
+- Parasitosis delirante: suele consultar en dermatología; coordinación con salud mental.
+U: Cuándo pedir ayuda urgente
+- Amenazas o riesgo de agresión: 112.
+G: Guías de referencia
+- CIE-11 y DSM-5-TR: criterios del trastorno delirante.
+- NICE CG178 (principios aplicables a las psicosis).
+[en]
+R: Delusional disorder is characterised by one or more firmly held, often plausible delusions (persecution, jealousy, illness, erotomania or grandiosity) lasting months, without other prominent psychotic symptoms. Outside the delusional theme, the person may function fairly normally.
+S: Symptoms and diagnosis
+- Unshakeable conviction despite contrary evidence, centred on one theme.
+- Few or no hallucinations; organised speech and behaviour.
+- Duration of at least three months (ICD-11) or one month (DSM-5-TR).
+- The person rarely considers themselves ill and usually presents because of consequences.
+D: Assessment and differential diagnosis
+- Distinguish from schizophrenia, psychotic depression, OCD with poor insight and body dysmorphic disorder.
+- In older people rule out dementia, sensory loss (deafness) and medical causes.
+- Assess violence risk in jealous or persecutory delusions.
+P: Tests: when and why
+- Bloods and neuroimaging if onset is late or there are neurological or cognitive signs.
+T: Psychological and social treatment
+- A trusting relationship that neither confronts nor agrees with the delusion.
+- CBT for psychosis focused on distress and consequences.
+- Support for the family, especially in jealous delusions.
+F: Medication
+- Low-dose antipsychotics, with variable response; working on adherence helps.
+V: Safety and monitoring
+- Assess risks to others and protective measures if needed.
+E: Special situations
+- Delusional parasitosis: usually presents to dermatology; coordinate with mental health.
+U: When to seek urgent help
+- Threats or risk of aggression: in Spain 112.
+G: Reference guidelines
+- ICD-11 and DSM-5-TR criteria for delusional disorder.
+- NICE CG178 (principles applicable to psychoses).

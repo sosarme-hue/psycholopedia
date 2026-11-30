@@ -1,0 +1,153 @@
+## 32 | trastorno-limite-de-la-personalidad | borderline-personality-disorder
+[es]
+R: El trastorno límite de la personalidad (TLP) se caracteriza por inestabilidad emocional intensa, impulsividad, una imagen de uno mismo cambiante y relaciones muy intensas y difíciles, a menudo con miedo al abandono. Es frecuente que haya autolesiones e ideas de suicidio. Contra lo que se creía, muchas personas mejoran mucho con los años, sobre todo con psicoterapias especializadas.
+S: Síntomas y diagnóstico
+- Cambios de humor rápidos e intensos, que duran horas, con enfado difícil de controlar.
+- Miedo intenso al abandono y relaciones que alternan entre idealizar y desvalorizar.
+- Identidad inestable y sensación crónica de vacío.
+- Impulsividad: gastos, consumo de sustancias, atracones, conducción temeraria, relaciones sexuales de riesgo.
+- Autolesiones, amenazas o intentos de suicidio; ideas paranoides o disociación transitorias con el estrés.
+- En la CIE-11 se diagnostica como trastorno de la personalidad (leve, moderado o grave) con patrón límite.
+D: Evaluación y diagnóstico diferencial
+- Evaluación clínica completa, con la historia vital y, si la persona acepta, información de allegados.
+- Diferenciar de trastorno bipolar (episodios que duran días o semanas), TEPT complejo, depresión, TDAH y consumo de sustancias; pueden coexistir.
+- Preguntar por experiencias traumáticas y por la situación social actual.
+- No hacer el diagnóstico durante una crisis aguda ni usarlo como etiqueta peyorativa.
+P: Pruebas: cuándo y para qué
+- No hay pruebas diagnósticas.
+- Análisis o controles según medicación, consumo de sustancias o tras una sobreingesta.
+T: Tratamiento psicológico y social
+- Psicoterapias especializadas con eficacia demostrada: terapia dialéctico-conductual (DBT), terapia basada en la mentalización (MBT), terapia de esquemas y psicoterapia focalizada en la transferencia.
+- Abordaje coherente del equipo, con un profesional de referencia y un plan de crisis escrito compartido.
+- Psicoeducación para la persona y sus familias (por ejemplo, programas de conexiones familiares).
+- Los ingresos breves pueden ser útiles en crisis; los prolongados suelen empeorar.
+F: Medicación
+- Ningún medicamento está autorizado ni ha demostrado eficacia para el TLP en sí.
+- No se recomiendan para los síntomas centrales; solo para trastornos asociados (por ejemplo, depresión mayor) o de forma breve en crisis.
+- Evitar la polifarmacia y las benzodiacepinas, y prescribir cantidades pequeñas si hay riesgo de sobreingesta.
+V: Seguridad y seguimiento
+- Valoración del riesgo de suicidio en cada contacto, con un plan de seguridad personal.
+- El riesgo de suicidio consumado es alto (alrededor del 5-10 %): tomar en serio cada crisis.
+- Revisar la medicación existente y retirar la que no sea útil.
+E: Situaciones especiales
+- Adolescentes: puede diagnosticarse y tratarse precozmente (por ejemplo, DBT para adolescentes).
+- Embarazo y crianza: apoyo adicional y coordinación con servicios perinatales y de infancia.
+- Consumo de sustancias asociado: tratarlo de forma integrada.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio con plan, autolesiones graves o sobreingesta de fármacos: 024 o 112.
+G: Guías de referencia
+- NICE CG78: Trastorno límite de la personalidad (2009); NICE NG225 sobre autolesiones (2022).
+- Guía de Práctica Clínica sobre trastorno límite de la personalidad (Fòrum de Salut Mental y AIAQS, 2011).
+- Guía práctica de la American Psychiatric Association para el trastorno límite de la personalidad (2024).
+[en]
+R: Borderline personality disorder (BPD) is characterised by intense emotional instability, impulsivity, a changing sense of self and very intense and difficult relationships, often with fear of abandonment. Self-harm and suicidal thoughts are common. Contrary to past belief, many people improve greatly over the years, especially with specialist psychotherapies.
+S: Symptoms and diagnosis
+- Rapid, intense mood changes lasting hours, with anger that is hard to control.
+- Intense fear of abandonment and relationships that swing between idealising and devaluing.
+- Unstable identity and a chronic feeling of emptiness.
+- Impulsivity: spending, substance use, binge eating, reckless driving, risky sex.
+- Self-harm, suicide threats or attempts; transient paranoid ideas or dissociation under stress.
+- In ICD-11 it is diagnosed as personality disorder (mild, moderate or severe) with a borderline pattern.
+D: Assessment and differential diagnosis
+- Full clinical assessment, with life history and, if the person agrees, information from people close to them.
+- Distinguish from bipolar disorder (episodes lasting days or weeks), complex PTSD, depression, ADHD and substance use; they can coexist.
+- Ask about traumatic experiences and the current social situation.
+- Do not make the diagnosis during an acute crisis or use it as a pejorative label.
+P: Tests: when and why
+- There are no diagnostic tests.
+- Blood tests or monitoring depending on medication, substance use or after an overdose.
+T: Psychological and social treatment
+- Specialist psychotherapies with proven efficacy: dialectical behaviour therapy (DBT), mentalisation-based treatment (MBT), schema therapy and transference-focused psychotherapy.
+- A consistent team approach, with a named key worker and a shared written crisis plan.
+- Psychoeducation for the person and families (for example family connections programmes).
+- Brief admissions may help in a crisis; long admissions tend to make things worse.
+F: Medication
+- No medicine is licensed for, or has proven efficacy in, BPD itself.
+- Not recommended for core symptoms; only for associated disorders (for example major depression) or briefly in a crisis.
+- Avoid polypharmacy and benzodiazepines, and prescribe small quantities if there is a risk of overdose.
+V: Safety and monitoring
+- Assess suicide risk at every contact, with a personal safety plan.
+- The risk of completed suicide is high (around 5-10%): take every crisis seriously.
+- Review existing medication and stop what is not helping.
+E: Special situations
+- Adolescents: it can be diagnosed and treated early (for example DBT for adolescents).
+- Pregnancy and parenting: extra support and coordination with perinatal and children's services.
+- Associated substance use: treat it in an integrated way.
+U: When to seek urgent help
+- Suicidal thoughts with a plan, serious self-harm or overdose: 112, or 024 in Spain.
+G: Reference guidelines
+- NICE CG78: Borderline personality disorder (2009); NICE NG225 on self-harm (2022).
+- Catalan clinical practice guideline on borderline personality disorder (Fòrum de Salut Mental and AIAQS, 2011).
+- American Psychiatric Association practice guideline for borderline personality disorder (2024).
+
+## 33 | otros-trastornos-de-la-personalidad | other-personality-disorders
+[es]
+R: Los trastornos de la personalidad son patrones duraderos de pensar, sentir y relacionarse que se apartan de lo esperado, son rígidos y causan sufrimiento o problemas en las relaciones y el trabajo. La CIE-11 los clasifica por gravedad (leve, moderado, grave) y por rasgos predominantes: afectividad negativa, desapego, disocialidad, desinhibición y anancastia. El DSM-5-TR mantiene diez tipos agrupados en tres grupos.
+S: Síntomas y diagnóstico
+- Grupo A (raros o excéntricos): paranoide, esquizoide y esquizotípico; desconfianza, frialdad emocional o ideas y conductas extrañas.
+- Grupo B (dramáticos o emocionales): antisocial, límite, histriónico y narcisista; impulsividad, búsqueda de atención, falta de empatía.
+- Grupo C (ansiosos o temerosos): evitativo, dependiente y obsesivo-compulsivo; miedo al rechazo, necesidad de cuidado, perfeccionismo rígido.
+- Los rasgos aparecen en la adolescencia o al inicio de la edad adulta y se mantienen en distintas situaciones.
+D: Evaluación y diagnóstico diferencial
+- Valoración longitudinal: no diagnosticar solo por la conducta en una crisis o durante un episodio de otro trastorno.
+- Entrevistas y cuestionarios estructurados (por ejemplo, SCID-5-PD, IPDE) y, si es posible, información de allegados.
+- Diferenciar de cambios de personalidad por enfermedad médica (por ejemplo, lesión cerebral o demencia frontal), consumo de sustancias, autismo, TEPT complejo y trastornos del ánimo o psicóticos.
+P: Pruebas: cuándo y para qué
+- No hay pruebas diagnósticas.
+- Estudio neurológico si el cambio de personalidad aparece en la edad adulta de forma nueva.
+T: Tratamiento psicológico y social
+- La psicoterapia es el tratamiento principal: terapia de esquemas, terapia cognitivo-conductual, terapias basadas en la mentalización o psicodinámicas, adaptadas a cada caso.
+- Trabajar objetivos concretos que la persona valore (relaciones, trabajo, regulación emocional).
+- Trastorno de la personalidad antisocial: programas grupales cognitivo-conductuales centrados en la conducta delictiva y el consumo; coordinación con servicios de justicia.
+- Relación terapéutica estable, con límites claros y expectativas realistas.
+F: Medicación
+- No hay medicamentos para los trastornos de la personalidad en sí.
+- Se tratan los trastornos asociados (depresión, ansiedad, psicosis, consumo de sustancias) según sus guías.
+- Evitar la polifarmacia y revisar periódicamente la medicación.
+V: Seguridad y seguimiento
+- Valorar riesgo de suicidio, autolesiones, violencia y consumo de sustancias.
+- Seguimiento a largo plazo: los rasgos tienden a suavizarse con la edad.
+E: Situaciones especiales
+- Personas en prisión: alta prevalencia y necesidad de programas específicos.
+- Rasgos esquizotípicos: vigilar la aparición de psicosis.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio o riesgo de violencia inminente: 024 o 112.
+G: Guías de referencia
+- NICE CG77: Trastorno de la personalidad antisocial (2009).
+- Clasificación de los trastornos de la personalidad en la CIE-11 (OMS, 2022).
+- Modelo alternativo de los trastornos de la personalidad del DSM-5-TR (APA, 2022).
+[en]
+R: Personality disorders are long-standing patterns of thinking, feeling and relating that differ from what is expected, are rigid and cause distress or problems in relationships and work. ICD-11 classifies them by severity (mild, moderate, severe) and by prominent traits: negative affectivity, detachment, dissociality, disinhibition and anankastia. DSM-5-TR keeps ten types in three clusters.
+S: Symptoms and diagnosis
+- Cluster A (odd or eccentric): paranoid, schizoid and schizotypal; mistrust, emotional coldness or odd ideas and behaviour.
+- Cluster B (dramatic or emotional): antisocial, borderline, histrionic and narcissistic; impulsivity, attention seeking, lack of empathy.
+- Cluster C (anxious or fearful): avoidant, dependent and obsessive-compulsive; fear of rejection, need to be cared for, rigid perfectionism.
+- Traits appear in adolescence or early adulthood and persist across situations.
+D: Assessment and differential diagnosis
+- Longitudinal assessment: do not diagnose only on behaviour during a crisis or during an episode of another disorder.
+- Structured interviews and questionnaires (for example SCID-5-PD, IPDE) and, where possible, information from people close to the person.
+- Distinguish from personality change due to a medical condition (for example brain injury or frontal dementia), substance use, autism, complex PTSD and mood or psychotic disorders.
+P: Tests: when and why
+- There are no diagnostic tests.
+- Neurological investigation if a personality change appears for the first time in adulthood.
+T: Psychological and social treatment
+- Psychotherapy is the main treatment: schema therapy, cognitive behavioural therapy, mentalisation-based or psychodynamic therapies, adapted to each case.
+- Work on concrete goals the person values (relationships, work, emotional regulation).
+- Antisocial personality disorder: group cognitive behavioural programmes focused on offending and substance use; coordination with justice services.
+- A stable therapeutic relationship, with clear boundaries and realistic expectations.
+F: Medication
+- There are no medicines for personality disorders as such.
+- Associated disorders (depression, anxiety, psychosis, substance use) are treated according to their guidelines.
+- Avoid polypharmacy and review medication regularly.
+V: Safety and monitoring
+- Assess risk of suicide, self-harm, violence and substance use.
+- Long-term follow-up: traits tend to soften with age.
+E: Special situations
+- People in prison: high prevalence and need for specific programmes.
+- Schizotypal traits: watch for the onset of psychosis.
+U: When to seek urgent help
+- Suicidal thoughts or risk of imminent violence: 112, or 024 in Spain.
+G: Reference guidelines
+- NICE CG77: Antisocial personality disorder (2009).
+- ICD-11 classification of personality disorders (WHO, 2022).
+- DSM-5-TR Alternative Model for Personality Disorders (APA, 2022).

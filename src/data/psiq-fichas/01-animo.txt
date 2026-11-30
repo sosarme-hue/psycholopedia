@@ -1,0 +1,530 @@
+## 0 | episodio-depresivo | depressive-episode
+fa: sertralina escitalopram fluoxetina venlafaxina duloxetina mirtazapina bupropion vortioxetina agomelatina trazodona
+[es]
+R: Un episodio depresivo es un periodo de al menos dos semanas con ánimo bajo o pérdida de interés casi a diario, acompañado de otros síntomas que afectan al funcionamiento. Es uno de los problemas de salud más frecuentes y tratables: la mayoría de las personas mejora con psicoterapia, medicación o ambas.
+S: Síntomas y diagnóstico
+- Ánimo triste, vacío o irritable, o pérdida de interés y de capacidad de disfrutar (anhedonia), casi todos los días.
+- Cambios de sueño y apetito, cansancio, enlentecimiento o inquietud.
+- Dificultad para concentrarse, sentimientos de culpa o inutilidad y desesperanza.
+- Ideas de muerte o de suicidio, que siempre deben preguntarse.
+- La CIE-11 y el DSM-5-TR gradúan la gravedad (leve, moderada, grave) y si hay síntomas psicóticos.
+D: Evaluación y diagnóstico diferencial
+- Entrevista clínica con examen del estado mental y valoración del riesgo de suicidio.
+- Preguntar por episodios previos de euforia o hipomanía: cambian el diagnóstico a trastorno bipolar y el tratamiento.
+- Descartar duelo normal, trastorno de adaptación, consumo de alcohol u otras sustancias y efectos de medicamentos.
+- Causas médicas: hipotiroidismo, anemia, déficit de vitamina B12, enfermedades neurológicas, apnea del sueño.
+- Escalas como el PHQ-9 ayudan a medir la intensidad y la evolución, pero no diagnostican por sí solas.
+P: Pruebas: cuándo y para qué
+- No hay ninguna prueba que diagnostique la depresión.
+- Analítica dirigida según el caso: hemograma, función tiroidea, glucosa, función renal y hepática, B12 y folato.
+- Neuroimagen solo si hay signos neurológicos, inicio tardío atípico o deterioro cognitivo.
+- Electrocardiograma antes de fármacos que alargan el QT en personas con riesgo cardiaco.
+T: Tratamiento psicológico y social
+- En la depresión leve: autoayuda guiada, activación conductual, ejercicio físico estructurado y TCC.
+- En la moderada y grave: TCC, activación conductual, terapia interpersonal o psicodinámica breve, solas o con medicación.
+- Psicoeducación y plan de seguridad si hay ideas de suicidio.
+- Apoyo para mantener o recuperar la actividad laboral, social y el sueño regular.
+F: Medicación
+- Los antidepresivos son eficaces sobre todo en la depresión moderada y grave; el efecto tarda de dos a cuatro semanas en aparecer.
+- Los ISRS suelen ser la primera opción por su perfil de seguridad; también se usan IRSN, mirtazapina, bupropión, vortioxetina o agomelatina según el perfil de cada persona.
+- Tras la mejoría se mantiene al menos seis meses para evitar recaídas, y la retirada se hace de forma gradual y supervisada.
+- Si no hay respuesta se revisa la dosis, la adherencia y el diagnóstico antes de cambiar o combinar.
+O: Otros tratamientos
+- Terapia electroconvulsiva en la depresión grave, con síntomas psicóticos o riesgo vital, o resistente.
+- Estimulación magnética transcraneal en la depresión resistente.
+- Esketamina intranasal, en centros especializados, para la depresión resistente.
+V: Seguridad y seguimiento
+- Revisión en las primeras semanas, sobre todo en menores de 25 años: puede aumentar la inquietud o las ideas suicidas al inicio.
+- Vigilar hiponatremia en personas mayores con ISRS y el riesgo de sangrado con anticoagulantes o antiinflamatorios.
+- Riesgo de síndrome serotoninérgico al combinar fármacos serotoninérgicos.
+- Síntomas de retirada si se suspende de golpe.
+E: Situaciones especiales
+- Adolescentes: la psicoterapia es la primera opción; si se usa medicación, la fluoxetina es la de más respaldo, con vigilancia estrecha.
+- Embarazo y lactancia: se valoran riesgos y beneficios con el especialista; no suspender bruscamente.
+- Personas mayores: buscar causas médicas y deterioro cognitivo, y ajustar los fármacos por interacciones.
+U: Cuándo pedir ayuda urgente
+- Ideas o planes de suicidio, sensación de no poder seguir o despedidas: llamar al 024 o al 112, o acudir a urgencias.
+- Depresión con delirios, no comer ni beber, o incapacidad grave para cuidarse.
+G: Guías de referencia
+- NICE NG222: Depresión en adultos (2022).
+- Guía de Práctica Clínica del SNS sobre el manejo de la depresión en el adulto (GuíaSalud).
+- CANMAT: guía de la depresión mayor en adultos (2023).
+[en]
+R: A depressive episode is a period of at least two weeks with low mood or loss of interest nearly every day, together with other symptoms that affect functioning. It is one of the most common and treatable health problems: most people improve with psychotherapy, medication or both.
+S: Symptoms and diagnosis
+- Sad, empty or irritable mood, or loss of interest and pleasure (anhedonia), nearly every day.
+- Changes in sleep and appetite, fatigue, slowing or restlessness.
+- Poor concentration, feelings of guilt or worthlessness, and hopelessness.
+- Thoughts of death or suicide, which should always be asked about.
+- ICD-11 and DSM-5-TR grade severity (mild, moderate, severe) and the presence of psychotic symptoms.
+D: Assessment and differential diagnosis
+- Clinical interview with mental state examination and suicide risk assessment.
+- Ask about previous elation or hypomania: it changes the diagnosis to bipolar disorder and the treatment.
+- Rule out normal grief, adjustment disorder, alcohol or other substance use and medication effects.
+- Medical causes: hypothyroidism, anaemia, vitamin B12 deficiency, neurological disease, sleep apnoea.
+- Scales such as the PHQ-9 help measure severity and progress but do not diagnose on their own.
+P: Tests: when and why
+- No test diagnoses depression.
+- Targeted blood tests as needed: blood count, thyroid function, glucose, kidney and liver function, B12 and folate.
+- Neuroimaging only with neurological signs, atypical late onset or cognitive decline.
+- ECG before QT-prolonging drugs in people with cardiac risk.
+T: Psychological and social treatment
+- Mild depression: guided self-help, behavioural activation, structured exercise and CBT.
+- Moderate and severe depression: CBT, behavioural activation, interpersonal or brief psychodynamic therapy, alone or with medication.
+- Psychoeducation and a safety plan if there are suicidal thoughts.
+- Support to keep or regain work, social life and regular sleep.
+F: Medication
+- Antidepressants work best in moderate and severe depression; the effect takes two to four weeks to appear.
+- SSRIs are usually first choice for their safety; SNRIs, mirtazapine, bupropion, vortioxetine or agomelatine are used according to each person's profile.
+- After improvement treatment continues for at least six months to prevent relapse, and stopping is gradual and supervised.
+- If there is no response, dose, adherence and diagnosis are reviewed before switching or combining.
+O: Other treatments
+- Electroconvulsive therapy in severe, psychotic, life-threatening or resistant depression.
+- Transcranial magnetic stimulation in resistant depression.
+- Intranasal esketamine, in specialist centres, for resistant depression.
+V: Safety and monitoring
+- Review in the first weeks, especially under 25: restlessness or suicidal thoughts may increase at the start.
+- Watch for low sodium in older people on SSRIs and bleeding risk with anticoagulants or anti-inflammatories.
+- Risk of serotonin syndrome when combining serotonergic drugs.
+- Discontinuation symptoms if stopped abruptly.
+E: Special situations
+- Adolescents: psychotherapy comes first; if medication is used, fluoxetine has most support, with close monitoring.
+- Pregnancy and breastfeeding: risks and benefits are weighed with the specialist; do not stop abruptly.
+- Older people: look for medical causes and cognitive decline, and adjust drugs for interactions.
+U: When to seek urgent help
+- Thoughts or plans of suicide, feeling unable to go on, or saying goodbye: in Spain call 024 or 112, or go to the emergency department.
+- Depression with delusions, not eating or drinking, or a severe inability to care for oneself.
+G: Reference guidelines
+- NICE NG222: Depression in adults (2022).
+- Spanish National Health System clinical practice guideline on depression in adults (GuíaSalud).
+- CANMAT guideline for major depressive disorder in adults (2023).
+
+## 1 | depresion-recurrente | recurrent-depression
+fa: sertralina escitalopram fluoxetina venlafaxina duloxetina vortioxetina litio
+[es]
+R: La depresión recurrente se diagnostica cuando una persona ha tenido al menos dos episodios depresivos separados por periodos de recuperación. Cada episodio aumenta el riesgo del siguiente, por eso el objetivo no es solo salir del episodio actual, sino prevenir los próximos.
+S: Síntomas y diagnóstico
+- Episodios depresivos completos, con meses o años de buen funcionamiento entre ellos.
+- Tras tres o más episodios, el riesgo de recaída supera ampliamente el 50 %.
+- La CIE-11 la codifica como trastorno depresivo recurrente, indicando la gravedad del episodio actual o si está en remisión.
+- Es frecuente la recuperación incompleta, con síntomas residuales de sueño, energía o concentración.
+D: Evaluación y diagnóstico diferencial
+- Revisar con detalle la historia de episodios, su duración y desencadenantes.
+- Buscar activamente hipomanías previas: una depresión recurrente puede ser en realidad un trastorno bipolar.
+- Valorar consumo de alcohol, enfermedades médicas crónicas y estresores que se repiten.
+- Identificar señales tempranas personales de recaída.
+P: Pruebas: cuándo y para qué
+- Las mismas que en un episodio depresivo, según la sospecha clínica.
+- Si se usa litio para prevenir recaídas: función renal, tiroidea, calcio y litemias periódicas.
+- Escalas repetidas (por ejemplo, PHQ-9) para detectar recaídas precoces.
+T: Tratamiento psicológico y social
+- La TCC y la terapia cognitiva basada en mindfulness reducen las recaídas, sobre todo con tres o más episodios.
+- Plan escrito de prevención de recaídas con señales de alarma y qué hacer.
+- Cuidar el sueño, el ejercicio, el consumo de alcohol y el apoyo social.
+F: Medicación
+- Mantener el antidepresivo que fue eficaz, a la misma dosis, durante al menos dos años si hay riesgo alto de recaída.
+- Tras varios episodios graves puede indicarse un tratamiento de mantenimiento prolongado.
+- El litio se usa como potenciador en casos seleccionados y tiene efecto protector frente al suicidio.
+- La retirada, si se decide, es gradual y con seguimiento.
+O: Otros tratamientos
+- Terapia electroconvulsiva de continuación o mantenimiento en casos graves que respondieron a ella.
+V: Seguridad y seguimiento
+- Revisiones periódicas aunque la persona esté bien.
+- Vigilar efectos adversos a largo plazo (peso, función sexual, sodio en mayores).
+- Con litio, controles analíticos y atención a deshidratación e interacciones con antiinflamatorios y diuréticos.
+E: Situaciones especiales
+- Planificar el embarazo con antelación para decidir si mantener la medicación.
+- En mayores, cada nuevo episodio obliga a descartar causas médicas o deterioro cognitivo.
+U: Cuándo pedir ayuda urgente
+- Reaparición de ideas de suicidio o de desesperanza intensa: 024, 112 o urgencias.
+- Recaída rápida con incapacidad para cuidarse.
+G: Guías de referencia
+- NICE NG222: Depresión en adultos (2022), apartado de prevención de recaídas.
+- CANMAT: guía de la depresión mayor en adultos (2023).
+[en]
+R: Recurrent depression is diagnosed when a person has had at least two depressive episodes separated by periods of recovery. Each episode raises the risk of the next, so the aim is not only to recover from the current episode but to prevent the next ones.
+S: Symptoms and diagnosis
+- Full depressive episodes, with months or years of good functioning between them.
+- After three or more episodes the risk of relapse is well above 50%.
+- ICD-11 codes it as recurrent depressive disorder, specifying the severity of the current episode or whether it is in remission.
+- Incomplete recovery with residual sleep, energy or concentration problems is common.
+D: Assessment and differential diagnosis
+- Review the history of episodes, their length and triggers in detail.
+- Actively look for past hypomania: recurrent depression may actually be bipolar disorder.
+- Consider alcohol use, chronic medical illness and recurring stressors.
+- Identify the person's own early warning signs of relapse.
+P: Tests: when and why
+- The same as for a depressive episode, depending on clinical suspicion.
+- If lithium is used to prevent relapse: regular kidney, thyroid and calcium tests and lithium levels.
+- Repeated scales (for example the PHQ-9) to detect early relapse.
+T: Psychological and social treatment
+- CBT and mindfulness-based cognitive therapy reduce relapse, especially after three or more episodes.
+- A written relapse prevention plan with warning signs and what to do.
+- Attention to sleep, exercise, alcohol use and social support.
+F: Medication
+- Continue the antidepressant that worked, at the same dose, for at least two years if relapse risk is high.
+- After several severe episodes long-term maintenance treatment may be advised.
+- Lithium is used as augmentation in selected cases and protects against suicide.
+- If stopping is decided, it is gradual and monitored.
+O: Other treatments
+- Continuation or maintenance electroconvulsive therapy in severe cases that responded to it.
+V: Safety and monitoring
+- Regular reviews even when the person is well.
+- Watch long-term side effects (weight, sexual function, sodium in older people).
+- With lithium, blood tests and care with dehydration and interactions with anti-inflammatories and diuretics.
+E: Special situations
+- Plan pregnancy in advance to decide whether to continue medication.
+- In older people each new episode calls for ruling out medical causes or cognitive decline.
+U: When to seek urgent help
+- Return of suicidal thoughts or intense hopelessness: in Spain 024, 112 or the emergency department.
+- Rapid relapse with inability to care for oneself.
+G: Reference guidelines
+- NICE NG222: Depression in adults (2022), relapse prevention section.
+- CANMAT guideline for major depressive disorder in adults (2023).
+
+## 2 | distimia | dysthymia
+fa: sertralina escitalopram fluoxetina venlafaxina duloxetina
+[es]
+R: La depresión persistente o distimia es un ánimo deprimido la mayor parte del día, la mayoría de los días, durante al menos dos años (uno en niños y adolescentes). Sus síntomas suelen ser menos intensos que en un episodio depresivo, pero su duración hace que el impacto acumulado sea muy grande.
+S: Síntomas y diagnóstico
+- Ánimo bajo crónico, baja autoestima, desesperanza, cansancio y dificultad para concentrarse.
+- Cambios de apetito o sueño, sin periodos libres de síntomas de más de dos meses.
+- Muchas personas creen que «siempre han sido así» y no consultan.
+- Puede superponerse con episodios depresivos completos (la llamada depresión doble).
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de rasgos de personalidad, de un episodio depresivo crónico y de trastornos de ansiedad.
+- Descartar consumo de alcohol, enfermedades médicas crónicas e hipotiroidismo.
+- Preguntar por hipomanías (ciclotimia o trastorno bipolar).
+P: Pruebas: cuándo y para qué
+- Analítica básica y función tiroidea si no se han hecho; no hay pruebas diagnósticas específicas.
+T: Tratamiento psicológico y social
+- La combinación de psicoterapia y antidepresivo es más eficaz que cada uno por separado.
+- El sistema de análisis cognitivo-conductual de psicoterapia (CBASP), la TCC y la terapia interpersonal tienen respaldo.
+- Objetivos realistas y graduales, trabajando aislamiento y autocrítica.
+F: Medicación
+- ISRS e IRSN son eficaces; la respuesta puede tardar más que en la depresión aguda.
+- Suele requerir tratamientos prolongados, revisando periódicamente su necesidad.
+V: Seguridad y seguimiento
+- Valorar el riesgo de suicidio, que no es bajo por ser una depresión «menor».
+- Seguimiento de efectos adversos a largo plazo.
+E: Situaciones especiales
+- En adolescentes puede manifestarse sobre todo como irritabilidad.
+- En mayores, buscar causas médicas y efectos de fármacos.
+U: Cuándo pedir ayuda urgente
+- Empeoramiento brusco, ideas de suicidio o desesperanza intensa: 024, 112 o urgencias.
+G: Guías de referencia
+- NICE NG222: Depresión en adultos (2022), apartado de depresión crónica.
+- CANMAT: guía de la depresión mayor en adultos (2023).
+[en]
+R: Persistent depressive disorder, or dysthymia, is depressed mood for most of the day, more days than not, for at least two years (one in children and adolescents). Symptoms are usually milder than in a depressive episode, but their duration gives them a large cumulative impact.
+S: Symptoms and diagnosis
+- Chronic low mood, low self-esteem, hopelessness, fatigue and poor concentration.
+- Changes in appetite or sleep, with no symptom-free periods longer than two months.
+- Many people believe they have "always been like this" and do not seek help.
+- It may overlap with full depressive episodes (so-called double depression).
+D: Assessment and differential diagnosis
+- Distinguish from personality traits, a chronic depressive episode and anxiety disorders.
+- Rule out alcohol use, chronic medical illness and hypothyroidism.
+- Ask about hypomania (cyclothymia or bipolar disorder).
+P: Tests: when and why
+- Basic blood tests and thyroid function if not done; there are no specific diagnostic tests.
+T: Psychological and social treatment
+- Psychotherapy plus an antidepressant works better than either alone.
+- The cognitive behavioural analysis system of psychotherapy (CBASP), CBT and interpersonal therapy are supported.
+- Realistic, gradual goals, working on isolation and self-criticism.
+F: Medication
+- SSRIs and SNRIs are effective; response may take longer than in acute depression.
+- Treatment is often long, with its need reviewed regularly.
+V: Safety and monitoring
+- Assess suicide risk, which is not low just because the depression is "milder".
+- Monitor long-term side effects.
+E: Special situations
+- In adolescents it may show mainly as irritability.
+- In older people look for medical causes and drug effects.
+U: When to seek urgent help
+- Sudden worsening, suicidal thoughts or intense hopelessness: in Spain 024, 112 or the emergency department.
+G: Reference guidelines
+- NICE NG222: Depression in adults (2022), chronic depression section.
+- CANMAT guideline for major depressive disorder in adults (2023).
+
+## 3 | trastorno-bipolar-i | bipolar-i-disorder
+fa: litio acido-valproico lamotrigina carbamazepina quetiapina olanzapina aripiprazol risperidona haloperidol
+[es]
+R: El trastorno bipolar I se define por al menos un episodio de manía: una semana o más de euforia o irritabilidad con aumento de energía, o menos si requiere ingreso. La mayoría de las personas tiene también episodios depresivos. Es un trastorno crónico pero tratable, con buena evolución cuando se mantiene el tratamiento.
+S: Síntomas y diagnóstico
+- Manía: ánimo elevado o irritable, menor necesidad de dormir, habla acelerada, fuga de ideas, grandiosidad.
+- Conductas de riesgo: gastos, sexo, conducción imprudente o decisiones impulsivas.
+- Puede haber síntomas psicóticos, como delirios de grandeza.
+- Los episodios depresivos suelen ser más largos y frecuentes que los maníacos.
+- También existen episodios con características mixtas.
+D: Evaluación y diagnóstico diferencial
+- Historia detallada con ayuda de familiares, porque la persona puede no reconocer la manía.
+- Descartar manía inducida por sustancias (cocaína, anfetaminas, corticoides) o por antidepresivos.
+- Diferenciar de esquizofrenia, trastorno esquizoafectivo, TDAH y trastorno límite de la personalidad.
+- Causas médicas: hipertiroidismo, lesiones cerebrales, epilepsia del lóbulo temporal.
+P: Pruebas: cuándo y para qué
+- Analítica basal: hemograma, función renal, hepática y tiroidea, glucosa, lípidos, calcio y test de embarazo si procede.
+- Tóxicos en orina ante un primer episodio.
+- Neuroimagen si el inicio es tardío o hay signos neurológicos.
+- Durante el tratamiento: litemias o niveles de valproato y controles metabólicos.
+T: Tratamiento psicológico y social
+- Psicoeducación individual o en grupo: reduce recaídas y hospitalizaciones.
+- Terapia familiar, TCC y terapia interpersonal y de ritmos sociales.
+- Regularidad del sueño y evitar alcohol y drogas.
+- Plan de crisis acordado con la persona y su familia.
+F: Medicación
+- Manía aguda: antipsicóticos (haloperidol, olanzapina, quetiapina, risperidona, aripiprazol), litio o valproato.
+- Mantenimiento: el litio es el estabilizador de referencia; alternativas son valproato, quetiapina o aripiprazol.
+- La lamotrigina ayuda sobre todo a prevenir la depresión bipolar.
+- Los antidepresivos solos se evitan porque pueden inducir manía; si se usan, con estabilizador.
+O: Otros tratamientos
+- Terapia electroconvulsiva en manía grave o resistente, o en depresión bipolar grave.
+V: Seguridad y seguimiento
+- Litio: margen estrecho, controles de litemia, función renal y tiroidea y calcio; riesgo de intoxicación con deshidratación o ciertos fármacos.
+- Valproato: muy teratógeno; en mujeres en edad fértil solo con programa de prevención de embarazo.
+- Antipsicóticos: vigilar peso, glucosa, lípidos y efectos motores.
+- Valoración periódica del riesgo de suicidio.
+E: Situaciones especiales
+- Embarazo y posparto: alto riesgo de recaída y de psicosis posparto; planificar con el especialista.
+- Adolescentes: inicio con frecuencia depresivo; diagnóstico prudente.
+- Mayores: más sensibilidad al litio y a las interacciones.
+U: Cuándo pedir ayuda urgente
+- Manía con conductas peligrosas, psicosis o incapacidad para cuidarse: 112 o urgencias.
+- Depresión con ideas de suicidio: 024 o 112.
+- Síntomas de intoxicación por litio: vómitos, diarrea, temblor grueso, torpeza o confusión.
+G: Guías de referencia
+- NICE CG185: Trastorno bipolar.
+- CANMAT/ISBD: guía de manejo del trastorno bipolar (2018).
+- BAP: guía de tratamiento farmacológico del trastorno bipolar.
+[en]
+R: Bipolar I disorder is defined by at least one manic episode: a week or more of elation or irritability with increased energy, or less if admission is needed. Most people also have depressive episodes. It is a chronic but treatable disorder, with a good course when treatment is maintained.
+S: Symptoms and diagnosis
+- Mania: elevated or irritable mood, reduced need for sleep, pressured speech, flight of ideas, grandiosity.
+- Risky behaviour: spending, sex, reckless driving or impulsive decisions.
+- Psychotic symptoms such as grandiose delusions may occur.
+- Depressive episodes are usually longer and more frequent than manic ones.
+- Episodes with mixed features also occur.
+D: Assessment and differential diagnosis
+- Detailed history with help from relatives, as the person may not recognise mania.
+- Rule out mania caused by substances (cocaine, amphetamines, corticosteroids) or antidepressants.
+- Distinguish from schizophrenia, schizoaffective disorder, ADHD and borderline personality disorder.
+- Medical causes: hyperthyroidism, brain lesions, temporal lobe epilepsy.
+P: Tests: when and why
+- Baseline bloods: full blood count, kidney, liver and thyroid function, glucose, lipids, calcium and a pregnancy test where relevant.
+- Urine drug screen at a first episode.
+- Neuroimaging if onset is late or there are neurological signs.
+- During treatment: lithium or valproate levels and metabolic checks.
+T: Psychological and social treatment
+- Individual or group psychoeducation: reduces relapse and admissions.
+- Family therapy, CBT and interpersonal and social rhythm therapy.
+- Regular sleep and avoiding alcohol and drugs.
+- A crisis plan agreed with the person and their family.
+F: Medication
+- Acute mania: antipsychotics (haloperidol, olanzapine, quetiapine, risperidone, aripiprazole), lithium or valproate.
+- Maintenance: lithium is the reference mood stabiliser; alternatives are valproate, quetiapine or aripiprazole.
+- Lamotrigine mainly helps prevent bipolar depression.
+- Antidepressants alone are avoided because they can trigger mania; if used, with a stabiliser.
+O: Other treatments
+- Electroconvulsive therapy in severe or resistant mania, or severe bipolar depression.
+V: Safety and monitoring
+- Lithium: narrow margin, checks of levels, kidney and thyroid function and calcium; risk of toxicity with dehydration or certain drugs.
+- Valproate: highly teratogenic; in women who could become pregnant only within a pregnancy prevention programme.
+- Antipsychotics: monitor weight, glucose, lipids and motor effects.
+- Regular suicide risk assessment.
+E: Special situations
+- Pregnancy and postpartum: high risk of relapse and postpartum psychosis; plan with the specialist.
+- Adolescents: onset is often depressive; diagnosis should be careful.
+- Older people: more sensitive to lithium and interactions.
+U: When to seek urgent help
+- Mania with dangerous behaviour, psychosis or inability to self-care: in Spain 112 or the emergency department.
+- Depression with suicidal thoughts: 024 or 112.
+- Signs of lithium toxicity: vomiting, diarrhoea, coarse tremor, unsteadiness or confusion.
+G: Reference guidelines
+- NICE CG185: Bipolar disorder.
+- CANMAT/ISBD guidelines for the management of bipolar disorder (2018).
+- BAP guidelines for treating bipolar disorder.
+
+## 4 | trastorno-bipolar-ii | bipolar-ii-disorder
+fa: lamotrigina quetiapina litio
+[es]
+R: El trastorno bipolar II combina episodios depresivos con al menos una hipomanía, sin haber tenido nunca una manía completa. No es una forma «leve»: la depresión domina la evolución, es frecuente y el riesgo de suicidio es elevado.
+S: Síntomas y diagnóstico
+- Hipomanía: al menos cuatro días de ánimo elevado o irritable y más energía, con cambios observables por otros pero sin ingreso ni psicosis.
+- Episodios depresivos recurrentes, a menudo largos.
+- Muchas personas viven la hipomanía como una época buena y no la mencionan.
+D: Evaluación y diagnóstico diferencial
+- Preguntar activamente por hipomanías, también a familiares; cuestionarios de cribado pueden ayudar.
+- Diferenciar de depresión recurrente, trastorno límite de la personalidad, ciclotimia y TDAH.
+- Descartar sustancias y efectos de antidepresivos.
+P: Pruebas: cuándo y para qué
+- Analítica basal como en el trastorno bipolar I, y controles según el fármaco elegido.
+T: Tratamiento psicológico y social
+- Psicoeducación, terapia de ritmos sociales y TCC.
+- Registro del ánimo y del sueño para detectar cambios precoces.
+F: Medicación
+- Quetiapina y lamotrigina tienen respaldo en la depresión bipolar; el litio también es una opción.
+- Antidepresivos solo con estabilizador y vigilando viraje o ciclación rápida.
+V: Seguridad y seguimiento
+- Lamotrigina: escalada lenta por el riesgo de exantema grave; consultar ante cualquier erupción.
+- Vigilancia metabólica con quetiapina.
+- Valoración del riesgo de suicidio.
+E: Situaciones especiales
+- Embarazo y posparto: alto riesgo de recaída; planificación previa.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio: 024, 112 o urgencias.
+- Exantema extenso o con fiebre al tomar lamotrigina.
+G: Guías de referencia
+- NICE CG185: Trastorno bipolar.
+- CANMAT/ISBD: guía de manejo del trastorno bipolar (2018).
+[en]
+R: Bipolar II disorder combines depressive episodes with at least one hypomania, without ever having had full mania. It is not a "mild" form: depression dominates the course, is frequent and suicide risk is high.
+S: Symptoms and diagnosis
+- Hypomania: at least four days of elevated or irritable mood and more energy, with changes noticeable to others but no admission or psychosis.
+- Recurrent, often long depressive episodes.
+- Many people experience hypomania as a good time and do not mention it.
+D: Assessment and differential diagnosis
+- Actively ask about hypomania, including relatives; screening questionnaires may help.
+- Distinguish from recurrent depression, borderline personality disorder, cyclothymia and ADHD.
+- Rule out substances and antidepressant effects.
+P: Tests: when and why
+- Baseline bloods as in bipolar I disorder, and monitoring according to the drug chosen.
+T: Psychological and social treatment
+- Psychoeducation, social rhythm therapy and CBT.
+- Mood and sleep charting to detect early changes.
+F: Medication
+- Quetiapine and lamotrigine are supported in bipolar depression; lithium is also an option.
+- Antidepressants only with a stabiliser, watching for switching or rapid cycling.
+V: Safety and monitoring
+- Lamotrigine: slow titration because of the risk of serious rash; seek advice for any rash.
+- Metabolic monitoring with quetiapine.
+- Suicide risk assessment.
+E: Special situations
+- Pregnancy and postpartum: high relapse risk; plan ahead.
+U: When to seek urgent help
+- Suicidal thoughts: in Spain 024, 112 or the emergency department.
+- Widespread rash or rash with fever on lamotrigine.
+G: Reference guidelines
+- NICE CG185: Bipolar disorder.
+- CANMAT/ISBD guidelines for the management of bipolar disorder (2018).
+
+## 5 | ciclotimia | cyclothymia
+fa: lamotrigina litio
+[es]
+R: La ciclotimia es una inestabilidad del ánimo que dura al menos dos años, con muchos periodos de síntomas hipomaníacos y depresivos que no llegan a cumplir criterios de episodio. Afecta a las relaciones y al trabajo, y una parte de las personas desarrolla después un trastorno bipolar.
+S: Síntomas y diagnóstico
+- Oscilaciones frecuentes entre euforia leve, irritabilidad y desánimo.
+- Sin periodos estables de más de dos meses.
+- Suele empezar en la adolescencia o el inicio de la edad adulta.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de trastorno límite de la personalidad, trastorno bipolar II y consumo de sustancias.
+- Valorar TDAH y ansiedad, que son frecuentes a la vez.
+P: Pruebas: cuándo y para qué
+- Función tiroidea y analítica básica según la clínica.
+T: Tratamiento psicológico y social
+- Psicoeducación sobre el ánimo, regularidad del sueño y de las rutinas.
+- TCC centrada en la regulación emocional.
+F: Medicación
+- No siempre necesaria; en casos que afectan mucho se valoran estabilizadores como el litio o la lamotrigina.
+- Precaución con los antidepresivos, que pueden aumentar la inestabilidad.
+V: Seguridad y seguimiento
+- Seguimiento para detectar la aparición de episodios completos.
+- Atención al consumo de alcohol y drogas.
+E: Situaciones especiales
+- En adolescentes, cuidado con el diagnóstico precoz y con el uso de antidepresivos.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio o conductas de riesgo graves: 024, 112 o urgencias.
+G: Guías de referencia
+- CIE-11 y DSM-5-TR: criterios de ciclotimia.
+- NICE CG185: Trastorno bipolar (principios aplicables).
+[en]
+R: Cyclothymia is mood instability lasting at least two years, with many periods of hypomanic and depressive symptoms that do not meet criteria for an episode. It affects relationships and work, and some people later develop bipolar disorder.
+S: Symptoms and diagnosis
+- Frequent swings between mild elation, irritability and low mood.
+- No stable periods longer than two months.
+- It usually starts in adolescence or early adulthood.
+D: Assessment and differential diagnosis
+- Distinguish from borderline personality disorder, bipolar II disorder and substance use.
+- Assess ADHD and anxiety, which often co-occur.
+P: Tests: when and why
+- Thyroid function and basic bloods as clinically indicated.
+T: Psychological and social treatment
+- Psychoeducation about mood, regular sleep and routines.
+- CBT focused on emotion regulation.
+F: Medication
+- Not always needed; when it causes major problems, stabilisers such as lithium or lamotrigine are considered.
+- Caution with antidepressants, which may increase instability.
+V: Safety and monitoring
+- Follow-up to detect full episodes.
+- Attention to alcohol and drug use.
+E: Special situations
+- In adolescents, caution with early diagnosis and with antidepressants.
+U: When to seek urgent help
+- Suicidal thoughts or seriously risky behaviour: in Spain 024, 112 or the emergency department.
+G: Reference guidelines
+- ICD-11 and DSM-5-TR criteria for cyclothymia.
+- NICE CG185: Bipolar disorder (applicable principles).
+
+## 54 | trastorno-disforico-premenstrual | premenstrual-dysphoric-disorder
+fa: sertralina fluoxetina escitalopram
+[es]
+R: El trastorno disfórico premenstrual es una forma intensa de síntomas emocionales que aparecen en la semana anterior a la menstruación y desaparecen pocos días después de que empiece. Afecta a una minoría de mujeres, pero puede alterar mucho su vida y responde bien al tratamiento.
+S: Síntomas y diagnóstico
+- Irritabilidad, cambios bruscos de humor, tristeza, ansiedad o tensión marcadas.
+- Cansancio, dificultad para concentrarse, cambios de apetito y sueño, hinchazón o dolor mamario.
+- Los síntomas siguen el ciclo y desaparecen tras la menstruación.
+- El diagnóstico se confirma con un registro diario de síntomas durante al menos dos ciclos.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar del empeoramiento premenstrual de una depresión o un trastorno de ansiedad ya existentes.
+- Descartar problemas tiroideos y efectos de anticonceptivos u otros fármacos.
+- En la perimenopausia los ciclos irregulares dificultan el diagnóstico.
+P: Pruebas: cuándo y para qué
+- No hay análisis hormonales que lo diagnostiquen; el registro diario es la herramienta clave.
+- Función tiroidea si hay sospecha clínica.
+T: Tratamiento psicológico y social
+- TCC, ejercicio regular y técnicas de manejo del estrés.
+- Información a la pareja o la familia para entender el patrón.
+F: Medicación
+- Los ISRS son el tratamiento farmacológico de primera línea; pueden tomarse de forma continua o solo en la fase premenstrual.
+- Algunos anticonceptivos hormonales combinados son otra opción, valorados con ginecología.
+V: Seguridad y seguimiento
+- Revisión del registro de síntomas para comprobar la respuesta.
+- Atención a interacciones y a la contracepción en tratamientos hormonales.
+E: Situaciones especiales
+- Si se busca embarazo, revisar el tratamiento con el médico.
+- Adolescentes: confirmar el patrón cíclico antes de etiquetar.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio en los días premenstruales: 024, 112 o urgencias.
+G: Guías de referencia
+- RCOG Green-top Guideline 48: Manejo del síndrome premenstrual.
+- DSM-5-TR: criterios del trastorno disfórico premenstrual.
+[en]
+R: Premenstrual dysphoric disorder is a severe form of emotional symptoms that appear in the week before menstruation and resolve within a few days of its onset. It affects a minority of women but can greatly disrupt their lives, and it responds well to treatment.
+S: Symptoms and diagnosis
+- Marked irritability, mood swings, sadness, anxiety or tension.
+- Fatigue, poor concentration, changes in appetite and sleep, bloating or breast tenderness.
+- Symptoms follow the cycle and disappear after menstruation.
+- Diagnosis is confirmed with daily symptom ratings over at least two cycles.
+D: Assessment and differential diagnosis
+- Distinguish from premenstrual worsening of an existing depression or anxiety disorder.
+- Rule out thyroid problems and effects of contraceptives or other drugs.
+- In perimenopause, irregular cycles make diagnosis harder.
+P: Tests: when and why
+- No hormone test diagnoses it; daily ratings are the key tool.
+- Thyroid function if clinically suspected.
+T: Psychological and social treatment
+- CBT, regular exercise and stress management.
+- Information for the partner or family to understand the pattern.
+F: Medication
+- SSRIs are first-line drug treatment; they can be taken continuously or only in the premenstrual phase.
+- Some combined hormonal contraceptives are another option, considered with gynaecology.
+V: Safety and monitoring
+- Review symptom ratings to check response.
+- Attention to interactions and contraception with hormonal treatments.
+E: Special situations
+- If planning pregnancy, review treatment with the doctor.
+- Adolescents: confirm the cyclical pattern before labelling.
+U: When to seek urgent help
+- Suicidal thoughts in the premenstrual days: in Spain 024, 112 or the emergency department.
+G: Reference guidelines
+- RCOG Green-top Guideline 48: Management of premenstrual syndrome.
+- DSM-5-TR criteria for premenstrual dysphoric disorder.

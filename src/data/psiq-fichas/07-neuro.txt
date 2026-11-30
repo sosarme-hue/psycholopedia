@@ -1,0 +1,414 @@
+## 30 | tdah | adhd
+fa: metilfenidato lisdexanfetamina atomoxetina guanfacina
+[es]
+R: El trastorno por déficit de atención e hiperactividad (TDAH) es un trastorno del neurodesarrollo con un patrón persistente de inatención, hiperactividad o impulsividad que empieza en la infancia y causa problemas en casa, en la escuela o en el trabajo. Afecta a alrededor del 5 % de los niños y persiste en muchos adultos. Con un buen diagnóstico y tratamiento combinado, la mayoría mejora claramente.
+S: Síntomas y diagnóstico
+- Inatención: despistes, dificultad para mantener la atención, olvidos, pérdida de objetos, desorganización.
+- Hiperactividad: inquietud, dificultad para estar sentado, hablar en exceso; en adultos suele ser una inquietud interna.
+- Impulsividad: interrumpir, no esperar turno, decisiones precipitadas.
+- Los síntomas deben aparecer antes de los 12 años, estar presentes en más de un ámbito y causar deterioro.
+- Presentaciones: predominio inatento, hiperactivo-impulsivo o combinada. En niñas y adultos predomina a menudo la inatención y se diagnostica más tarde.
+D: Evaluación y diagnóstico diferencial
+- Diagnóstico clínico por un especialista, con información de la familia, la escuela o la pareja, y escalas (por ejemplo, SNAP-IV, Conners o ASRS en adultos).
+- Descartar problemas de visión, audición o sueño, dificultades de aprendizaje, ansiedad, depresión, trauma o situaciones familiares adversas.
+- Valorar trastornos asociados frecuentes: dislexia, autismo, tics, trastorno negativista y consumo de sustancias.
+- En adultos, diferenciar de trastorno bipolar, trastorno límite y consumo de drogas.
+P: Pruebas: cuándo y para qué
+- No hay análisis ni pruebas de imagen que diagnostiquen el TDAH.
+- Antes de la medicación: tensión arterial, frecuencia cardiaca, peso y talla, y preguntar por antecedentes cardiacos; electrocardiograma solo si hay síntomas o antecedentes de riesgo.
+- Evaluación psicopedagógica si se sospechan dificultades de aprendizaje.
+T: Tratamiento psicológico y social
+- Información a la persona y la familia (psicoeducación).
+- Programas de entrenamiento para padres, sobre todo en preescolares, donde son el primer tratamiento.
+- Apoyos en la escuela: adaptaciones, rutinas claras, tiempo extra en exámenes.
+- En adolescentes y adultos, terapia cognitivo-conductual centrada en organización y planificación.
+F: Medicación
+- Los estimulantes (metilfenidato, lisdexanfetamina) son el tratamiento farmacológico más eficaz a partir de los 5-6 años.
+- Alternativas no estimulantes: atomoxetina y guanfacina.
+- Efectos adversos frecuentes: menos apetito, insomnio, dolor de cabeza y aumento leve de pulso y tensión.
+- La dosis se ajusta poco a poco y se revisa al menos una vez al año.
+V: Seguridad y seguimiento
+- Controlar peso, talla, tensión y pulso de forma periódica.
+- Vigilar el uso indebido o la cesión de estimulantes a otras personas.
+- El tratamiento reduce accidentes, lesiones y problemas de conducción.
+E: Situaciones especiales
+- Adultos: el diagnóstico es posible aunque no se hiciera de niño, si los síntomas existían antes de los 12 años.
+- Embarazo: revisar la medicación con el especialista.
+- Epilepsia, tics o problemas cardiacos: ajuste individual del tratamiento.
+U: Cuándo pedir ayuda urgente
+- Dolor torácico, desmayos o palpitaciones intensas con la medicación: 112.
+- Ideas de suicidio o conductas de riesgo graves: 024 o 112.
+G: Guías de referencia
+- NICE NG87: Trastorno por déficit de atención con hiperactividad (actualizada 2019).
+- Guía de Práctica Clínica sobre el TDAH en niños y adolescentes del Sistema Nacional de Salud (2017).
+- Declaración de consenso internacional de la World Federation of ADHD (2021).
+[en]
+R: Attention deficit hyperactivity disorder (ADHD) is a neurodevelopmental disorder with a persistent pattern of inattention, hyperactivity or impulsivity that starts in childhood and causes problems at home, school or work. It affects around 5% of children and persists in many adults. With good diagnosis and combined treatment, most people improve clearly.
+S: Symptoms and diagnosis
+- Inattention: careless mistakes, difficulty sustaining attention, forgetfulness, losing things, disorganisation.
+- Hyperactivity: fidgeting, difficulty staying seated, talking excessively; in adults it is often inner restlessness.
+- Impulsivity: interrupting, not waiting one's turn, hasty decisions.
+- Symptoms must appear before age 12, be present in more than one setting and cause impairment.
+- Presentations: predominantly inattentive, hyperactive-impulsive or combined. In girls and adults inattention often predominates and diagnosis comes later.
+D: Assessment and differential diagnosis
+- Clinical diagnosis by a specialist, with information from family, school or partner, and rating scales (for example SNAP-IV, Conners or ASRS in adults).
+- Rule out vision, hearing or sleep problems, learning difficulties, anxiety, depression, trauma or adverse family circumstances.
+- Assess common associated conditions: dyslexia, autism, tics, oppositional defiant disorder and substance use.
+- In adults, distinguish from bipolar disorder, borderline personality disorder and drug use.
+P: Tests: when and why
+- No blood tests or imaging diagnose ADHD.
+- Before medication: blood pressure, heart rate, weight and height, and ask about cardiac history; ECG only if there are symptoms or risk factors.
+- Educational assessment if learning difficulties are suspected.
+T: Psychological and social treatment
+- Information for the person and family (psychoeducation).
+- Parent training programmes, especially in preschool children, where they are first-line.
+- School support: adjustments, clear routines, extra time in exams.
+- In adolescents and adults, cognitive behavioural therapy focused on organisation and planning.
+F: Medication
+- Stimulants (methylphenidate, lisdexamfetamine) are the most effective drug treatment from age 5-6.
+- Non-stimulant alternatives: atomoxetine and guanfacine.
+- Common side effects: reduced appetite, insomnia, headache and small rises in pulse and blood pressure.
+- The dose is adjusted gradually and reviewed at least once a year.
+V: Safety and monitoring
+- Check weight, height, blood pressure and pulse regularly.
+- Watch for misuse or diversion of stimulants to other people.
+- Treatment reduces accidents, injuries and driving problems.
+E: Special situations
+- Adults: diagnosis is possible even if not made in childhood, provided symptoms were present before age 12.
+- Pregnancy: review medication with the specialist.
+- Epilepsy, tics or heart problems: individual adjustment of treatment.
+U: When to seek urgent help
+- Chest pain, fainting or severe palpitations on medication: emergency services (112 in Europe).
+- Suicidal thoughts or serious risk behaviour: in Spain 024 or 112.
+G: Reference guidelines
+- NICE NG87: Attention deficit hyperactivity disorder (updated 2019).
+- Spanish National Health System clinical practice guideline on ADHD in children and adolescents (2017).
+- World Federation of ADHD International Consensus Statement (2021).
+
+## 31 | autismo | autism
+fa: risperidona aripiprazol melatonina
+[es]
+R: El trastorno del espectro autista (TEA) es una forma diferente de desarrollo del cerebro que afecta a la comunicación y la interacción social y se acompaña de intereses restringidos, conductas repetitivas y diferencias sensoriales. Es para toda la vida y muy variable: desde personas que necesitan mucho apoyo hasta personas plenamente autónomas. No es una enfermedad que se cure; el objetivo es el apoyo, la adaptación del entorno y tratar los problemas asociados.
+S: Síntomas y diagnóstico
+- Dificultades en la comunicación social: contacto visual, gestos, conversación recíproca, comprender normas sociales implícitas.
+- Intereses intensos y restringidos, rutinas rígidas y malestar ante los cambios.
+- Movimientos o lenguaje repetitivos (estereotipias, ecolalia).
+- Hipersensibilidad o hiposensibilidad a sonidos, luces, texturas o dolor.
+- Los signos suelen verse antes de los 3 años; en niñas y en personas con buen lenguaje el diagnóstico puede llegar en la adolescencia o la edad adulta.
+D: Evaluación y diagnóstico diferencial
+- Evaluación por un equipo especializado con historia del desarrollo y observación estructurada (ADOS-2, ADI-R); cribado en atención primaria con M-CHAT a los 18-24 meses.
+- Valorar el nivel de lenguaje y la capacidad intelectual.
+- Diferenciar de trastornos del lenguaje, discapacidad intelectual, sordera, ansiedad social, TDAH y apego alterado por privación.
+- Buscar problemas asociados: epilepsia, trastornos del sueño, problemas digestivos, ansiedad, depresión y TDAH.
+P: Pruebas: cuándo y para qué
+- Audiometría en todos los niños con sospecha.
+- Estudio genético (microarray y X frágil) si hay discapacidad intelectual, rasgos dismórficos o antecedentes familiares.
+- Electroencefalograma solo si hay sospecha de crisis epilépticas o regresión; resonancia solo con signos neurológicos.
+T: Tratamiento psicológico y social
+- Atención temprana e intervenciones basadas en el desarrollo y en la comunicación social con participación de la familia.
+- Apoyos educativos, logopedia, terapia ocupacional y adaptaciones sensoriales.
+- Análisis funcional y apoyo conductual positivo ante conductas que suponen un reto.
+- En adolescentes y adultos: TCC adaptada para ansiedad, apoyo para empleo, vivienda y vida independiente.
+- Desaconsejadas por falta de eficacia o riesgo: dietas sin gluten y caseína, quelación, oxígeno hiperbárico y otras terapias no probadas.
+F: Medicación
+- No hay medicamentos para los rasgos centrales del autismo.
+- Risperidona o aripiprazol pueden usarse en irritabilidad o agresividad graves cuando fallan las medidas conductuales, con control de peso y metabólico.
+- Melatonina para el insomnio que no responde a medidas de higiene del sueño.
+- La ansiedad, la depresión o el TDAH asociados se tratan como en otras personas, con dosis iniciales bajas.
+V: Seguridad y seguimiento
+- Vigilar riesgo de deambulación o fuga, accidentes y abuso.
+- Más riesgo de ansiedad, depresión y suicidio, sobre todo en adultos sin apoyo: preguntar activamente.
+- Revisar periódicamente cualquier medicación y sus efectos.
+E: Situaciones especiales
+- Una conducta nueva o un empeoramiento brusco puede deberse a dolor o enfermedad física que la persona no sabe expresar.
+- Mujeres y niñas: presentación más sutil y camuflaje social.
+- Visitas médicas y hospitalarias: anticipar, reducir esperas y estímulos.
+U: Cuándo pedir ayuda urgente
+- Autolesiones graves, agresividad con riesgo o ideas de suicidio: 112 o 024.
+- Crisis epiléptica prolongada (más de 5 minutos): 112.
+G: Guías de referencia
+- NICE CG128 (diagnóstico en menores de 19 años), CG142 (adultos) y CG170 (tratamiento en menores de 19 años).
+- Guía de Práctica Clínica para el manejo de pacientes con TEA en atención primaria del Sistema Nacional de Salud.
+- Comisión Lancet sobre el futuro de la atención y la investigación clínica en autismo (2021).
+[en]
+R: Autism spectrum disorder (ASD) is a different way of brain development that affects communication and social interaction and comes with restricted interests, repetitive behaviours and sensory differences. It is lifelong and very variable: from people who need a lot of support to fully independent people. It is not an illness to be cured; the aim is support, adapting the environment and treating associated problems.
+S: Symptoms and diagnosis
+- Difficulties in social communication: eye contact, gestures, two-way conversation, understanding unwritten social rules.
+- Intense, restricted interests, rigid routines and distress with change.
+- Repetitive movements or speech (stereotypies, echolalia).
+- Over- or under-sensitivity to sounds, lights, textures or pain.
+- Signs are usually seen before age 3; in girls and in people with good language the diagnosis may come in adolescence or adulthood.
+D: Assessment and differential diagnosis
+- Assessment by a specialist team with developmental history and structured observation (ADOS-2, ADI-R); primary care screening with M-CHAT at 18-24 months.
+- Assess language level and intellectual ability.
+- Distinguish from language disorders, intellectual disability, deafness, social anxiety, ADHD and attachment problems after deprivation.
+- Look for associated problems: epilepsy, sleep disorders, gut problems, anxiety, depression and ADHD.
+P: Tests: when and why
+- Hearing test in every child with suspected autism.
+- Genetic testing (microarray and fragile X) if there is intellectual disability, dysmorphic features or a family history.
+- EEG only if seizures or regression are suspected; MRI only with neurological signs.
+T: Psychological and social treatment
+- Early intervention and developmental, social-communication approaches involving the family.
+- Educational support, speech and language therapy, occupational therapy and sensory adjustments.
+- Functional assessment and positive behaviour support for behaviour that challenges.
+- In adolescents and adults: adapted CBT for anxiety, support with employment, housing and independent living.
+- Not recommended for lack of efficacy or risk: gluten- and casein-free diets, chelation, hyperbaric oxygen and other unproven therapies.
+F: Medication
+- There are no medicines for the core features of autism.
+- Risperidone or aripiprazole may be used for severe irritability or aggression when behavioural measures fail, with weight and metabolic monitoring.
+- Melatonin for insomnia that does not respond to sleep hygiene.
+- Associated anxiety, depression or ADHD are treated as in other people, starting with low doses.
+V: Safety and monitoring
+- Watch for wandering or absconding, accidents and abuse.
+- Higher risk of anxiety, depression and suicide, especially in unsupported adults: ask actively.
+- Review any medication and its effects regularly.
+E: Special situations
+- A new behaviour or sudden worsening may be due to pain or physical illness the person cannot express.
+- Women and girls: subtler presentation and social camouflaging.
+- Medical and hospital visits: prepare in advance, reduce waiting and stimulation.
+U: When to seek urgent help
+- Serious self-harm, dangerous aggression or suicidal thoughts: 112, or 024 in Spain.
+- Prolonged seizure (over 5 minutes): emergency services (112 in Europe).
+G: Reference guidelines
+- NICE CG128 (diagnosis under 19), CG142 (adults) and CG170 (management under 19).
+- Spanish National Health System clinical practice guideline on ASD in primary care.
+- Lancet Commission on the future of care and clinical research in autism (2021).
+
+## 51 | discapacidad-intelectual | intellectual-disability
+fa: risperidona
+[es]
+R: La discapacidad intelectual (trastorno del desarrollo intelectual) consiste en limitaciones importantes en el funcionamiento intelectual y en las habilidades adaptativas de la vida diaria que comienzan durante el desarrollo. Afecta a alrededor del 1 % de la población. Las personas con discapacidad intelectual tienen más problemas de salud mental y física, que a menudo pasan desapercibidos.
+S: Síntomas y diagnóstico
+- Dificultades para razonar, resolver problemas, planificar, aprender de la experiencia y aprender en la escuela.
+- Limitaciones en habilidades conceptuales, sociales y prácticas (autocuidado, dinero, transporte, trabajo).
+- Comienza en la infancia o la adolescencia.
+- Gravedad leve, moderada, grave o profunda según las necesidades de apoyo, no solo según el cociente intelectual.
+D: Evaluación y diagnóstico diferencial
+- Evaluación psicológica con pruebas de inteligencia y de conducta adaptativa, junto con la historia del desarrollo.
+- Diferenciar de trastornos específicos del aprendizaje y del lenguaje, autismo, sordera, privación social y demencia de inicio precoz.
+- Ante un cambio de conducta, buscar primero causas físicas (dolor, estreñimiento, infecciones, problemas dentales, efectos de fármacos) y sociales.
+- Los problemas psiquiátricos pueden presentarse de forma atípica: diagnóstico adaptado (DM-ID-2).
+P: Pruebas: cuándo y para qué
+- Estudio de la causa en niños: microarray genético, X frágil y, según el caso, pruebas metabólicas o de imagen.
+- Revisiones anuales de salud con vista, oído, tiroides y otras según el síndrome (por ejemplo, síndrome de Down).
+T: Tratamiento psicológico y social
+- Atención temprana, apoyos educativos y planes centrados en la persona.
+- Apoyo conductual positivo para conductas que suponen un reto, adaptando el entorno.
+- Terapias psicológicas adaptadas (por ejemplo, TCC simplificada) para ansiedad y depresión.
+- Información accesible (lectura fácil) y apoyo a las familias y cuidadores.
+F: Medicación
+- Ningún fármaco mejora la discapacidad intelectual en sí.
+- Los antipsicóticos como la risperidona solo deben usarse en agresividad grave cuando fallan otras medidas, a la dosis mínima y revisando su retirada; se ha documentado un exceso de prescripción.
+- Los trastornos psiquiátricos asociados se tratan con los fármacos habituales, empezando con dosis bajas y vigilando efectos adversos.
+V: Seguridad y seguimiento
+- Revisar al menos una vez al año la medicación psicotrópica y su indicación.
+- Vigilar riesgo de abuso, explotación y negligencia.
+- Mayor riesgo de epilepsia, problemas de deglución y estreñimiento.
+E: Situaciones especiales
+- Síndrome de Down: riesgo elevado y temprano de enfermedad de Alzheimer.
+- Hospitalización: ajustes razonables, acompañamiento y comunicación clara.
+- Capacidad para decidir: valorarla en cada decisión y dar apoyos.
+U: Cuándo pedir ayuda urgente
+- Cambio brusco de conducta, confusión, fiebre o dolor intenso: atención médica urgente o 112.
+- Autolesiones o agresividad con riesgo: 112.
+G: Guías de referencia
+- NICE NG11: Conductas que suponen un reto en la discapacidad intelectual (2015).
+- NICE NG54: Problemas de salud mental en personas con discapacidad intelectual (2016).
+- Programa STOMP del NHS England sobre sobremedicación (2016).
+[en]
+R: Intellectual disability (disorder of intellectual development) means significant limitations in intellectual functioning and in everyday adaptive skills that start during development. It affects around 1% of people. People with intellectual disability have more mental and physical health problems, which are often missed.
+S: Symptoms and diagnosis
+- Difficulties with reasoning, problem solving, planning, learning from experience and learning at school.
+- Limitations in conceptual, social and practical skills (self-care, money, transport, work).
+- Onset in childhood or adolescence.
+- Severity is mild, moderate, severe or profound according to support needs, not IQ alone.
+D: Assessment and differential diagnosis
+- Psychological assessment with intelligence and adaptive behaviour tests, together with developmental history.
+- Distinguish from specific learning and language disorders, autism, deafness, social deprivation and early-onset dementia.
+- When behaviour changes, look first for physical causes (pain, constipation, infections, dental problems, drug side effects) and social causes.
+- Psychiatric problems may present atypically: use adapted diagnostic criteria (DM-ID-2).
+P: Tests: when and why
+- Investigation of cause in children: genetic microarray, fragile X and, depending on the case, metabolic tests or imaging.
+- Annual health checks including vision, hearing, thyroid and others depending on the syndrome (for example Down syndrome).
+T: Psychological and social treatment
+- Early intervention, educational support and person-centred plans.
+- Positive behaviour support for behaviour that challenges, adapting the environment.
+- Adapted psychological therapies (for example simplified CBT) for anxiety and depression.
+- Accessible information (easy read) and support for families and carers.
+F: Medication
+- No drug improves intellectual disability itself.
+- Antipsychotics such as risperidone should only be used for severe aggression when other measures fail, at the lowest dose and with regular review of withdrawal; overprescribing is well documented.
+- Associated psychiatric disorders are treated with the usual drugs, starting low and watching for side effects.
+V: Safety and monitoring
+- Review psychotropic medication and its indication at least once a year.
+- Watch for abuse, exploitation and neglect.
+- Higher risk of epilepsy, swallowing problems and constipation.
+E: Special situations
+- Down syndrome: high and early risk of Alzheimer's disease.
+- Hospital admission: reasonable adjustments, a companion and clear communication.
+- Decision-making capacity: assess it for each decision and provide support.
+U: When to seek urgent help
+- Sudden change in behaviour, confusion, fever or severe pain: urgent medical care or 112.
+- Self-harm or dangerous aggression: emergency services (112 in Europe).
+G: Reference guidelines
+- NICE NG11: Challenging behaviour and learning disabilities (2015).
+- NICE NG54: Mental health problems in people with learning disabilities (2016).
+- NHS England STOMP programme on overmedication (2016).
+
+## 52 | tics-y-sindrome-de-tourette | tics-and-tourette-syndrome
+fa: aripiprazol guanfacina risperidona
+[es]
+R: Los tics son movimientos o sonidos repentinos, rápidos y repetitivos que la persona siente difíciles de controlar. Son muy frecuentes en la infancia y casi siempre leves y pasajeros. El síndrome de Tourette es la forma crónica con tics motores múltiples y al menos un tic vocal durante más de un año. Suele mejorar en la adolescencia tardía.
+S: Síntomas y diagnóstico
+- Tics motores simples (parpadeo, muecas, encogerse de hombros) o complejos (tocar, saltar, gestos).
+- Tics vocales simples (carraspeo, olfateo) o complejos (palabras, repetir lo que dicen otros). Decir palabras malsonantes (coprolalia) es poco frecuente.
+- Suelen ir precedidos de una sensación incómoda que se alivia al hacer el tic; pueden suprimirse un rato.
+- Empeoran con el estrés, el cansancio o la emoción y fluctúan con el tiempo.
+- Tourette: inicio antes de los 18 años y duración de más de un año.
+D: Evaluación y diagnóstico diferencial
+- Diagnóstico clínico; puede ayudar un vídeo de los tics grabado en casa. Escala YGTSS para medir la gravedad.
+- Diferenciar de estereotipias, mioclonías, crisis epilépticas, tics funcionales (aparición brusca, a menudo en adolescentes y tras exposición a redes sociales) y efectos de fármacos.
+- Buscar trastornos asociados, que con frecuencia causan más problemas que los tics: TDAH, TOC, ansiedad y dificultades de aprendizaje.
+P: Pruebas: cuándo y para qué
+- No suelen ser necesarias.
+- EEG o neuroimagen solo si hay dudas con crisis epilépticas u otros signos neurológicos.
+T: Tratamiento psicológico y social
+- Explicación a la persona, la familia y la escuela: en los casos leves es lo único necesario.
+- Terapias conductuales de primera línea: entrenamiento en inversión del hábito / intervención conductual integral para los tics (CBIT) y exposición con prevención de respuesta.
+- Evitar regañar o llamar la atención sobre los tics.
+F: Medicación
+- Solo si los tics causan dolor, lesiones, aislamiento o problemas escolares importantes y la terapia conductual no basta o no está disponible.
+- Opciones: aripiprazol (o risperidona) y agonistas alfa-2 como la guanfacina, útil si hay TDAH asociado.
+- El TDAH y el TOC asociados se tratan con sus fármacos habituales; los estimulantes no suelen empeorar los tics.
+O: Otros tratamientos
+- Toxina botulínica para tics focales concretos.
+- Estimulación cerebral profunda en adultos con Tourette grave y resistente, en centros especializados.
+V: Seguridad y seguimiento
+- Revisar la gravedad periódicamente: tienden a mejorar después de la pubertad.
+- Vigilar el acoso escolar, la autoestima y el estado de ánimo.
+- Controlar peso y efectos metabólicos con antipsicóticos.
+E: Situaciones especiales
+- Tics de aparición brusca en adolescentes: valorar trastorno funcional de tics, que tiene otro tratamiento.
+- Tics graves que causan lesiones (por ejemplo, en el cuello o los ojos): atención especializada preferente.
+U: Cuándo pedir ayuda urgente
+- Tics violentos que provocan lesiones, dificultad para respirar o tragar: 112.
+- Ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- Guías europeas de la ESSTS para el síndrome de Tourette y otros trastornos de tics (actualización 2021-2022).
+- Guía práctica de la American Academy of Neurology sobre tratamiento de los tics (2019).
+[en]
+R: Tics are sudden, rapid, repetitive movements or sounds that feel hard to control. They are very common in childhood and almost always mild and transient. Tourette syndrome is the chronic form with multiple motor tics and at least one vocal tic for more than a year. It usually improves in late adolescence.
+S: Symptoms and diagnosis
+- Simple motor tics (blinking, grimacing, shoulder shrugging) or complex ones (touching, jumping, gestures).
+- Simple vocal tics (throat clearing, sniffing) or complex ones (words, repeating what others say). Swearing tics (coprolalia) are uncommon.
+- Usually preceded by an uncomfortable urge relieved by the tic; they can be suppressed for a while.
+- Worse with stress, tiredness or excitement, and they fluctuate over time.
+- Tourette: onset before age 18 and duration of more than a year.
+D: Assessment and differential diagnosis
+- Clinical diagnosis; a home video of the tics can help. The YGTSS scale measures severity.
+- Distinguish from stereotypies, myoclonus, seizures, functional tics (sudden onset, often in adolescents and after social media exposure) and drug effects.
+- Look for associated conditions, which often cause more problems than the tics: ADHD, OCD, anxiety and learning difficulties.
+P: Tests: when and why
+- Usually not needed.
+- EEG or imaging only if seizures or other neurological signs are a concern.
+T: Psychological and social treatment
+- Explanation for the person, family and school: in mild cases this is all that is needed.
+- First-line behavioural therapies: habit reversal training / comprehensive behavioural intervention for tics (CBIT) and exposure with response prevention.
+- Avoid scolding or drawing attention to the tics.
+F: Medication
+- Only if tics cause pain, injury, isolation or major school problems and behavioural therapy is not enough or not available.
+- Options: aripiprazole (or risperidone) and alpha-2 agonists such as guanfacine, useful when ADHD is also present.
+- Associated ADHD and OCD are treated with their usual medicines; stimulants do not usually worsen tics.
+O: Other treatments
+- Botulinum toxin for specific focal tics.
+- Deep brain stimulation for adults with severe, resistant Tourette syndrome, in specialist centres.
+V: Safety and monitoring
+- Review severity regularly: tics tend to improve after puberty.
+- Watch for bullying, self-esteem and mood.
+- Monitor weight and metabolic effects with antipsychotics.
+E: Special situations
+- Sudden-onset tics in adolescents: consider functional tic-like behaviours, which are treated differently.
+- Severe tics causing injury (for example to the neck or eyes): priority specialist care.
+U: When to seek urgent help
+- Violent tics causing injury, difficulty breathing or swallowing: emergency services (112 in Europe).
+- Suicidal thoughts: in Spain 024 or 112.
+G: Reference guidelines
+- ESSTS European clinical guidelines for Tourette syndrome and other tic disorders (2021-2022 update).
+- American Academy of Neurology practice guideline on the treatment of tics (2019).
+
+## 53 | trastorno-negativista-desafiante-y-de-conducta | oppositional-defiant-and-conduct-disorder
+fa: metilfenidato risperidona
+[es]
+R: El trastorno negativista desafiante consiste en un patrón persistente de enfado, irritabilidad, discusiones y desafío a los adultos. El trastorno de conducta (disocial) es más grave: incluye agresiones, crueldad, destrozos, robos o incumplimiento grave de normas. Son de los motivos más frecuentes de consulta en salud mental infantil. La intervención temprana con las familias es la más eficaz.
+S: Síntomas y diagnóstico
+- Negativista desafiante: rabietas frecuentes, susceptibilidad, discutir y desafiar a los adultos, molestar a propósito, culpar a otros, rencor; durante al menos 6 meses.
+- Trastorno de conducta: agresión a personas o animales, destrucción de la propiedad, engaños o robos, fugas o absentismo grave.
+- El especificador «con emociones prosociales limitadas» (falta de culpa o empatía) indica peor pronóstico.
+- Deben causar problemas importantes en casa, la escuela o con los amigos.
+D: Evaluación y diagnóstico diferencial
+- Información de los padres, la escuela y el propio menor; escalas como el SDQ.
+- Valorar TDAH (muy frecuente), dificultades de aprendizaje o de lenguaje, autismo, depresión, trauma y maltrato.
+- Explorar el entorno: estilo de crianza, conflictos familiares, violencia, consumo de sustancias.
+- Distinguir de conductas propias de la edad y del trastorno de desregulación disruptiva del estado de ánimo.
+P: Pruebas: cuándo y para qué
+- No hay pruebas diagnósticas.
+- Evaluación del lenguaje, la audición y del aprendizaje si se sospechan dificultades.
+T: Tratamiento psicológico y social
+- Programas grupales de entrenamiento para padres (por ejemplo, Incredible Years, Triple P) entre los 3 y los 11 años: primer tratamiento.
+- Programas de resolución de problemas y habilidades sociales para el menor.
+- En adolescentes con trastorno de conducta: intervenciones multimodales con familia, escuela y comunidad (terapia multisistémica, terapia familiar funcional).
+- Coordinación con servicios educativos, sociales y, si es necesario, de justicia juvenil.
+F: Medicación
+- No hay medicación específica; no debe usarse de forma rutinaria.
+- Si hay TDAH asociado, tratarlo (por ejemplo, con metilfenidato) mejora también la conducta.
+- La risperidona solo en agresividad grave que no responde a las intervenciones psicosociales, durante poco tiempo y en atención especializada.
+V: Seguridad y seguimiento
+- Valorar riesgo de violencia, maltrato, consumo de drogas y autolesiones.
+- Seguimiento prolongado: riesgo de abandono escolar y de problemas en la vida adulta.
+- Proteger a hermanos y otros menores si hay agresiones.
+E: Situaciones especiales
+- Menores tutelados o con experiencias de maltrato: intervención centrada en el trauma y en el vínculo.
+- Inicio en la infancia frente a inicio en la adolescencia: el primero suele ser más persistente.
+U: Cuándo pedir ayuda urgente
+- Violencia con riesgo para la persona u otros: 112.
+- Ideas de suicidio: 024 o 112. Maltrato infantil: 116 111 (Fundación ANAR) o servicios sociales.
+G: Guías de referencia
+- NICE CG158: Conducta antisocial y trastornos de conducta en niños y jóvenes (actualizada 2017).
+- AACAP: parámetros de práctica para el trastorno negativista desafiante (2007) y el trastorno de conducta.
+[en]
+R: Oppositional defiant disorder is a persistent pattern of anger, irritability, arguing and defiance towards adults. Conduct disorder is more serious: it includes aggression, cruelty, destruction, theft or serious rule-breaking. They are among the most common reasons for child mental health referral. Early intervention with families is the most effective approach.
+S: Symptoms and diagnosis
+- Oppositional defiant: frequent temper outbursts, touchiness, arguing with and defying adults, deliberately annoying others, blaming others, spitefulness; for at least 6 months.
+- Conduct disorder: aggression to people or animals, destruction of property, deceit or theft, running away or serious truancy.
+- The specifier "with limited prosocial emotions" (lack of guilt or empathy) indicates a worse outlook.
+- They must cause significant problems at home, at school or with friends.
+D: Assessment and differential diagnosis
+- Information from parents, school and the child; scales such as the SDQ.
+- Assess ADHD (very common), learning or language difficulties, autism, depression, trauma and maltreatment.
+- Explore the environment: parenting style, family conflict, violence, substance use.
+- Distinguish from age-typical behaviour and from disruptive mood dysregulation disorder.
+P: Tests: when and why
+- There are no diagnostic tests.
+- Language, hearing and learning assessment if difficulties are suspected.
+T: Psychological and social treatment
+- Group parent training programmes (for example Incredible Years, Triple P) for ages 3-11: first-line treatment.
+- Problem-solving and social skills programmes for the child.
+- In adolescents with conduct disorder: multimodal interventions with family, school and community (multisystemic therapy, functional family therapy).
+- Coordination with education, social services and, if necessary, youth justice.
+F: Medication
+- There is no specific medication; it should not be used routinely.
+- If ADHD is present, treating it (for example with methylphenidate) also improves behaviour.
+- Risperidone only for severe aggression not responding to psychosocial interventions, short-term and in specialist care.
+V: Safety and monitoring
+- Assess risk of violence, maltreatment, drug use and self-harm.
+- Long-term follow-up: risk of school drop-out and problems in adult life.
+- Protect siblings and other children if there is aggression.
+E: Special situations
+- Children in care or with experience of maltreatment: trauma- and attachment-focused intervention.
+- Childhood onset versus adolescent onset: the former is usually more persistent.
+U: When to seek urgent help
+- Violence with risk to the person or others: emergency services (112 in Europe).
+- Suicidal thoughts: in Spain 024 or 112. Child abuse: 116 111 (ANAR Foundation) or social services.
+G: Reference guidelines
+- NICE CG158: Antisocial behaviour and conduct disorders in children and young people (updated 2017).
+- AACAP practice parameters for oppositional defiant disorder (2007) and conduct disorder.

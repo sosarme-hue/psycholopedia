@@ -1,0 +1,518 @@
+## 38 | catatonia | catatonia
+fa: lorazepam diazepam
+[es]
+R: La catatonía es un síndrome psicomotor en el que la persona puede quedarse inmóvil, sin hablar, adoptar posturas extrañas o resistirse a cualquier movimiento, y a veces alterna con agitación. Aparece en trastornos del ánimo (sobre todo la depresión grave y la manía), en la esquizofrenia, en el autismo y en muchas enfermedades médicas. Se infradiagnostica, pero suele responder muy bien al tratamiento.
+S: Síntomas y diagnóstico
+- Estupor (falta de respuesta), mutismo, inmovilidad o catalepsia.
+- Posturas mantenidas, flexibilidad cérea, negativismo (oposición sin motivo) y rechazo de comida y bebida.
+- Ecolalia o ecopraxia (repetir palabras o gestos), estereotipias, muecas.
+- Excitación sin finalidad en la forma agitada.
+- Se diagnostica con al menos tres signos característicos (DSM-5-TR) en el contexto de otro trastorno o de una causa médica.
+D: Evaluación y diagnóstico diferencial
+- Escala de Bush-Francis para detectar y medir los signos.
+- Buscar la causa: trastornos del ánimo, psicosis, autismo, encefalitis (incluida la autoinmune anti-NMDA), epilepsia, alteraciones metabólicas, fármacos y abstinencia de benzodiacepinas.
+- Diferenciar del síndrome neuroléptico maligno (fiebre, rigidez, CK elevada), el síndrome serotoninérgico, el estado epiléptico no convulsivo y el síndrome de enclaustramiento.
+- La prueba con lorazepam (mejoría tras una dosis) apoya el diagnóstico.
+P: Pruebas: cuándo y para qué
+- Análisis completos con CK, función renal y hepática, electrolitos, hierro sérico y tóxicos.
+- EEG para descartar crisis no convulsivas; resonancia y punción lumbar (con anticuerpos) si se sospecha encefalitis.
+T: Tratamiento psicológico y social
+- Ingreso hospitalario con hidratación, nutrición, prevención de trombosis y de úlceras por presión.
+- Tratar la enfermedad de base.
+- Información y apoyo a la familia.
+F: Medicación
+- Benzodiacepinas, sobre todo lorazepam, como primer tratamiento; muchas personas mejoran en horas o días.
+- Suspender o evitar los antipsicóticos en la fase aguda, porque pueden empeorar el cuadro o desencadenar un síndrome neuroléptico maligno.
+O: Otros tratamientos
+- La terapia electroconvulsiva (TEC) es muy eficaz y urgente si las benzodiacepinas no funcionan o en la catatonía maligna.
+V: Seguridad y seguimiento
+- Vigilar constantes, ingesta, temperatura y CK.
+- Riesgo de deshidratación, trombosis, neumonía y muerte en la forma maligna.
+- Retirar las benzodiacepinas de forma gradual para evitar recaídas.
+E: Situaciones especiales
+- Catatonía maligna: fiebre e inestabilidad autonómica; es una emergencia que requiere cuidados intensivos y TEC.
+- Autismo: un deterioro de la movilidad o del habla en adolescentes puede ser catatonía.
+- Niños y adolescentes: buscar encefalitis autoinmune.
+U: Cuándo pedir ayuda urgente
+- Persona que deja de moverse, hablar, comer o beber, sobre todo con fiebre o rigidez: 112.
+G: Guías de referencia
+- Guía de consenso de la British Association for Psychopharmacology sobre la evaluación y el tratamiento de la catatonía (2023).
+- Criterios de catatonía del DSM-5-TR (APA, 2022) y de la CIE-11.
+[en]
+R: Catatonia is a psychomotor syndrome in which a person may become immobile, stop speaking, adopt strange postures or resist any movement, sometimes alternating with agitation. It occurs in mood disorders (especially severe depression and mania), schizophrenia, autism and many medical conditions. It is underdiagnosed but usually responds very well to treatment.
+S: Symptoms and diagnosis
+- Stupor (lack of response), mutism, immobility or catalepsy.
+- Maintained postures, waxy flexibility, negativism (opposition without reason) and refusal of food and drink.
+- Echolalia or echopraxia (repeating words or gestures), stereotypies, grimacing.
+- Purposeless excitement in the agitated form.
+- Diagnosed with at least three characteristic signs (DSM-5-TR) in the context of another disorder or a medical cause.
+D: Assessment and differential diagnosis
+- The Bush-Francis scale detects and measures the signs.
+- Look for the cause: mood disorders, psychosis, autism, encephalitis (including autoimmune anti-NMDA receptor encephalitis), epilepsy, metabolic disturbances, drugs and benzodiazepine withdrawal.
+- Distinguish from neuroleptic malignant syndrome (fever, rigidity, raised CK), serotonin syndrome, non-convulsive status epilepticus and locked-in syndrome.
+- A lorazepam challenge (improvement after one dose) supports the diagnosis.
+P: Tests: when and why
+- Full blood tests with CK, kidney and liver function, electrolytes, serum iron and toxicology.
+- EEG to rule out non-convulsive seizures; MRI and lumbar puncture (with antibodies) if encephalitis is suspected.
+T: Psychological and social treatment
+- Hospital admission with hydration, nutrition and prevention of thrombosis and pressure sores.
+- Treat the underlying condition.
+- Information and support for the family.
+F: Medication
+- Benzodiazepines, especially lorazepam, as first-line treatment; many people improve within hours or days.
+- Stop or avoid antipsychotics in the acute phase, as they can worsen it or trigger neuroleptic malignant syndrome.
+O: Other treatments
+- Electroconvulsive therapy (ECT) is very effective and urgent if benzodiazepines fail or in malignant catatonia.
+V: Safety and monitoring
+- Monitor vital signs, intake, temperature and CK.
+- Risk of dehydration, thrombosis, pneumonia and death in the malignant form.
+- Taper benzodiazepines gradually to avoid relapse.
+E: Special situations
+- Malignant catatonia: fever and autonomic instability; an emergency needing intensive care and ECT.
+- Autism: a decline in movement or speech in adolescents may be catatonia.
+- Children and adolescents: look for autoimmune encephalitis.
+U: When to seek urgent help
+- A person who stops moving, speaking, eating or drinking, especially with fever or rigidity: emergency services (112 in Europe).
+G: Reference guidelines
+- British Association for Psychopharmacology consensus guideline on the assessment and management of catatonia (2023).
+- Catatonia criteria in DSM-5-TR (APA, 2022) and ICD-11.
+
+## 39 | trastornos-disociativos | dissociative-disorders
+[es]
+R: La disociación es una desconexión entre funciones que normalmente están integradas, como la memoria, la identidad, la percepción del propio cuerpo o del entorno. Los trastornos disociativos incluyen la despersonalización-desrealización, la amnesia disociativa y el trastorno de identidad disociativo. Se relacionan con frecuencia con experiencias traumáticas tempranas y se tratan sobre todo con psicoterapia.
+S: Síntomas y diagnóstico
+- Despersonalización: sentirse irreal o fuera del propio cuerpo; desrealización: el entorno parece irreal o lejano. La persona sabe que no es real.
+- Amnesia disociativa: incapacidad de recordar información personal importante, a menudo relacionada con un trauma, a veces con fuga (viaje sin recuerdo).
+- Trastorno de identidad disociativo: dos o más estados de identidad diferenciados con lagunas de memoria.
+- Los síntomas causan malestar importante y no se explican por sustancias ni por otra enfermedad.
+D: Evaluación y diagnóstico diferencial
+- Escalas como la DES (Escala de Experiencias Disociativas) y entrevistas estructuradas.
+- Diferenciar de epilepsia del lóbulo temporal, migraña, efectos de drogas (cannabis, ketamina, alucinógenos), lesión cerebral, psicosis, TEPT y trastorno límite.
+- Explorar trauma, autolesiones y riesgo de suicidio.
+P: Pruebas: cuándo y para qué
+- Valoración neurológica, EEG o neuroimagen si hay amnesia de inicio brusco, episodios estereotipados o signos neurológicos.
+- Análisis de tóxicos si se sospecha consumo.
+T: Tratamiento psicológico y social
+- Psicoterapia por fases: estabilización y seguridad, procesamiento del trauma y después integración.
+- Técnicas de anclaje (grounding) y regulación emocional; TCC para la despersonalización.
+- Coordinación entre profesionales y apoyo social.
+F: Medicación
+- No hay fármacos específicos para la disociación.
+- Se tratan la depresión, la ansiedad o el TEPT asociados.
+V: Seguridad y seguimiento
+- Valorar con regularidad el riesgo de autolesiones y suicidio, frecuente en estos trastornos.
+- Vigilar situaciones de abuso que continúan.
+E: Situaciones especiales
+- Episodios breves de despersonalización son frecuentes con el cansancio, la ansiedad o el consumo de cannabis y no siempre son un trastorno.
+- Niños con maltrato: valoración especializada y protección.
+U: Cuándo pedir ayuda urgente
+- Desorientación con riesgo, autolesiones o ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- Guías de la ISSTD para el tratamiento del trastorno de identidad disociativo en adultos (tercera revisión, 2011).
+- Criterios de trastornos disociativos de la CIE-11 (OMS, 2022) y del DSM-5-TR (APA, 2022).
+[en]
+R: Dissociation is a disconnection between functions that are normally integrated, such as memory, identity and perception of one's body or surroundings. Dissociative disorders include depersonalisation-derealisation, dissociative amnesia and dissociative identity disorder. They are often linked to early traumatic experiences and are treated mainly with psychotherapy.
+S: Symptoms and diagnosis
+- Depersonalisation: feeling unreal or outside one's body; derealisation: surroundings seem unreal or distant. The person knows it is not real.
+- Dissociative amnesia: inability to recall important personal information, often linked to trauma, sometimes with fugue (travel without memory).
+- Dissociative identity disorder: two or more distinct identity states with memory gaps.
+- Symptoms cause significant distress and are not explained by substances or another illness.
+D: Assessment and differential diagnosis
+- Scales such as the DES (Dissociative Experiences Scale) and structured interviews.
+- Distinguish from temporal lobe epilepsy, migraine, drug effects (cannabis, ketamine, hallucinogens), brain injury, psychosis, PTSD and borderline personality disorder.
+- Explore trauma, self-harm and suicide risk.
+P: Tests: when and why
+- Neurological assessment, EEG or imaging if amnesia starts suddenly, episodes are stereotyped or there are neurological signs.
+- Toxicology if substance use is suspected.
+T: Psychological and social treatment
+- Phase-based psychotherapy: stabilisation and safety, trauma processing, then integration.
+- Grounding and emotional regulation techniques; CBT for depersonalisation.
+- Coordination between professionals and social support.
+F: Medication
+- There are no specific drugs for dissociation.
+- Associated depression, anxiety or PTSD are treated.
+V: Safety and monitoring
+- Regularly assess risk of self-harm and suicide, which is common in these disorders.
+- Watch for ongoing abuse.
+E: Special situations
+- Brief episodes of depersonalisation are common with tiredness, anxiety or cannabis use and are not always a disorder.
+- Maltreated children: specialist assessment and protection.
+U: When to seek urgent help
+- Disorientation with risk, self-harm or suicidal thoughts: 112, or 024 in Spain.
+G: Reference guidelines
+- ISSTD guidelines for treating dissociative identity disorder in adults (third revision, 2011).
+- Dissociative disorder criteria in ICD-11 (WHO, 2022) and DSM-5-TR (APA, 2022).
+
+## 40 | sintomas-somaticos-persistentes | persistent-somatic-symptoms
+fa: amitriptilina duloxetina
+[es]
+R: Los síntomas somáticos persistentes son síntomas físicos (dolor, cansancio, mareo, problemas digestivos) que duran meses, causan malestar y no se explican del todo por una enfermedad identificable, o son desproporcionados. En el trastorno de síntomas somáticos (DSM-5-TR) o trastorno de malestar corporal (CIE-11) se añaden pensamientos, preocupación y conductas excesivas en torno a ellos. Los síntomas son reales y se tratan mejor con una relación clínica estable.
+S: Síntomas y diagnóstico
+- Uno o varios síntomas físicos persistentes que generan malestar o deterioro.
+- Preocupación desproporcionada por su gravedad, ansiedad elevada por la salud o mucho tiempo y energía dedicados a ellos.
+- Consultas repetidas y peticiones de pruebas que no tranquilizan.
+- Se solapa con síndromes funcionales como la fibromialgia, el colon irritable o la fatiga crónica.
+D: Evaluación y diagnóstico diferencial
+- Historia clínica y exploración física cuidadosas, sin descartar a priori una enfermedad orgánica.
+- Diferenciar de enfermedades médicas de diagnóstico difícil, depresión, ansiedad, ansiedad por la salud, trastorno neurológico funcional y trastorno facticio.
+- Escalas como el PHQ-15 o el SSS-8.
+- Explorar creencias, miedos, expectativas y el impacto en la vida diaria.
+P: Pruebas: cuándo y para qué
+- Pruebas guiadas por la clínica, explicando antes qué se busca y qué significará un resultado normal.
+- Evitar pruebas repetidas sin nuevos síntomas, porque refuerzan la preocupación y aumentan los hallazgos casuales.
+T: Tratamiento psicológico y social
+- Un profesional de referencia con citas programadas, no solo a demanda.
+- Explicación de los síntomas con un modelo que una cuerpo y mente, validando el sufrimiento.
+- Terapia cognitivo-conductual y otras terapias psicológicas; actividad física gradual.
+- Objetivos centrados en recuperar funciones, no solo en eliminar el síntoma.
+F: Medicación
+- Antidepresivos (amitriptilina a dosis bajas, duloxetina u otros) pueden aliviar el dolor y los síntomas asociados.
+- Evitar opioides y benzodiacepinas a largo plazo.
+V: Seguridad y seguimiento
+- Revisar periódicamente por si aparecen signos de una enfermedad nueva.
+- Vigilar depresión, ideas de suicidio y dependencia de analgésicos.
+E: Situaciones especiales
+- Niños y adolescentes: implicar a la familia y la escuela.
+- Diferencias culturales en la forma de expresar el malestar con síntomas corporales.
+U: Cuándo pedir ayuda urgente
+- Síntomas nuevos o graves (dolor torácico, pérdida de fuerza, sangrado): 112. Ideas de suicidio: 024.
+G: Guías de referencia
+- Guía S3 alemana sobre síntomas corporales funcionales (AWMF, 2018).
+- Consenso de la red europea EURONET-SOMA sobre síntomas somáticos persistentes.
+[en]
+R: Persistent somatic symptoms are physical symptoms (pain, fatigue, dizziness, digestive problems) that last for months, cause distress and are not fully explained by an identifiable disease, or are disproportionate. In somatic symptom disorder (DSM-5-TR) or bodily distress disorder (ICD-11) there are also excessive thoughts, worry and behaviours about them. The symptoms are real and are best managed through a stable clinical relationship.
+S: Symptoms and diagnosis
+- One or more persistent physical symptoms causing distress or impairment.
+- Disproportionate worry about their seriousness, high health anxiety or a lot of time and energy devoted to them.
+- Repeated consultations and requests for tests that do not reassure.
+- Overlaps with functional syndromes such as fibromyalgia, irritable bowel syndrome or chronic fatigue.
+D: Assessment and differential diagnosis
+- Careful history and physical examination, without ruling out organic disease in advance.
+- Distinguish from hard-to-diagnose medical diseases, depression, anxiety, health anxiety, functional neurological disorder and factitious disorder.
+- Scales such as the PHQ-15 or SSS-8.
+- Explore beliefs, fears, expectations and impact on daily life.
+P: Tests: when and why
+- Tests guided by the clinical picture, explaining beforehand what is being looked for and what a normal result will mean.
+- Avoid repeated tests without new symptoms, as they reinforce worry and increase incidental findings.
+T: Psychological and social treatment
+- A named clinician with scheduled appointments, not only on demand.
+- Explanation of symptoms with a model linking body and mind, validating the suffering.
+- Cognitive behavioural therapy and other psychological therapies; graded physical activity.
+- Goals focused on regaining function, not only on removing the symptom.
+F: Medication
+- Antidepressants (low-dose amitriptyline, duloxetine or others) may relieve pain and associated symptoms.
+- Avoid long-term opioids and benzodiazepines.
+V: Safety and monitoring
+- Review regularly in case signs of a new disease appear.
+- Watch for depression, suicidal thoughts and dependence on painkillers.
+E: Special situations
+- Children and adolescents: involve family and school.
+- Cultural differences in expressing distress through bodily symptoms.
+U: When to seek urgent help
+- New or severe symptoms (chest pain, weakness, bleeding): emergency services (112 in Europe). Suicidal thoughts: 024 in Spain.
+G: Reference guidelines
+- German S3 guideline on functional bodily complaints (AWMF, 2018).
+- European EURONET-SOMA network consensus on persistent somatic symptoms.
+
+## 41 | depresion-perinatal | perinatal-depression
+fa: sertralina
+[es]
+R: La depresión perinatal es la que aparece durante el embarazo o en el año siguiente al parto. Afecta a alrededor de 1 de cada 7 mujeres y es más que la «tristeza posparto» de los primeros días. Influye en la salud de la madre, el vínculo con el bebé y el desarrollo infantil, pero tiene tratamiento eficaz y compatible con el embarazo y la lactancia en la mayoría de los casos.
+S: Síntomas y diagnóstico
+- Tristeza, pérdida de interés o de disfrute la mayor parte del día durante al menos dos semanas.
+- Ansiedad intensa, culpa, sentirse mala madre, irritabilidad.
+- Cambios de sueño y apetito más allá de lo esperable por el embarazo o el bebé, cansancio, dificultad para concentrarse.
+- Pensamientos intrusivos de daño al bebé que causan angustia (frecuentes y diferentes de la intención de hacer daño) o ideas de muerte.
+- La «tristeza posparto» (baby blues) dura pocos días y se resuelve sola.
+D: Evaluación y diagnóstico diferencial
+- Preguntar en cada visita de embarazo y posparto; cribado con las preguntas de Whooley o la escala de Edimburgo (EPDS).
+- Descartar hipotiroidismo, anemia y otras causas médicas.
+- Diferenciar de trastorno bipolar (preguntar por antecedentes personales y familiares), psicosis posparto, TOC perinatal y TEPT tras un parto traumático.
+- Valorar apoyo social, violencia de pareja y consumo de sustancias.
+P: Pruebas: cuándo y para qué
+- Análisis de tiroides y hemograma si los síntomas lo sugieren.
+T: Tratamiento psicológico y social
+- Formas leves o moderadas: terapia cognitivo-conductual o interpersonal, individual o en grupo, y apoyo práctico.
+- Implicar a la pareja y la familia; apoyo a la lactancia sin presiones.
+- Intervenciones para el vínculo madre-bebé cuando sea necesario.
+F: Medicación
+- Depresión moderada o grave: antidepresivos, valorando beneficios y riesgos con la mujer; no tratar también tiene riesgos.
+- La sertralina es una opción frecuente en el embarazo y la lactancia por la amplia experiencia de uso.
+- No suspender bruscamente un antidepresivo al conocer el embarazo: consultar antes.
+- La zuranolona y la brexanolona están autorizadas para la depresión posparto en algunos países.
+O: Otros tratamientos
+- Terapia electroconvulsiva en casos graves con riesgo vital o sin respuesta.
+V: Seguridad y seguimiento
+- Valorar el riesgo de suicidio: es una de las principales causas de muerte materna en el primer año tras el parto.
+- Seguimiento estrecho y coordinación entre matrona, obstetricia, pediatría y salud mental.
+E: Situaciones especiales
+- Antecedentes de trastorno bipolar o psicosis posparto: plan perinatal preventivo desde el embarazo.
+- Pérdida perinatal o bebé ingresado en neonatos: apoyo psicológico específico.
+- Padres y parejas también pueden presentar depresión perinatal.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio o de hacer daño al bebé, desesperanza intensa o síntomas psicóticos: 024 o 112.
+G: Guías de referencia
+- NICE CG192: Salud mental prenatal y posnatal (actualizada 2020).
+- Guía clínica del American College of Obstetricians and Gynecologists sobre trastornos del ánimo perinatales (2023).
+- Marco de la OMS para integrar la salud mental perinatal en los servicios maternoinfantiles (2022).
+[en]
+R: Perinatal depression is depression that appears during pregnancy or in the year after birth. It affects around 1 in 7 women and is more than the "baby blues" of the first days. It affects the mother's health, bonding with the baby and child development, but there is effective treatment that is compatible with pregnancy and breastfeeding in most cases.
+S: Symptoms and diagnosis
+- Low mood, loss of interest or enjoyment most of the day for at least two weeks.
+- Intense anxiety, guilt, feeling like a bad mother, irritability.
+- Changes in sleep and appetite beyond what pregnancy or the baby explain, fatigue, poor concentration.
+- Distressing intrusive thoughts of harm coming to the baby (common and different from an intention to harm) or thoughts of death.
+- The "baby blues" last a few days and resolve on their own.
+D: Assessment and differential diagnosis
+- Ask at every antenatal and postnatal visit; screen with the Whooley questions or the Edinburgh scale (EPDS).
+- Rule out hypothyroidism, anaemia and other medical causes.
+- Distinguish from bipolar disorder (ask about personal and family history), postpartum psychosis, perinatal OCD and PTSD after a traumatic birth.
+- Assess social support, partner violence and substance use.
+P: Tests: when and why
+- Thyroid tests and full blood count if symptoms suggest it.
+T: Psychological and social treatment
+- Mild or moderate forms: cognitive behavioural or interpersonal therapy, individual or group, and practical support.
+- Involve partner and family; support with breastfeeding without pressure.
+- Mother-infant bonding interventions when needed.
+F: Medication
+- Moderate or severe depression: antidepressants, weighing benefits and risks with the woman; not treating also carries risks.
+- Sertraline is a common choice in pregnancy and breastfeeding because of extensive experience.
+- Do not stop an antidepressant abruptly on learning of pregnancy: seek advice first.
+- Zuranolone and brexanolone are licensed for postpartum depression in some countries.
+O: Other treatments
+- Electroconvulsive therapy in severe, life-threatening or non-responding cases.
+V: Safety and monitoring
+- Assess suicide risk: it is one of the leading causes of maternal death in the first year after birth.
+- Close follow-up and coordination between midwifery, obstetrics, paediatrics and mental health.
+E: Special situations
+- History of bipolar disorder or postpartum psychosis: preventive perinatal plan from pregnancy.
+- Perinatal loss or a baby in neonatal care: specific psychological support.
+- Fathers and partners can also have perinatal depression.
+U: When to seek urgent help
+- Thoughts of suicide or of harming the baby, intense hopelessness or psychotic symptoms: 112, or 024 in Spain.
+G: Reference guidelines
+- NICE CG192: Antenatal and postnatal mental health (updated 2020).
+- American College of Obstetricians and Gynecologists clinical practice guideline on perinatal mood disorders (2023).
+- WHO guide for integration of perinatal mental health in maternal and child health services (2022).
+
+## 42 | psicosis-posparto | postpartum-psychosis
+fa: litio quetiapina olanzapina
+[es]
+R: La psicosis posparto es una enfermedad grave y poco frecuente (1-2 de cada 1.000 partos) que suele empezar de forma brusca en las dos primeras semanas tras el parto, con confusión, cambios de ánimo extremos, delirios o alucinaciones. Es una urgencia psiquiátrica. El riesgo es mucho mayor en mujeres con trastorno bipolar o con un episodio previo. Con tratamiento rápido, la recuperación completa es lo habitual.
+S: Síntomas y diagnóstico
+- Inicio rápido, a menudo en los primeros días: insomnio extremo, inquietud y euforia o depresión intensa.
+- Confusión y perplejidad que fluctúan.
+- Delirios (por ejemplo, sobre el bebé) y alucinaciones; conducta desorganizada.
+- Suele formar parte del espectro bipolar.
+D: Evaluación y diagnóstico diferencial
+- Valoración psiquiátrica urgente el mismo día.
+- Descartar causas médicas: infección, preeclampsia o eclampsia, alteraciones tiroideas, hipoglucemia, encefalitis, trombosis venosa cerebral, abstinencia de alcohol o drogas.
+- Diferenciar de la depresión posparto con pensamientos intrusivos sin psicosis y del TOC perinatal.
+P: Pruebas: cuándo y para qué
+- Análisis completos con tiroides, calcio, glucosa, función renal y hepática, y tóxicos.
+- Neuroimagen o punción lumbar si hay signos neurológicos, cefalea intensa o sospecha de encefalitis.
+T: Tratamiento psicológico y social
+- Ingreso hospitalario, idealmente en una unidad madre-bebé que permita mantener el vínculo.
+- Apoyo intenso a la pareja y a la familia.
+- Tras la recuperación, psicoterapia para elaborar la experiencia y plan para futuros embarazos.
+F: Medicación
+- Antipsicóticos (por ejemplo, quetiapina u olanzapina), a menudo con benzodiacepinas al inicio.
+- Litio como estabilizador, sobre todo en el espectro bipolar y para prevenir recaídas; requiere controles y valorar la lactancia.
+O: Otros tratamientos
+- Terapia electroconvulsiva si hay riesgo vital, catatonía o falta de respuesta.
+V: Seguridad y seguimiento
+- Riesgo de suicidio y, raramente, de daño al bebé: supervisión hasta que remitan los síntomas.
+- Seguimiento durante al menos un año; riesgo de recaída en futuros partos (alrededor del 30-50 %).
+E: Situaciones especiales
+- Trastorno bipolar o psicosis posparto previa: plan preventivo durante el embarazo, valorar litio tras el parto y proteger el sueño.
+- Lactancia: elegir fármacos compatibles con el equipo especializado.
+U: Cuándo pedir ayuda urgente
+- Cualquier síntoma psicótico, confusión o cambio brusco de conducta tras el parto: 112 o urgencias de inmediato.
+G: Guías de referencia
+- NICE CG192: Salud mental prenatal y posnatal (actualizada 2020).
+- Royal College of Psychiatrists: información y recomendaciones sobre la psicosis posparto (2018).
+[en]
+R: Postpartum psychosis is a serious, uncommon illness (1-2 in every 1,000 births) that usually starts suddenly in the first two weeks after birth, with confusion, extreme mood changes, delusions or hallucinations. It is a psychiatric emergency. The risk is much higher in women with bipolar disorder or a previous episode. With prompt treatment, full recovery is the norm.
+S: Symptoms and diagnosis
+- Rapid onset, often in the first days: extreme sleeplessness, restlessness and euphoria or severe depression.
+- Fluctuating confusion and perplexity.
+- Delusions (for example about the baby) and hallucinations; disorganised behaviour.
+- It usually belongs to the bipolar spectrum.
+D: Assessment and differential diagnosis
+- Same-day urgent psychiatric assessment.
+- Rule out medical causes: infection, pre-eclampsia or eclampsia, thyroid disturbances, hypoglycaemia, encephalitis, cerebral venous thrombosis, alcohol or drug withdrawal.
+- Distinguish from postpartum depression with intrusive thoughts but no psychosis, and from perinatal OCD.
+P: Tests: when and why
+- Full blood tests including thyroid, calcium, glucose, kidney and liver function, and toxicology.
+- Imaging or lumbar puncture if there are neurological signs, severe headache or suspected encephalitis.
+T: Psychological and social treatment
+- Hospital admission, ideally to a mother and baby unit that keeps them together.
+- Intensive support for partner and family.
+- After recovery, psychotherapy to process the experience and a plan for future pregnancies.
+F: Medication
+- Antipsychotics (for example quetiapine or olanzapine), often with benzodiazepines at first.
+- Lithium as a mood stabiliser, especially in the bipolar spectrum and to prevent relapse; it requires monitoring and breastfeeding must be considered.
+O: Other treatments
+- Electroconvulsive therapy if there is risk to life, catatonia or no response.
+V: Safety and monitoring
+- Risk of suicide and, rarely, of harm to the baby: supervision until symptoms remit.
+- Follow-up for at least a year; risk of recurrence after future births (around 30-50%).
+E: Special situations
+- Bipolar disorder or previous postpartum psychosis: preventive plan during pregnancy, consider lithium after birth and protect sleep.
+- Breastfeeding: choose compatible drugs with the specialist team.
+U: When to seek urgent help
+- Any psychotic symptom, confusion or sudden change in behaviour after birth: emergency services (112 in Europe) immediately.
+G: Reference guidelines
+- NICE CG192: Antenatal and postnatal mental health (updated 2020).
+- Royal College of Psychiatrists information and recommendations on postpartum psychosis (2018).
+
+## 43 | trastornos-inducidos-por-sustancias-o-medicamentos | substance-or-medication-induced-disorders
+fa: diazepam clometiazol naloxona
+[es]
+R: Muchas sustancias y medicamentos pueden causar síntomas psiquiátricos durante la intoxicación, la abstinencia o como efecto adverso: psicosis, depresión, manía, ansiedad, insomnio o confusión. Ejemplos frecuentes son el alcohol, el cannabis, la cocaína y las anfetaminas, los corticoides, algunos antiparkinsonianos y antiepilépticos. Identificar la causa es esencial, porque el tratamiento principal es retirarla o tratar la abstinencia.
+S: Síntomas y diagnóstico
+- Síntomas que aparecen durante o poco después de la intoxicación, la abstinencia o el inicio de un fármaco.
+- Psicosis por estimulantes o cannabis; depresión o ansiedad por alcohol; manía o psicosis por corticoides; alucinaciones por agonistas dopaminérgicos.
+- Abstinencia de alcohol o benzodiacepinas: temblor, sudoración, ansiedad, crisis epilépticas y delirium.
+- El cuadro suele mejorar en días o semanas tras retirar la sustancia; si persiste más de un mes, plantear un trastorno independiente.
+D: Evaluación y diagnóstico diferencial
+- Historia detallada de consumo y de toda la medicación, con información de allegados.
+- Relación temporal entre la sustancia y los síntomas.
+- Diferenciar de trastornos psiquiátricos primarios (antecedentes previos, persistencia tras la abstinencia) y de causas médicas como el delirium.
+- Escalas de abstinencia (por ejemplo, CIWA-Ar para el alcohol).
+P: Pruebas: cuándo y para qué
+- Análisis de tóxicos en orina o sangre, alcoholemia y niveles de fármacos.
+- Análisis generales, ECG (por ejemplo, con cocaína o metadona) y neuroimagen si hay traumatismo o signos neurológicos.
+T: Tratamiento psicológico y social
+- Retirar o ajustar el fármaco causante cuando sea posible, con el médico prescriptor.
+- Entorno tranquilo y seguro durante la intoxicación.
+- Tras la fase aguda, intervención breve o tratamiento del trastorno por consumo de sustancias.
+F: Medicación
+- Abstinencia de alcohol: benzodiacepinas (por ejemplo, diazepam) o clometiazol según protocolo, con tiamina.
+- Sobredosis de opioides: naloxona.
+- Psicosis o agitación graves: benzodiacepinas o antipsicóticos a corto plazo según el caso.
+V: Seguridad y seguimiento
+- Vigilar constantes, convulsiones y delirium durante la abstinencia.
+- Valorar riesgo de suicidio y de violencia durante la intoxicación.
+- Seguimiento para detectar un trastorno psiquiátrico independiente.
+E: Situaciones especiales
+- Personas mayores: más sensibles a efectos psiquiátricos de los fármacos (anticolinérgicos, opioides, benzodiacepinas).
+- Psicosis por cannabis o estimulantes: riesgo de evolución a esquizofrenia; recomendar abstinencia.
+- Nuevas sustancias psicoactivas y cannabinoides sintéticos: cuadros más graves e imprevisibles.
+U: Cuándo pedir ayuda urgente
+- Sobredosis, dificultad para respirar, convulsiones, confusión, dolor torácico o agitación grave: 112. Información toxicológica: Servicio de Información Toxicológica, 91 562 04 20.
+G: Guías de referencia
+- NICE CG100: Trastornos por consumo de alcohol: manejo de las complicaciones físicas, incluida la abstinencia (actualizada 2017).
+- Guías de Socidrogalcohol sobre alcohol, cannabis y cocaína.
+- Criterios de trastornos inducidos por sustancias o medicamentos del DSM-5-TR (APA, 2022).
+[en]
+R: Many substances and medicines can cause psychiatric symptoms during intoxication, withdrawal or as a side effect: psychosis, depression, mania, anxiety, insomnia or confusion. Common examples are alcohol, cannabis, cocaine and amphetamines, corticosteroids and some antiparkinsonian and antiepileptic drugs. Identifying the cause is essential, because the main treatment is to remove it or treat withdrawal.
+S: Symptoms and diagnosis
+- Symptoms that appear during or soon after intoxication, withdrawal or starting a medicine.
+- Psychosis from stimulants or cannabis; depression or anxiety from alcohol; mania or psychosis from corticosteroids; hallucinations from dopamine agonists.
+- Alcohol or benzodiazepine withdrawal: tremor, sweating, anxiety, seizures and delirium.
+- The picture usually improves within days or weeks of stopping the substance; if it persists more than a month, consider an independent disorder.
+D: Assessment and differential diagnosis
+- Detailed history of substance use and all medication, with information from people close to the person.
+- Time relationship between the substance and the symptoms.
+- Distinguish from primary psychiatric disorders (earlier history, persistence after abstinence) and from medical causes such as delirium.
+- Withdrawal scales (for example CIWA-Ar for alcohol).
+P: Tests: when and why
+- Urine or blood toxicology, blood alcohol and drug levels.
+- General blood tests, ECG (for example with cocaine or methadone) and imaging if there is head injury or neurological signs.
+T: Psychological and social treatment
+- Stop or adjust the causative drug when possible, with the prescriber.
+- A calm and safe environment during intoxication.
+- After the acute phase, brief intervention or treatment of the substance use disorder.
+F: Medication
+- Alcohol withdrawal: benzodiazepines (for example diazepam) or clomethiazole according to protocol, with thiamine.
+- Opioid overdose: naloxone.
+- Severe psychosis or agitation: short-term benzodiazepines or antipsychotics depending on the case.
+V: Safety and monitoring
+- Monitor vital signs, seizures and delirium during withdrawal.
+- Assess suicide and violence risk during intoxication.
+- Follow-up to detect an independent psychiatric disorder.
+E: Special situations
+- Older people: more sensitive to psychiatric effects of drugs (anticholinergics, opioids, benzodiazepines).
+- Cannabis- or stimulant-induced psychosis: risk of progression to schizophrenia; advise abstinence.
+- New psychoactive substances and synthetic cannabinoids: more severe and unpredictable pictures.
+U: When to seek urgent help
+- Overdose, breathing difficulty, seizures, confusion, chest pain or severe agitation: emergency services (112 in Europe). In Spain, toxicology information: 91 562 04 20.
+G: Reference guidelines
+- NICE CG100: Alcohol-use disorders: diagnosis and management of physical complications, including withdrawal (updated 2017).
+- Socidrogalcohol guidelines on alcohol, cannabis and cocaine.
+- DSM-5-TR criteria for substance- or medication-induced disorders (APA, 2022).
+
+## 56 | trastorno-neurologico-funcional | functional-neurological-disorder
+[es]
+R: El trastorno neurológico funcional (TNF) produce síntomas neurológicos reales, como debilidad, temblor, alteraciones de la marcha o crisis, causados por un problema en el funcionamiento del sistema nervioso y no por una lesión estructural. Es una de las causas más frecuentes de consulta en neurología. Se diagnostica por signos positivos en la exploración, no por exclusión, y puede mejorar con rehabilitación específica.
+S: Síntomas y diagnóstico
+- Debilidad o parálisis funcional, temblor, distonía, sacudidas, alteraciones de la marcha.
+- Crisis funcionales o disociativas (antes llamadas pseudocrisis o crisis psicógenas no epilépticas).
+- Alteraciones de la sensibilidad, del habla, de la deglución o de la visión.
+- Los síntomas varían con la atención y la distracción, y no son fingidos.
+D: Evaluación y diagnóstico diferencial
+- Diagnóstico por neurología con signos positivos: signo de Hoover, temblor que cambia de frecuencia al distraerse, características típicas de las crisis funcionales.
+- Puede coexistir con enfermedades neurológicas como la epilepsia o la esclerosis múltiple.
+- Diferenciar del trastorno facticio y la simulación, que son poco frecuentes.
+- Valorar dolor, fatiga, ansiedad, depresión y experiencias traumáticas, que pueden ser factores asociados pero no son necesarios para el diagnóstico.
+P: Pruebas: cuándo y para qué
+- Pruebas según cada caso para descartar o detectar enfermedades asociadas; resultados normales no excluyen el diagnóstico ni lo confirman por sí solos.
+- Vídeo-EEG para confirmar las crisis funcionales cuando hay dudas.
+T: Tratamiento psicológico y social
+- Explicación clara y positiva del diagnóstico: es frecuente, real y puede mejorar.
+- Fisioterapia especializada en TNF que entrena el movimiento automático usando la distracción.
+- Terapia ocupacional y logopedia según los síntomas.
+- Psicoterapia (TCC u otras) sobre todo en las crisis funcionales y si hay ansiedad, depresión o trauma.
+F: Medicación
+- No hay fármacos específicos.
+- Tratar la depresión, la ansiedad o el dolor asociados.
+- Retirar de forma gradual antiepilépticos innecesarios si se diagnosticaron crisis funcionales sin epilepsia.
+V: Seguridad y seguimiento
+- Evitar pruebas, cirugías e ingresos innecesarios.
+- Seguimiento coordinado entre neurología, rehabilitación y salud mental.
+E: Situaciones especiales
+- Niños y adolescentes: buen pronóstico con tratamiento precoz y participación de la familia y la escuela.
+- Tics funcionales de inicio brusco en adolescentes.
+U: Cuándo pedir ayuda urgente
+- Debilidad, pérdida de habla o de visión de inicio brusco (puede ser un ictus), o crisis que no ceden: 112.
+G: Guías de referencia
+- Recomendaciones de consenso sobre fisioterapia en el trastorno neurológico funcional (Nielsen y cols., 2015).
+- Hallett M y cols. Trastorno neurológico funcional: nuevos subtipos y mecanismos compartidos. Lancet Neurology (2022).
+- Criterios del trastorno de síntomas neurológicos funcionales del DSM-5-TR (APA, 2022).
+[en]
+R: Functional neurological disorder (FND) causes real neurological symptoms, such as weakness, tremor, gait problems or seizures, due to a problem with how the nervous system works rather than a structural lesion. It is one of the most common reasons for neurology consultations. It is diagnosed by positive signs on examination, not by exclusion, and can improve with specific rehabilitation.
+S: Symptoms and diagnosis
+- Functional weakness or paralysis, tremor, dystonia, jerks, gait disturbance.
+- Functional or dissociative seizures (previously called pseudoseizures or psychogenic non-epileptic seizures).
+- Altered sensation, speech, swallowing or vision.
+- Symptoms vary with attention and distraction, and are not faked.
+D: Assessment and differential diagnosis
+- Diagnosis by neurology using positive signs: Hoover's sign, tremor that changes frequency with distraction, typical features of functional seizures.
+- It can coexist with neurological diseases such as epilepsy or multiple sclerosis.
+- Distinguish from factitious disorder and malingering, which are uncommon.
+- Assess pain, fatigue, anxiety, depression and traumatic experiences, which may be associated factors but are not needed for the diagnosis.
+P: Tests: when and why
+- Tests depending on each case to rule out or detect associated diseases; normal results neither exclude nor confirm the diagnosis on their own.
+- Video-EEG to confirm functional seizures when in doubt.
+T: Psychological and social treatment
+- Clear and positive explanation of the diagnosis: it is common, real and can improve.
+- FND-specific physiotherapy that retrains automatic movement using distraction.
+- Occupational therapy and speech therapy according to symptoms.
+- Psychotherapy (CBT or others), especially for functional seizures and if there is anxiety, depression or trauma.
+F: Medication
+- There are no specific drugs.
+- Treat associated depression, anxiety or pain.
+- Gradually withdraw unnecessary antiepileptic drugs if functional seizures were diagnosed without epilepsy.
+V: Safety and monitoring
+- Avoid unnecessary tests, surgery and admissions.
+- Coordinated follow-up between neurology, rehabilitation and mental health.
+E: Special situations
+- Children and adolescents: good outlook with early treatment and involvement of family and school.
+- Sudden-onset functional tics in adolescents.
+U: When to seek urgent help
+- Sudden weakness, loss of speech or vision (could be a stroke), or seizures that do not stop: emergency services (112 in Europe).
+G: Reference guidelines
+- Consensus recommendations on physiotherapy for functional motor disorder (Nielsen et al., 2015).
+- Hallett M et al. Functional neurological disorder: new subtypes and shared mechanisms. Lancet Neurology (2022).
+- DSM-5-TR criteria for functional neurological symptom disorder (APA, 2022).

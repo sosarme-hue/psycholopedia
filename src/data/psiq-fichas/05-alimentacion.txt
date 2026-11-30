@@ -1,0 +1,240 @@
+## 20 | anorexia-nerviosa | anorexia-nervosa
+fa: olanzapina fluoxetina
+[es]
+R: La anorexia nerviosa es un trastorno de la conducta alimentaria con restricción de la ingesta que lleva a un peso muy bajo, miedo intenso a engordar y alteración de la imagen corporal. Tiene la mortalidad más alta de los trastornos mentales, por complicaciones físicas y suicidio, pero la recuperación es posible con tratamiento precoz y especializado.
+S: Síntomas y diagnóstico
+- Peso significativamente bajo para la edad, el sexo y el desarrollo.
+- Miedo intenso a ganar peso o conductas que lo impiden: restricción, ejercicio excesivo, vómitos o laxantes.
+- Percepción alterada del cuerpo o negación de la gravedad del bajo peso.
+- Subtipos restrictivo y purgativo/con atracones.
+D: Evaluación y diagnóstico diferencial
+- Valoración física completa: IMC o percentiles, constantes, temperatura, signos de deshidratación.
+- Diferenciar de enfermedades que causan pérdida de peso (celiaquía, enfermedad inflamatoria intestinal, diabetes, hipertiroidismo, cáncer), TERIA, depresión y TOC.
+- Valorar riesgo de suicidio, autolesiones y consumo de sustancias.
+P: Pruebas: cuándo y para qué
+- Analítica: hemograma, iones (potasio, fósforo, magnesio), glucosa, función renal y hepática.
+- Electrocardiograma: bradicardia, QT largo.
+- Densitometría ósea si hay amenorrea prolongada.
+- Las pruebas pueden ser normales aunque el riesgo sea alto.
+T: Tratamiento psicológico y social
+- Adolescentes: terapia familiar centrada en la anorexia (modelo Maudsley) como primera opción.
+- Adultos: TCC específica para TCA, MANTRA o terapia SSCM.
+- Rehabilitación nutricional con dietista y equipo multidisciplinar.
+F: Medicación
+- No hay fármacos que curen la anorexia; la olanzapina a dosis bajas puede ayudar en casos seleccionados.
+- Tratamiento de la depresión o el TOC asociados cuando se recupera peso.
+V: Seguridad y seguimiento
+- Síndrome de realimentación al reiniciar la alimentación en desnutrición grave: controles de fósforo, potasio y magnesio.
+- Vigilancia cardiaca y de iones si hay vómitos.
+E: Situaciones especiales
+- Menores: implicar a la familia; el ingreso puede ser necesario si hay inestabilidad física.
+- Embarazo: alto riesgo; seguimiento conjunto obstétrico y de salud mental.
+U: Cuándo pedir ayuda urgente
+- Desmayos, dolor torácico, pulso muy lento, confusión, vómitos repetidos o rechazo de líquidos: 112 o urgencias.
+- Ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- NICE NG69: Trastornos de la conducta alimentaria (2017).
+- Guía MEED: urgencias médicas en los TCA (Royal College of Psychiatrists, 2022).
+- Guía de Práctica Clínica del SNS sobre trastornos de la conducta alimentaria (GuíaSalud).
+[en]
+R: Anorexia nervosa is an eating disorder with restricted intake leading to very low weight, intense fear of gaining weight and disturbed body image. It has the highest mortality of any mental disorder, from physical complications and suicide, but recovery is possible with early, specialist treatment.
+S: Symptoms and diagnosis
+- Significantly low weight for age, sex and development.
+- Intense fear of gaining weight or behaviours that prevent it: restriction, excessive exercise, vomiting or laxatives.
+- Distorted body perception or denial of the seriousness of low weight.
+- Restricting and binge-purge subtypes.
+D: Assessment and differential diagnosis
+- Full physical assessment: BMI or centiles, vital signs, temperature, signs of dehydration.
+- Distinguish from illnesses causing weight loss (coeliac disease, inflammatory bowel disease, diabetes, hyperthyroidism, cancer), ARFID, depression and OCD.
+- Assess suicide risk, self-harm and substance use.
+P: Tests: when and why
+- Bloods: full blood count, electrolytes (potassium, phosphate, magnesium), glucose, kidney and liver function.
+- ECG: bradycardia, long QT.
+- Bone density scan if amenorrhoea is prolonged.
+- Tests may be normal even when risk is high.
+T: Psychological and social treatment
+- Adolescents: anorexia-focused family therapy (Maudsley model) as first choice.
+- Adults: eating-disorder-focused CBT, MANTRA or SSCM.
+- Nutritional rehabilitation with a dietitian and multidisciplinary team.
+F: Medication
+- No drug cures anorexia; low-dose olanzapine may help in selected cases.
+- Treatment of associated depression or OCD as weight is restored.
+V: Safety and monitoring
+- Refeeding syndrome when restarting nutrition in severe malnutrition: monitor phosphate, potassium and magnesium.
+- Cardiac and electrolyte monitoring if there is vomiting.
+E: Special situations
+- Minors: involve the family; admission may be needed if physically unstable.
+- Pregnancy: high risk; joint obstetric and mental health follow-up.
+U: When to seek urgent help
+- Fainting, chest pain, very slow pulse, confusion, repeated vomiting or refusing fluids: in Spain 112 or the emergency department.
+- Suicidal thoughts: 024 or 112.
+G: Reference guidelines
+- NICE NG69: Eating disorders (2017).
+- MEED guidance: medical emergencies in eating disorders (Royal College of Psychiatrists, 2022).
+- Spanish National Health System guideline on eating disorders (GuíaSalud).
+
+## 21 | bulimia-nerviosa | bulimia-nervosa
+fa: fluoxetina
+[es]
+R: La bulimia nerviosa se caracteriza por atracones repetidos, con sensación de pérdida de control, seguidos de conductas para compensarlos como vómitos, laxantes, ayuno o ejercicio excesivo. El peso suele ser normal, por lo que pasa desapercibida durante años.
+S: Síntomas y diagnóstico
+- Atracones y conductas compensatorias al menos una vez por semana durante meses.
+- Autoestima muy influida por el peso y la figura.
+- Secretismo, culpa y vergüenza.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de anorexia de tipo purgativo, trastorno por atracón y depresión.
+- Valorar autolesiones, consumo de sustancias e impulsividad.
+- Exploración de signos físicos: erosión dental, hipertrofia de parótidas, callosidades en los nudillos.
+P: Pruebas: cuándo y para qué
+- Iones (potasio), función renal y electrocardiograma si hay vómitos o laxantes frecuentes.
+T: Tratamiento psicológico y social
+- Autoayuda guiada basada en TCC como primer paso en adultos.
+- TCC específica para TCA si no basta.
+- Adolescentes: terapia familiar centrada en la bulimia.
+F: Medicación
+- La fluoxetina es el fármaco con más respaldo, a dosis más altas que en la depresión, como complemento.
+V: Seguridad y seguimiento
+- Hipopotasemia y arritmias; consulta dental.
+- Evitar el bupropión por riesgo de convulsiones.
+E: Situaciones especiales
+- Diabetes tipo 1: omitir insulina para perder peso es muy peligroso; coordinación con endocrinología.
+U: Cuándo pedir ayuda urgente
+- Palpitaciones, debilidad intensa, vómitos con sangre o desmayo: 112.
+- Ideas de suicidio: 024 o 112.
+G: Guías de referencia
+- NICE NG69: Trastornos de la conducta alimentaria (2017).
+[en]
+R: Bulimia nervosa is characterised by repeated binges with a sense of loss of control, followed by compensatory behaviours such as vomiting, laxatives, fasting or excessive exercise. Weight is usually normal, so it often goes unnoticed for years.
+S: Symptoms and diagnosis
+- Binges and compensatory behaviours at least weekly for months.
+- Self-esteem heavily influenced by weight and shape.
+- Secrecy, guilt and shame.
+D: Assessment and differential diagnosis
+- Distinguish from binge-purge anorexia, binge-eating disorder and depression.
+- Assess self-harm, substance use and impulsivity.
+- Physical signs: dental erosion, enlarged parotid glands, calluses on the knuckles.
+P: Tests: when and why
+- Electrolytes (potassium), kidney function and ECG if there is frequent vomiting or laxative use.
+T: Psychological and social treatment
+- CBT-based guided self-help as first step in adults.
+- Eating-disorder-focused CBT if not enough.
+- Adolescents: bulimia-focused family therapy.
+F: Medication
+- Fluoxetine has most support, at higher doses than in depression, as an add-on.
+V: Safety and monitoring
+- Low potassium and arrhythmias; dental care.
+- Avoid bupropion because of seizure risk.
+E: Special situations
+- Type 1 diabetes: omitting insulin to lose weight is very dangerous; coordinate with endocrinology.
+U: When to seek urgent help
+- Palpitations, severe weakness, vomiting blood or fainting: in Spain 112.
+- Suicidal thoughts: 024 or 112.
+G: Reference guidelines
+- NICE NG69: Eating disorders (2017).
+
+## 22 | trastorno-por-atracon | binge-eating-disorder
+fa: lisdexanfetamina sertralina fluoxetina
+[es]
+R: El trastorno por atracón es el más frecuente de los trastornos de la conducta alimentaria: atracones repetidos con pérdida de control y malestar, sin conductas compensatorias regulares. Se asocia a menudo a obesidad, pero no siempre, y responde bien a la TCC.
+S: Síntomas y diagnóstico
+- Comer en poco tiempo mucha más comida de lo habitual, con sensación de no poder parar.
+- Comer deprisa, sin hambre, a solas por vergüenza, con culpa posterior.
+- Al menos una vez por semana durante meses.
+D: Evaluación y diagnóstico diferencial
+- Diferenciar de bulimia, de comer en exceso sin pérdida de control y de la depresión atípica.
+- Valorar complicaciones metabólicas y el estigma por el peso.
+P: Pruebas: cuándo y para qué
+- Glucosa, lípidos, tensión y función hepática si hay obesidad.
+T: Tratamiento psicológico y social
+- Autoayuda guiada basada en TCC y TCC específica para TCA.
+- Las dietas restrictivas pueden empeorar los atracones; el objetivo inicial es regularizar las comidas.
+F: Medicación
+- La lisdexanfetamina está aprobada para el trastorno por atracón en algunos países (no en todos), en casos seleccionados.
+- ISRS si hay depresión asociada.
+V: Seguridad y seguimiento
+- Con estimulantes: tensión arterial, frecuencia cardiaca y riesgo de mal uso.
+E: Situaciones especiales
+- Cirugía bariátrica: valorar y tratar el trastorno antes y después.
+U: Cuándo pedir ayuda urgente
+- Ideas de suicidio o desesperanza intensa: 024 o 112.
+G: Guías de referencia
+- NICE NG69: Trastornos de la conducta alimentaria (2017).
+[en]
+R: Binge-eating disorder is the most common eating disorder: repeated binges with loss of control and distress, without regular compensatory behaviours. It is often but not always associated with obesity and responds well to CBT.
+S: Symptoms and diagnosis
+- Eating much more than usual in a short time, with a sense of being unable to stop.
+- Eating fast, without hunger, alone out of embarrassment, with guilt afterwards.
+- At least weekly for months.
+D: Assessment and differential diagnosis
+- Distinguish from bulimia, overeating without loss of control and atypical depression.
+- Assess metabolic complications and weight stigma.
+P: Tests: when and why
+- Glucose, lipids, blood pressure and liver function if there is obesity.
+T: Psychological and social treatment
+- CBT-based guided self-help and eating-disorder-focused CBT.
+- Restrictive diets can worsen bingeing; the first aim is regular eating.
+F: Medication
+- Lisdexamfetamine is approved for binge-eating disorder in some countries (not all), in selected cases.
+- SSRIs if depression co-occurs.
+V: Safety and monitoring
+- With stimulants: blood pressure, heart rate and risk of misuse.
+E: Special situations
+- Bariatric surgery: assess and treat the disorder before and after.
+U: When to seek urgent help
+- Suicidal thoughts or intense hopelessness: in Spain 024 or 112.
+G: Reference guidelines
+- NICE NG69: Eating disorders (2017).
+
+## 23 | teria | arfid
+[es]
+R: El trastorno de evitación/restricción de la ingesta de alimentos (TERIA) consiste en comer muy poco o una variedad muy limitada de alimentos por sus características sensoriales, por miedo a atragantarse o vomitar, o por falta de interés en comer, sin preocupación por el peso o la figura. Puede causar desnutrición o depender de suplementos.
+S: Síntomas y diagnóstico
+- Pérdida de peso o falta de crecimiento, déficits nutricionales o dependencia de suplementos.
+- Interferencia en la vida social (comidas familiares, colegio, viajes).
+- No hay alteración de la imagen corporal, a diferencia de la anorexia.
+D: Evaluación y diagnóstico diferencial
+- Descartar enfermedades digestivas, alergias, problemas de deglución y causas médicas de falta de apetito.
+- Diferenciar de anorexia, fobia específica a atragantarse y selectividad alimentaria normal de la infancia.
+- Es frecuente en autismo, TDAH y ansiedad.
+P: Pruebas: cuándo y para qué
+- Analítica nutricional (hierro, vitaminas, iones) y valoración del crecimiento.
+T: Tratamiento psicológico y social
+- TCC adaptada al TERIA (CBT-AR) con exposición gradual a alimentos.
+- Trabajo con la familia, dietista y, si hay problemas sensoriales o motores, logopeda o terapeuta ocupacional.
+F: Medicación
+- No hay fármacos aprobados; se tratan la ansiedad u otros trastornos asociados.
+V: Seguridad y seguimiento
+- Vigilar crecimiento, peso y déficits nutricionales.
+E: Situaciones especiales
+- Personas autistas: respetar las necesidades sensoriales y avanzar en pasos pequeños.
+U: Cuándo pedir ayuda urgente
+- Pérdida rápida de peso, deshidratación o debilidad: urgencias.
+G: Guías de referencia
+- NICE NG69: Trastornos de la conducta alimentaria (2017).
+- CIE-11 y DSM-5-TR: criterios del TERIA.
+[en]
+R: Avoidant/restrictive food intake disorder (ARFID) means eating very little or a very limited range of foods because of sensory characteristics, fear of choking or vomiting, or lack of interest in eating, without concern about weight or shape. It can cause malnutrition or dependence on supplements.
+S: Symptoms and diagnosis
+- Weight loss or faltering growth, nutritional deficiencies or dependence on supplements.
+- Interference with social life (family meals, school, travel).
+- No disturbance of body image, unlike anorexia.
+D: Assessment and differential diagnosis
+- Rule out digestive disease, allergies, swallowing problems and medical causes of poor appetite.
+- Distinguish from anorexia, specific phobia of choking and normal childhood picky eating.
+- It is common in autism, ADHD and anxiety.
+P: Tests: when and why
+- Nutritional bloods (iron, vitamins, electrolytes) and growth assessment.
+T: Psychological and social treatment
+- CBT adapted for ARFID (CBT-AR) with gradual exposure to foods.
+- Work with the family, a dietitian and, if there are sensory or motor problems, a speech or occupational therapist.
+F: Medication
+- No drugs are approved; associated anxiety or other disorders are treated.
+V: Safety and monitoring
+- Monitor growth, weight and nutritional deficiencies.
+E: Special situations
+- Autistic people: respect sensory needs and progress in small steps.
+U: When to seek urgent help
+- Rapid weight loss, dehydration or weakness: emergency department.
+G: Reference guidelines
+- NICE NG69: Eating disorders (2017).
+- ICD-11 and DSM-5-TR criteria for ARFID.

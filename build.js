@@ -825,7 +825,7 @@ function psiqTrastornos(lang) {
   const cl = CL.G;
   const card = (c, ci) => { const [g, nes, nen, des, den, dos, cla] = c; const mp = PQ.MP[ci]; const di = dos ? dosBySlug(dos) : -1; const gi = cla ? cl.findIndex((x) => x.slug.es === cla) : -1;
     const links = [di >= 0 ? `<a href="{{L}}${dosURL(di, lang).slice(base(lang).length)}">${es ? "Dossier" : "Dossier"}: ${SALUD[di].t[lang]}</a>` : "", gi >= 0 ? `<a href="{{L}}${clURL(cl[gi], lang).slice(base(lang).length)}">${es ? "Clasificación" : "Classification"}: ${cl[gi].t[lang]}</a>` : "", mp ? `<a href="https://medicapedia.org/${es ? "" : "en/"}enf/${mp}.html" rel="noopener">${es ? "Historia en Medicapedia" : "History on Medicapedia"} ↗</a>` : ""].filter(Boolean);
-    return `<div class="card pqc" id="t-${ci + 1}" data-g="${g}" data-s="${esc((nes + " " + nen + " " + PQ.G[g].es + " " + PQ.G[g].en).toLowerCase())}"><span class="tag">${PQ.G[g][lang]}</span><h3>${es ? nes : nen}</h3><p>${es ? des : den}</p>${links.length ? `<p class="pqlinks">${links.join("")}</p>` : ""}<p style="margin-top:8px"><span class="pill soon">${es ? "Complemento médico en preparación" : "Medical companion in preparation"}</span></p></div>`; };
+    return `<div class="card pqc" id="t-${ci + 1}" data-g="${g}" data-s="${esc((nes + " " + nen + " " + PQ.G[g].es + " " + PQ.G[g].en).toLowerCase())}"><span class="tag">${PQ.G[g][lang]}</span><h3>${PQF[ci] ? `<a href="{{L}}${pqfURL(ci, lang).slice(base(lang).length)}">${es ? nes : nen}</a>` : (es ? nes : nen)}</h3><p>${es ? des : den}</p>${links.length ? `<p class="pqlinks">${links.join("")}</p>` : ""}${PQF[ci] ? `<p style="margin-top:8px"><a class="more" href="{{L}}${pqfURL(ci, lang).slice(base(lang).length)}">${es ? "Ficha completa: síntomas, diagnóstico y tratamiento" : "Full page: symptoms, diagnosis and treatment"} →</a></p>` : ""}</div>`; };
   const body = phead(es ? "Psiquiatría" : "Psychiatry", es ? "Trastornos y situaciones clínicas" : "Disorders and clinical situations",
     es ? `${PQ.C.length} temas agrupados como en la práctica clínica. Cada ficha enlaza el dossier psicológico que ya existe y, cuando procede, su lugar en la clasificación.` : `${PQ.C.length} topics grouped as in clinical practice. Each card links to the existing psychological dossier and, where relevant, its place in the classification.`) + pqSub(1, lang) + `
 <div class="wrap">${pqHelp(lang)}
@@ -854,6 +854,54 @@ function psiqFarmacos(lang) {
 <div class="wrap narrow prose" style="padding:0"><p class="note">${es ? "Las listas son orientativas: pertenecer a una familia no implica tener las mismas indicaciones. La indicación autorizada depende del producto, la edad y el país. Consulta siempre la ficha técnica." : "The lists are only a guide: belonging to a family does not mean having the same indications. The authorised indication depends on the product, age and country. Always check the product information."}</p>
 <p><a href="https://cima.aemps.es/" rel="noopener">AEMPS · CIMA ↗</a> · <a href="https://www.ema.europa.eu/" rel="noopener">EMA ↗</a> · <a href="https://farmacos.ai" rel="noopener">Farmacos.ai ↗</a></p>${meta(lang)}</div></div>`;
   return pqPage(3, lang, es ? "Psicofármacos: familias, controles y seguridad" : "Psychotropic drugs: families, monitoring and safety", es ? "Antidepresivos, antipsicóticos, clozapina, litio y estabilizadores, benzodiacepinas, tratamientos del TDAH y de las adicciones: usos, controles, interacciones y seguridad." : "Antidepressants, antipsychotics, clozapine, lithium and mood stabilisers, benzodiazepines, ADHD and addiction treatments: uses, monitoring, interactions and safety.", body);
+}
+
+// ---------- Fichas completas de cada trastorno (src/data/psiq-fichas/*.txt, formato en su LEEME.md) ----------
+const PQF_SEC = { S: 1, D: 1, P: 1, T: 1, F: 1, O: 0, V: 1, E: 1, U: 1, G: 1 };
+const PQF = (() => {
+  const dir = path.join(__dirname, "src/data/psiq-fichas"), out = {};
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".txt")).sort()) {
+    for (const blk of fs.readFileSync(path.join(dir, f), "utf8").split(/^## /m).slice(1)) {
+      const lines = blk.split("\n"); const [i, ses, sen] = lines[0].split("|").map((x) => x.trim());
+      const o = { i: +i, slug: { es: ses, en: sen }, fa: [], es: {}, en: {} }; let L = null, sc = null;
+      for (const ln of lines.slice(1)) {
+        if (!ln.trim()) continue;
+        if (ln.startsWith("fa:")) { o.fa = ln.slice(3).trim().split(/\s+/).filter(Boolean); continue; }
+        const m = ln.match(/^\[(es|en)\]$/); if (m) { L = m[1]; continue; }
+        const h = ln.match(/^([RSDPTFOVEUG]): (.*)$/);
+        if (h) { sc = h[1]; o[L][sc] = sc === "R" ? h[2] : { t: h[2], b: [] }; continue; }
+        if (ln.startsWith("- ") && sc && sc !== "R") { o[L][sc].b.push(ln.slice(2)); continue; }
+        throw new Error(`psiq-fichas/${f} (${ses}): línea no reconocida: ${ln}`);
+      }
+      for (const lg of ["es", "en"]) { if (!o[lg].R) throw new Error(`Ficha ${ses} sin resumen ${lg}`); for (const [k, req] of Object.entries(PQF_SEC)) if (req && !(o[lg][k] && o[lg][k].b.length)) throw new Error(`Ficha ${ses} (${lg}) sin sección ${k}`); }
+      if (out[o.i]) throw new Error(`Ficha repetida para el índice ${o.i}`);
+      out[o.i] = o;
+    }
+  }
+  return out;
+})();
+const PQFA = Object.fromEntries([...Object.values(PQ.FA).flat(), ...PQ.FAX].map((f) => [f[0], f]));
+const pqfURL = (ci, lang) => sec("psiquiatria", lang, `${PQS[lang][1]}/${PQF[ci].slug[lang]}`);
+function psiqFicha(ci, lang) {
+  const es = lang === "es", o = PQF[ci], x = o[lang], c = PQ.C[ci];
+  const [g, nes, nen, , , dos, cla] = c; const name = es ? nes : nen;
+  const di = dos ? dosBySlug(dos) : -1; const gi = cla ? CL.G.findIndex((y) => y.slug.es === cla) : -1; const mp = PQ.MP[ci];
+  const order = ["S", "D", "P", "T", "F", "O", "V", "E", "U", "G"].filter((k) => x[k]);
+  const toc = `<nav class="pqtoc" aria-label="${es ? "Contenido" : "Contents"}">${order.map((k) => `<a href="#${k.toLowerCase()}">${esc(x[k].t)}</a>`).join("")}</nav>`;
+  const fa = o.fa.map((s) => { const f = PQFA[s]; if (!f) throw new Error(`Ficha ${o.slug.es}: fármaco ${s} sin ficha en farmacos.ai`); return `<a href="https://farmacos.ai/${es ? `es/farmacos/${f[0]}` : `en/drugs/${f[1]}`}" rel="noopener">${es ? f[2] : f[3]}</a>`; });
+  const secs = order.map((k) => `<h2 id="${k.toLowerCase()}">${esc(x[k].t)}</h2><ul>${x[k].b.map((b) => `<li>${esc(b)}</li>`).join("")}</ul>${k === "F" && fa.length ? `<p class="pqlinks pqfa"><b>${es ? "Fichas de estos medicamentos en farmacos.ai" : "Drug pages on farmacos.ai"}:</b> ${fa.join(" · ")}</p>` : ""}${k === "U" ? `<p class="note warn">${es ? "En España, la <b>Línea 024</b> atiende de forma gratuita las 24 horas; en una emergencia, llama al <b>112</b>." : "In Spain, the <b>024 line</b> is free and open 24 hours; in an emergency, call <b>112</b>."} <a href="{{L}}${S.ayuda[lang]}/">${es ? "Dónde pedir ayuda" : "Where to get help"} →</a></p>` : ""}`).join("\n");
+  const more = [di >= 0 ? `<a href="{{L}}${dosURL(di, lang).slice(base(lang).length)}">${es ? "Dossier psicológico" : "Psychological dossier"}: ${SALUD[di].t[lang]}</a>` : "",
+    gi >= 0 ? `<a href="{{L}}${clURL(CL.G[gi], lang).slice(base(lang).length)}">${es ? "Clasificación CIE-11 y DSM-5-TR" : "ICD-11 and DSM-5-TR classification"}: ${CL.G[gi].t[lang]}</a>` : "",
+    mp ? `<a href="https://medicapedia.org/${es ? "" : "en/"}enf/${mp}.html" rel="noopener">${es ? "Historia en Medicapedia" : "History on Medicapedia"} ↗</a>` : "",
+    `<a href="{{L}}${pqR(2, lang)}">${es ? "Evaluación psiquiátrica y pruebas" : "Psychiatric assessment and tests"}</a>`, `<a href="{{L}}${pqR(3, lang)}">${es ? "Psicofármacos y seguridad" : "Psychotropic drugs and safety"}</a>`].filter(Boolean);
+  const body = phead(`${es ? "Psiquiatría" : "Psychiatry"} · ${PQ.G[g][lang]}`, esc(name), esc(x.R)) + pqSub(1, lang) + `
+<div class="wrap narrow prose">${pqHelp(lang)}${toc}
+${secs}
+<h2>${es ? "Para seguir leyendo" : "Further reading"}</h2><p class="pqlinks">${more.join("")}</p>
+<p class="note">${es ? "Información divulgativa revisada con las guías citadas; no incluye dosis y no sustituye la valoración de un profesional. No inicies, cambies ni suspendas un tratamiento por tu cuenta." : "Educational information checked against the guidelines cited; it includes no doses and does not replace a professional assessment. Do not start, change or stop a treatment on your own."}</p>
+<p><a href="{{L}}${pqR(1, lang)}#t-${ci + 1}">← ${es ? "Volver al catálogo de trastornos" : "Back to the disorders catalogue"}</a></p>
+${meta(lang)}</div>`;
+  return page({ lang, rel: pqfURL(ci, lang), alt: pqfURL(ci, es ? "en" : "es"), title: es ? `${nes}: síntomas, diagnóstico y tratamiento` : `${nen}: symptoms, diagnosis and treatment`, desc: x.R.length > 155 ? x.R.slice(0, x.R.lastIndexOf(" ", 152)) + "…" : x.R, nav: "psiquiatria", crumbs: [[es ? "Psiquiatría" : "Psychiatry", pqURL(0, lang)], [PQN[lang][1], pqURL(1, lang)], [name]], body, kind: es ? "Psiquiatría" : "Psychiatry" });
 }
 
 function psiqTratamientos(lang) {
@@ -1126,6 +1174,7 @@ for (const lang of LANGS) {
   P.CURSOS.forEach((c, ci) => c.lecciones.forEach((_, li) => write(lecURL(ci, li, lang), leccion(ci, li, lang))));
   write(sec("salud", lang), salud(lang));
   [psiqPortal, psiqTrastornos, psiqEvaluacion, psiqFarmacos, psiqTratamientos, psiqGuias].forEach((f, i) => write(pqURL(i, lang), f(lang)));
+  Object.keys(PQF).forEach((ci) => write(pqfURL(+ci, lang), psiqFicha(+ci, lang)));
   SALUD.forEach((_, i) => write(dosURL(i, lang), dossier(i, lang)));
   write(clBase(lang), clasifIndex(lang));
   CL.G.forEach((_, i) => write(clURL(CL.G[i], lang), clasifGrupo(i, lang)));
