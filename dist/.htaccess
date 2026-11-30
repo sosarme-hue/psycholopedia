@@ -5,6 +5,11 @@ RewriteEngine On
 # psicolopedia.com (y www) -> psycholopedia.com, 301 permanente
 RewriteCond %{HTTP_HOST} ^(www\.)?psicolopedia\.com$ [NC]
 RewriteRule ^ https://psycholopedia.com%{REQUEST_URI} [L,R=301]
+# Salud mental se fusionó en Psiquiatría (30-11-2026): mismas rutas bajo /psiquiatria/
+RewriteRule ^salud-mental/clasificacion(?:/(.*))?$ /psiquiatria/trastornos/clasificacion/$1 [L,R=301]
+RewriteRule ^en/mental-health/classification(?:/(.*))?$ /en/psychiatry/disorders/classification/$1 [L,R=301]
+RewriteRule ^salud-mental(?:/(.*))?$ /psiquiatria/$1 [L,R=301]
+RewriteRule ^en/mental-health(?:/(.*))?$ /en/psychiatry/$1 [L,R=301]
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
