@@ -41,6 +41,9 @@ def page_info(rel):
     en = re.search(r'hreflang="en" href="' + re.escape(DOM) + r'/([^"]*)"', s)
     return re.sub(r"<[^>]+>", "", html.unescape(t.group(1))).strip() if t else rel, (en.group(1) if en else None)
 
+# Salud mental se fusionó en Psiquiatría (30-11-2026): mismas rutas bajo psiquiatria/
+for q in QS:
+    if q["ref"].startswith("salud-mental/"): q["ref"] = "psiquiatria/" + q["ref"][len("salud-mental/"):]
 INFO = {}
 for q in QS:
     if q["ref"] not in INFO:
