@@ -1089,3 +1089,6 @@ console.log(`${PAGES.length} páginas indexadas · salida: ${path.relative(__dir
 if (!PREVIEW) { try { require("child_process").execFileSync("python3", ["-I", path.join(__dirname, "tools", "seo_prep.py"), OUT], { stdio: "inherit" }); } catch (e) { console.error("AVISO: seo_prep.py falló:", e.message); process.exitCode = 1; } }
 // Exámenes tipo test: 5 preguntas gratuitas ES/EN en examenes/ y en/exams/ (el examen completo está en medpedia.net)
 if (!PREVIEW) { try { require("child_process").execFileSync("python3", ["-I", path.join(__dirname, "tools", "examenes", "examenes.py")], { stdio: "inherit", cwd: __dirname }); } catch (e) { console.error("AVISO: examenes.py falló:", e.message); process.exitCode = 1; } }
+// Congresos (ES congresos/, EN en/congresses/): página, tarjeta en portada, enlaces en menú y pie, sitemap y buscador.
+// Va después de los exámenes porque pone el enlace junto a «Exámenes». Datos: /mnt/project-files/eventos-pedias/datos (o tools/congresos/datos).
+if (!PREVIEW) { try { require("child_process").execFileSync("python3", ["-I", path.join(__dirname, "tools", "congresos", "congresos.py"), OUT, "psycholopedia"], { stdio: "inherit" }); } catch (e) { console.error("AVISO: congresos.py falló:", e.message); process.exitCode = 1; } }
