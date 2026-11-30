@@ -893,7 +893,8 @@ const mdInline = (t) => esc(t).replace(/\\\*/g, "&#42;")
   .replace(/\[([^\]]+)\]\((https?:\/\/[^)\s]+)\)/g, (m, a, u) => `<a href="${u}" rel="noopener">${a}</a>`)
   .replace(/\[([^\]]+)\]\(pq:(\d+)\)/g, (m, a, n) => `<a href="{{L}}@@PQ${n}@@">${a}</a>`)
   .replace(/(^|[\s(])doi:\s?(10\.[^\s<]+[^\s<.,;)])/g, (m, p, d) => `${p}<a href="https://doi.org/${d}" rel="noopener">doi:${d}</a>`)
-  .replace(/PMID:\s?(\d+)/g, (m, n) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${n}/" rel="noopener">PMID: ${n}</a>`);
+  .replace(/PMID:\s?(\d+)/g, (m, n) => `<a href="https://pubmed.ncbi.nlm.nih.gov/${n}/" rel="noopener">PMID: ${n}</a>`)
+  .replace(/\[\[fa:([a-z-]+)\]\]/g, "@@FA:$1@@").replace(/\[\[mp\|([^\]]+)\]\]/g, "@@MP:$1@@");
 function mdBlocks(src) {
   const out = [], res = [], toc = []; let para = [], list = null, tbl = null;
   const flush = () => { if (para.length) { out.push(`<p>${mdInline(para.join(" "))}</p>`); para = []; } if (list) { out.push(`<${list.t}>${list.i.map((x) => `<li>${mdInline(x)}</li>`).join("")}</${list.t}>`); list = null; } if (tbl) { const [h, ...r] = tbl.filter((x) => !/^\|?\s*:?-{3,}/.test(x)).map((x) => x.replace(/^\||\|$/g, "").split("|").map((c) => c.trim())); out.push(`<div class="tscroll"><table class="pqt"><thead><tr>${h.map((c) => `<th>${mdInline(c)}</th>`).join("")}</tr></thead><tbody>${r.map((row) => `<tr>${row.map((c) => `<td>${mdInline(c)}</td>`).join("")}</tr>`).join("")}</tbody></table></div>`); tbl = null; } };
@@ -917,7 +918,7 @@ function mdBlocks(src) {
 const PQF2 = (() => {
   const dir = path.join(__dirname, "src/data/psiq-fichas2"), out = {};
   if (!fs.existsSync(dir)) return out;
-  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".md")).sort()) {
+  for (const f of fs.readdirSync(dir).filter((x) => x.endsWith(".md") && x !== "LEEME.md").sort()) {
     const txt = fs.readFileSync(path.join(dir, f), "utf8");
     const head = txt.split(/^=== /m)[0]; const ci = +(head.match(/^ci:\s*(\d+)/m) || [])[1];
     if (!(ci >= 0) || !PQF[ci]) throw new Error(`psiq-fichas2/${f}: falta «ci:» válido`);
@@ -939,7 +940,9 @@ function psiqFicha2(ci, lang) {
   const es = lang === "es", c = PQ.C[ci], x = PQF2[ci][lang];
   const [g, nes, nen, , , dos, cla] = c; const name = es ? nes : nen;
   const di = dos ? dosBySlug(dos) : -1; const gi = cla ? CL.G.findIndex((y) => y.slug.es === cla) : -1; const mp = PQ.MP[ci];
-  const html = x.html.replace(/@@PQ(\d+)@@/g, (m, n) => { if (!PQF[+n]) throw new Error(`pq:${n} sin ficha`); return pqfURL(+n, lang).slice(base(lang).length); });
+  const html = x.html.replace(/@@PQ(\d+)@@/g, (m, n) => { if (!PQF[+n]) throw new Error(`pq:${n} sin ficha`); return pqfURL(+n, lang).slice(base(lang).length); })
+    .replace(/@@FA:([a-z-]+)@@/g, (m, k) => { const f = PQFA[k]; if (!f) throw new Error(`Ficha ${ci}: fármaco ${k} sin ficha en farmacos.ai`); return `<a href="https://farmacos.ai/${es ? `es/farmacos/${f[0]}` : `en/drugs/${f[1]}`}" rel="noopener">${(es ? f[2] : f[3]).toLowerCase()}</a>`; })
+    .replace(/@@MP:([^@]+)@@/g, (m, t) => { if (!mp) throw new Error(`Ficha ${ci}: sin enlace de Medicapedia`); return `<a href="https://medicapedia.org/${es ? "" : "en/"}enf/${mp}.html" rel="noopener">${t}</a>`; });
   const toc = `<nav class="pqtoc" aria-label="${es ? "Contenido" : "Contents"}">${x.toc.map(([id, t]) => `<a href="#${id}">${esc(t)}</a>`).join("")}</nav>`;
   const res = `<aside class="pqres"><p class="pqresh">${es ? "En resumen" : "In brief"}</p><ul>${x.res.map((r) => `<li>${mdInline(r)}</li>`).join("")}</ul></aside>`;
   const dcard = di >= 0 ? `<a class="card" style="max-width:440px;margin:0 0 16px" href="{{L}}${dosURL(di, lang).slice(base(lang).length)}">${cimg(I.DOSSIERS[di])}<span class="tag">${es ? "Dossier de salud mental" : "Mental health dossier"}</span><h3>${SALUD[di].t[lang]}</h3><p>${SALUD[di].d[lang]}</p><span class="more">${T[lang].leer} →</span></a>` : "";
