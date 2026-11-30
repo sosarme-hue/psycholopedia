@@ -296,4 +296,5 @@ a.gl{text-decoration-style:dotted;text-underline-offset:3px}
 .pqlinks{margin-top:8px!important}
 .pqlinks a{display:block;font-size:13.5px;font-weight:600;color:var(--accent);margin-top:3px}
 .pqfa{font-size:13.5px;line-height:1.7}.pqfa a{display:inline;margin:0}
+.pqtoc{display:flex;flex-wrap:wrap;gap:6px 8px;margin:14px 0 6px}.pqtoc a{font-size:13px;font-weight:600;padding:5px 11px;border:1px solid var(--line);border-radius:999px;text-decoration:none;color:var(--accent)}
 /*seo-cls*/.pic:not(.portrait) img{aspect-ratio:16/9;height:auto}.pic.portrait img{height:400px}@media(max-width:600px){.pic.portrait img{height:320px}}
