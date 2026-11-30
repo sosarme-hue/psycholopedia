@@ -928,7 +928,8 @@ const PQF2 = (() => {
       const R = (body.match(/^R: (.+)$/m) || [])[1]; if (!R) throw new Error(`psiq-fichas2/${f} (${lg}): falta «R:»`);
       const b = mdBlocks(body.replace(/^R: .+$/m, "")); if (!b.res.length || b.toc.length < 8) throw new Error(`psiq-fichas2/${f} (${lg}): falta resumen o secciones`);
       if (!/doi\.org|pubmed|nice\.org|who\.int/.test(b.html)) throw new Error(`psiq-fichas2/${f} (${lg}): fuentes sin enlaces`);
-      o[lg] = { R, ...b };
+      const Rp = R.replace(/\[\[fa:([a-z-]+)\]\]/g, (m, k) => { const fx = PQFA[k]; if (!fx) throw new Error(`psiq-fichas2/${f}: fármaco ${k} sin ficha`); return (lg === "es" ? fx[2] : fx[3]).toLowerCase(); });
+      o[lg] = { R: Rp, ...b };
     }
     if (!o.es || !o.en) throw new Error(`psiq-fichas2/${f}: faltan es o en`);
     if (out[ci]) throw new Error(`psiq-fichas2: ficha repetida ${ci}`);
