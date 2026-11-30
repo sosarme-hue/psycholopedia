@@ -295,3 +295,4 @@ a.gl{text-decoration-style:dotted;text-underline-offset:3px}
 .pqsearch{max-width:520px;margin:6px 0 12px}
 .pqlinks{margin-top:8px!important}
 .pqlinks a{display:block;font-size:13.5px;font-weight:600;color:var(--accent);margin-top:3px}
+.pqfa{font-size:13.5px;line-height:1.7}.pqfa a{display:inline;margin:0}
