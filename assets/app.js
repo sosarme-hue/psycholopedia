@@ -158,3 +158,19 @@
     });
   }
 })();
+
+// catálogo de psiquiatría: buscador y filtro por grupo
+(function () {
+  var grid = document.getElementById("pq-grid"); if (!grid) return;
+  var q = document.getElementById("pq-q"), f = document.getElementById("pq-f"), n = document.getElementById("pq-n"), g = "*";
+  var cards = Array.prototype.slice.call(grid.querySelectorAll(".pqc"));
+  var none = document.createElement("p"); none.textContent = grid.getAttribute("data-none"); none.hidden = true; grid.parentNode.insertBefore(none, grid.nextSibling);
+  var norm = function (s) { return s.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, ""); };
+  var run = function () {
+    var w = norm(q.value).trim().split(/\s+/).filter(Boolean), k = 0;
+    cards.forEach(function (c) { var s = norm(c.getAttribute("data-s")); var ok = (g === "*" || c.getAttribute("data-g") === g) && w.every(function (x) { return s.indexOf(x) >= 0; }); c.hidden = !ok; if (ok) k++; });
+    n.textContent = k + " " + grid.getAttribute(k === 1 ? "data-one" : "data-many"); none.hidden = k > 0;
+  };
+  q.addEventListener("input", run);
+  f.addEventListener("click", function (e) { var v = e.target.getAttribute("data-g"); if (!v) return; g = v; Array.prototype.forEach.call(f.querySelectorAll("button"), function (b) { b.classList.toggle("on", b === e.target); }); run(); });
+})();
