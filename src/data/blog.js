@@ -125,5 +125,5 @@ const BLOG = [
   },
 ];
 
-BLOG.push(...require("./blog2"), ...require("./blog3"), ...require("./blog4"), ...require("./blog5"), ...require("./blog6"), ...require("./blog7"), ...require("./blog8"));
+BLOG.push(...require("./blog2"), ...require("./blog3"), ...require("./blog4"), ...require("./blog5"), ...require("./blog6"), ...require("./blog7"), ...require("./blog8"), ...require("./blog9"));
 module.exports = { BLOG };
