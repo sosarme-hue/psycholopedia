@@ -102,7 +102,7 @@ const T = {
     secc: "Sections", proyecto: "Project", red: "Network",
   },
 };
-const MAIL = "partenopides@gmail.com";
+const MAIL = "info@medpedia.net";
 
 const RED = [
   ["Medicapedia", "https://medicapedia.org", { es: "Historia de la atención a la salud mental", en: "History of mental health care" }],
