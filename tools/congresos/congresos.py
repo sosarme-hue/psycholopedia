@@ -183,7 +183,65 @@ def cuerpo(cfg, lang, ev, hoy):
 '''
 
 
-def jsonld(cfg, lang, ev, hoy):
+# Campos que Google pide en Event (Search Console, 17-12-2026): description, image, performer y offers.
+MESES_ES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+MESES_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"]
+
+
+def _f(iso, es):
+    y, m, d = int(iso[:4]), int(iso[5:7]), int(iso[8:10])
+    return f"{d} de {MESES_ES[m-1]} de {y}" if es else f"{d} {MESES_EN[m-1]} {y}"
+
+
+def completar_evento(it, lang, img, tema=""):
+    """Añade a un Event los campos que pide Google sin inventar datos (no hay precio: solo el enlace de inscripción)."""
+    es = lang == "es"
+    url = it.get("url") or ""
+    if not url:
+        it.pop("url", None)
+    org = dict(it.get("organizer") or {})
+    if not org.get("url"):
+        org.pop("url", None)
+    if org.get("name"):
+        it["organizer"] = org
+    else:
+        it.pop("organizer", None)
+    loc = it.get("location") or {}
+    lugar = loc.get("address") if isinstance(loc.get("address"), str) else loc.get("name", "")
+    a, b = it.get("startDate", ""), it.get("endDate") or it.get("startDate", "")
+    if a:
+        if a == b:
+            fe = f"el {_f(a, es)}" if es else f"on {_f(a, es)}"
+        elif a[:7] == b[:7]:
+            fe = f"del {int(a[8:10])} al {_f(b, es)}" if es else f"{int(a[8:10])}-{_f(b, es)}"
+        elif a[:4] == b[:4]:
+            fe = f"del {_f(a, es)[:-8]} al {_f(b, es)}" if es else f"{_f(a, es)[:-5]} - {_f(b, es)}"
+        else:
+            fe = f"del {_f(a, es)} al {_f(b, es)}" if es else f"{_f(a, es)} - {_f(b, es)}"
+    else:
+        fe = ""
+    if not it.get("description"):
+        if es:
+            t = "Congreso" + (f" organizado por {org['name']}" if org.get("name") else "") + (f" en {lugar}" if lugar else "") + (f", {fe}" if fe else "") + "."
+            if tema:
+                t += f" Tema: {tema}."
+            t += " Fechas, programa e inscripción en la web oficial."
+        else:
+            t = "Congress" + (f" organised by {org['name']}" if org.get("name") else "") + (f" in {lugar}" if lugar else "") + (f", {fe}" if fe else "") + "."
+            if tema:
+                t += f" Topic: {tema}."
+            t += " Dates, programme and registration on the official website."
+        it["description"] = t
+    if img and not it.get("image"):
+        it["image"] = [img]
+    if org.get("name") and not it.get("performer"):
+        it["performer"] = {"@type": "Organization", "name": org["name"]}
+    if url and not it.get("offers"):
+        it["offers"] = {"@type": "Offer", "url": url}
+    return it
+
+
+def jsonld(cfg, lang, ev, hoy, img=""):
     dom, nombre = cfg[0], cfg[1]
     title, desc = textos(cfg, lang)
     url = f"https://{dom}/{SLUG[lang]}"
@@ -198,12 +256,18 @@ def jsonld(cfg, lang, ev, hoy):
                       "eventStatus": "https://schema.org/EventScheduled", "url": e["url"],
                       "location": {"@type": "Place", "name": lu, "address": lu},
                       "organizer": {"@type": "Organization", "name": e.get("org", ""), "url": e["url"]}})
+        completar_evento(items[-1], lang, img, e.get("tema_" + lang, ""))
     g = {"@context": "https://schema.org", "@graph": [
         {"@type": "Organization", "@id": f"https://{dom}/#org", "name": nombre, "url": f"https://{dom}/"},
         {"@type": "CollectionPage", "@id": url + "#page", "url": url, "name": title, "description": desc, "inLanguage": lang,
          "isPartOf": {"@type": "WebSite", "@id": f"https://{dom}/#web"}, "dateModified": hoy,
          "mainEntity": {"@type": "ItemList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": x} for i, x in enumerate(items)]}}]}
     return '<script type="application/ld+json">' + json.dumps(g, ensure_ascii=False) + "</script>"
+
+
+def og_img(head):
+    m = re.search(r'<meta property="og:image" content="([^"]+)"', head)
+    return m.group(1) if m else ""
 
 
 def pagina(repo, cfg, lang, ev, hoy):
@@ -221,7 +285,7 @@ def pagina(repo, cfg, lang, ev, hoy):
     head = re.sub(r'(<meta name="description" content=")[^"]*', lambda m: m.group(1) + esc(desc), head, count=1)
     head = re.sub(r'(<meta property="og:title" content=")[^"]*', lambda m: m.group(1) + esc(t_full), head, count=1)
     head = re.sub(r'(<meta property="og:description" content=")[^"]*', lambda m: m.group(1) + esc(desc), head, count=1)
-    head = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: jsonld(cfg, lang, ev, hoy), head, count=1, flags=re.S)
+    head = re.sub(r'<script type="application/ld\+json">.*?</script>', lambda m: jsonld(cfg, lang, ev, hoy, og_img(head)), head, count=1, flags=re.S)
     head = head.replace(' aria-current="page"', "")
     out = head + '<main id="main">\n' + cuerpo(cfg, lang, ev, hoy) + "</main>" + foot
     dest = os.path.join(repo, SLUG[lang], "index.html")
